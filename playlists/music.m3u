@@ -122,8 +122,8 @@ https://streamer1.connectto.com/HIGHVISION_WEB_1205/index.m3u8
 https://studiocam-oe3.mdn.ors.at/orf/studiocam_oe3/q6a/master.m3u8
 #EXTINF:-1 tvg-id="HMIPROMZNEWS.us@SD" tvg-name="HMI PROMZ NEWS" tvg-logo="https://i.imgur.com/gwPaw3v.png" tvg-country="US" tvg-language="fra" group-title="🌍 Музика",HMI PROMZ NEWS
 https://video1.getstreamhosting.com:1936/8326/8326/playlist.m3u8
-#EXTINF:-1 tvg-id="HTV.us@Argentina" tvg-name="HTV Argentina" tvg-logo="https://i.imgur.com/NlKFNHS.png" tvg-country="US" tvg-language="spa" group-title="🌍 Музика",HTV Argentina
-http://45.134.141.161:2200/ARG/HTV/index.m3u8
+#EXTINF:-1 tvg-id="HTV.us@SD" tvg-name="HTV" tvg-logo="https://i.imgur.com/NlKFNHS.png" tvg-country="US" tvg-language="spa" group-title="🌍 Музика",HTV
+http://45.171.64.30:6060/play/a012/index.m3u8
 #EXTINF:-1 tvg-id="HypeVisualRadio.nl@SD" tvg-name="Hype Visual Radio" tvg-logo="https://cdn.onlineradiobox.com/img/fblogo/1/97371.v21.png" tvg-country="NL" tvg-language="nld;eng" group-title="🌍 Музика",Hype Visual Radio
 https://streammix.alsolnet.com/hyperadio/live/playlist.m3u8
 #EXTINF:-1 tvg-id="JRTVJarviradio.fi@SD" tvg-name="JRTV Järviradio" tvg-logo="https://jarviradio.fi/jrtv2/wp-content/uploads/2022/01/jrtv1.jpg" tvg-country="FI" tvg-language="fin" group-title="🌍 Музика",JRTV Järviradio
@@ -177,8 +177,8 @@ https://jmp2.uk/plu-6047fbdbbb776a0007e7f2ff.m3u8
 https://jmp2.uk/plu-62b218fc511d4b00070ddc0c.m3u8
 #EXTINF:-1 tvg-id="MTVLive.us@SD" tvg-name="MTV Live" tvg-logo="https://i.imgur.com/3UByLqb.png" tvg-country="US" tvg-language="eng" group-title="🌍 Музика",MTV Live
 http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
-#EXTINF:-1 tvg-id="MTVSpankinNew.us@CA" tvg-name="MTV Spankin’ New" tvg-logo="https://i.imgur.com/thbvJd1.png" tvg-country="US" tvg-language="eng" group-title="🌍 Музика",MTV Spankin’ New
-https://jmp2.uk/plu-6541010f770cf1000866be98.m3u8
+#EXTINF:-1 tvg-id="MTVSpankinNew.us@US" tvg-name="MTV Spankin' New" tvg-logo="https://i.imgur.com/thbvJd1.png" tvg-country="US" tvg-language="eng" group-title="🌍 Музика",MTV Spankin' New
+https://jmp2.uk/plu-5d14fdb8ca91eedee1633117.m3u8
 #EXTINF:-1 tvg-id="MusicBoxClassic.cz@SD" tvg-name="Music Box Classic" tvg-logo="https://musicboxclassic.com/music_box_classic_logo.png" tvg-country="CZ" tvg-language="eng" group-title="🌍 Музика",Music Box Classic
 http://88.212.15.50/live/mb_classic/index.m3u8
 #EXTINF:-1 tvg-id="MusicBoxDance.cz@SD" tvg-name="Music Box Dance" tvg-logo="https://musicboxdance.com/music_box_dance_logo.png" tvg-country="CZ" tvg-language="eng" group-title="🌍 Музика",Music Box Dance
@@ -227,8 +227,8 @@ https://musichls.persiana.live/hls/stream.m3u8
 https://noshls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="PersianaVibe.fr@HD" tvg-name="Persiana Vibe" tvg-logo="" tvg-country="FR" tvg-language="fas" group-title="🌍 Музика",Persiana Vibe
 https://raphls.persiana.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="MTVClassic.us@BR" tvg-name="Pluto TV MTV Classic" tvg-logo="https://images.pluto.tv/channels/66a01dcb8561260008b0a41d/colorLogoPNG.png" tvg-country="US" tvg-language="por" group-title="🌍 Музика",Pluto TV MTV Classic
-https://jmp2.uk/plu-66a01dcb8561260008b0a41d.m3u8
+#EXTINF:-1 tvg-id="MTVClassic.us@CA" tvg-name="Pluto TV MTV Classic" tvg-logo="https://images.pluto.tv/channels/66a01dcb8561260008b0a41d/colorLogoPNG.png" tvg-country="US" tvg-language="eng" group-title="🌍 Музика",Pluto TV MTV Classic
+https://jmp2.uk/plu-654100b4bdf3cf0008aa49c7.m3u8
 #EXTINF:-1 tvg-id="PlutoTVShowsporStingray.us@BR" tvg-name="Pluto TV Shows por Stingray" tvg-logo="https://i.imgur.com/TrG7Y84.png" tvg-country="US" tvg-language="por" group-title="🌍 Музика",Pluto TV Shows por Stingray
 https://jmp2.uk/plu-604b91e0692f770007d9f33f.m3u8
 #EXTINF:-1 tvg-id="PolsatMusic.pl@SD" tvg-name="Polsat Music" tvg-logo="https://i.imgur.com/uXygf1l.png" tvg-country="PL" tvg-language="pol" group-title="🌍 Музика",Polsat Music
@@ -448,6 +448,8 @@ https://rtmp.radiobozsike.com/hls/stream1.m3u8
 https://cloud.tvomix.com/TVOMIX/index.m3u8
 #EXTINF:-1 tvg-id="TVSMusicNetwork.us@SD" tvg-name="TVS Music Network" tvg-logo="" tvg-country="US" tvg-language="eng" group-title="🌍 Музика",TVS Music Network
 https://rpn.bozztv.com/gusa/gusa-tvsmusic/index.m3u8
+#EXTINF:-1 tvg-id="VantageBase.ee@SD" tvg-name="Vantage Base" tvg-logo="https://vantagetv.eu/vantage_base.png" tvg-country="EE" tvg-language="eng" group-title="🌍 Музика",Vantage Base
+https://hls.lulzy.eu/vbase_1080/index.m3u8
 #EXTINF:-1 tvg-id="VantageClassic.ee@HD" tvg-name="Vantage Classic" tvg-logo="https://vantagetv.ee/vantage_classic.png" tvg-country="EE" tvg-language="eng" group-title="🌍 Музика",Vantage Classic
 https://hls.vantagetv.ee/vclassic_stream/index.m3u8
 #EXTINF:-1 tvg-id="VantageDance.ee@HD" tvg-name="Vantage Dance" tvg-logo="https://vantagetv.ee/vantage_dance.png" tvg-country="EE" tvg-language="eng" group-title="🌍 Музика",Vantage Dance

@@ -7,5 +7,9 @@ http://iptv.prosto.tv:7000/ch66/video.m3u8
 http://iptv.prosto.tv:7000/ch71/video.m3u8
 #EXTINF:-1 tvg-chno="135" tvg-id="niki-junior" tvg-name="Niki Junior" tvg-logo="https://iptvx.one/picons/niki-junior.png" tvg-country="UA" tvg-language="" group-title="🇺🇦 Дитячі (нестабільні)",Niki Junior
 http://iptv.prosto.tv:7000/ch72/video.m3u8
+#EXTINF:-1 tvg-chno="136" tvg-id="cine-plus-kids" tvg-name="Cine+ Kids" tvg-logo="https://iptvx.one/picons/cine-plus-kids.png" tvg-country="UA" tvg-language="" group-title="🇺🇦 Дитячі (нестабільні)",Cine+ Kids
+#EXTVLCOPT:http-referrer=http://live.tvstitch.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
+http://777905.live.tvstitch.com/playlist.m3u8?master=540&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNzUvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTI5MDYmc3Q9TUtpMWlxbmN6NGFDdjRrdmN0TkVtUQ==
 #EXTINF:-1 tvg-chno="137" tvg-id="kus-kus" tvg-name="Кус-Кус" tvg-logo="https://iptvx.one/picons/kus-kus.png" tvg-country="UA" tvg-language="" group-title="🇺🇦 Дитячі (нестабільні)",Кус-Кус
 http://iptv.prosto.tv:7000/ch103/video.m3u8

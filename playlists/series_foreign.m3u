@@ -11,6 +11,8 @@ https://jmp2.uk/plu-5d2c571faeb3e2738ae27933.m3u8
 https://jmp2.uk/plu-68487fb3f212bedacf5a53e3.m3u8
 #EXTINF:-1 tvg-id="7thHeaven.se@DK" tvg-name="7th Heaven" tvg-logo="https://images.pluto.tv/channels/6728c9c85534bb0008b320a4/colorLogoPNG.png" tvg-country="SE" tvg-language="eng;dan" group-title="🌍 Серіали | EN",7th Heaven
 https://jmp2.uk/plu-6728c9c85534bb0008b320a4.m3u8
+#EXTINF:-1 tvg-id="AcapulcoShore.us@US" tvg-name="Acapulco Shore" tvg-logo="https://i.imgur.com/D2jgGOi.png" tvg-country="US" tvg-language="eng" group-title="🌍 Серіали | EN",Acapulco Shore
+https://jmp2.uk/plu-64dab1f835425100080e1e7b.m3u8
 #EXTINF:-1 tvg-id="AllWeddingsWEtv.us@SD" tvg-name="All Weddings We TV" tvg-logo="https://i.imgur.com/OjLCew5.png" tvg-country="US" tvg-language="eng" group-title="🌍 Серіали | EN",All Weddings We TV
 https://amc-allweddings-1-us.xumo.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="AlwaysFunnyVideos.us@SD" tvg-name="Always Funny Videos" tvg-logo="https://i.imgur.com/vfdN5Xl.png" tvg-country="US" tvg-language="eng" group-title="🌍 Серіали | EN",Always Funny Videos
@@ -77,8 +79,8 @@ https://jmp2.uk/plu-6964b982ca459f9b939da8e6.m3u8
 https://jmp2.uk/plu-6960c5a906d76f50db2816dc.m3u8
 #EXTINF:-1 tvg-id="CameraSmileTV.us@SD" tvg-name="Camera Smile" tvg-logo="https://i.imgur.com/V5h4R83.png" tvg-country="US" tvg-language="eng" group-title="🌍 Серіали | EN",Camera Smile
 https://rpn.bozztv.com/gusa/gusa-camerasmile/index.m3u8
-#EXTINF:-1 tvg-id="CarolineintheCity.se@NO" tvg-name="Caroline in the City" tvg-logo="https://images.pluto.tv/channels/66a7aa44cd0d31000843942b/colorLogoPNG.png" tvg-country="SE" tvg-language="eng;nor" group-title="🌍 Серіали | EN",Caroline in the City
-https://jmp2.uk/plu-66a7aac9d512590008ab2dcb.m3u8
+#EXTINF:-1 tvg-id="CarolineintheCity.se@DK" tvg-name="Caroline in the City" tvg-logo="https://images.pluto.tv/channels/66a7aa44cd0d31000843942b/colorLogoPNG.png" tvg-country="SE" tvg-language="eng;dan" group-title="🌍 Серіали | EN",Caroline in the City
+https://jmp2.uk/plu-66a7aa44cd0d31000843942b.m3u8
 #EXTINF:-1 tvg-id="ChappellesShow.se@DK" tvg-name="Chappelle's Show" tvg-logo="https://images.pluto.tv/channels/65e976ad0d456100082d9b74/colorLogoPNG.png" tvg-country="SE" tvg-language="eng;dan" group-title="🌍 Серіали | EN",Chappelle's Show
 https://jmp2.uk/plu-65e976ad0d456100082d9b74.m3u8
 #EXTINF:-1 tvg-id="Cheers.us@CA" tvg-name="Cheers" tvg-logo="https://i.imgur.com/xIlF92v.png" tvg-country="US" tvg-language="eng" group-title="🌍 Серіали | EN",Cheers
@@ -91,8 +93,6 @@ https://linear-11.frequency.stream/dist/glewedtv/11/hls/master/playlist.m3u8
 https://jmp2.uk/plu-61f33318210549000806a530.m3u8
 #EXTINF:-1 tvg-id="ClassicTVComedy.us@SD" tvg-name="Classic TV Comedy" tvg-logo="https://i.imgur.com/wg5I5Fb.png" tvg-country="US" tvg-language="eng" group-title="🌍 Серіали | EN",Classic TV Comedy
 https://jmp2.uk/plu-5f15e32b297f96000768f928.m3u8
-#EXTINF:-1 tvg-id="ComediePlus.fr@SD" tvg-name="Comedie+" tvg-logo="https://i.imgur.com/ArgX0Af.png" tvg-country="FR" tvg-language="fra;eng" group-title="🌍 Серіали | EN",Comedie+
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1928514641c723cfdf588b
 #EXTINF:-1 tvg-id="ComedyCentral.se@DK" tvg-name="Comedy Central" tvg-logo="https://images.pluto.tv/channels/61c0989431084d0007eab12d/colorLogoPNG.png" tvg-country="SE" tvg-language="eng;dan" group-title="🌍 Серіали | EN",Comedy Central
 https://jmp2.uk/plu-61c0989431084d0007eab12d.m3u8
 #EXTINF:-1 tvg-id="ComedyCentral.us@East" tvg-name="Comedy Central" tvg-logo="https://images.pluto.tv/channels/64f8a408bd341e000818fcda/colorLogoPNG.png" tvg-country="US" tvg-language="eng" group-title="🌍 Серіали | EN",Comedy Central
@@ -215,8 +215,8 @@ https://amg00627-amg00627c5-samsung-nz-2807.playouts.now.amagi.tv/playlist/amg00
 https://jmp2.uk/plu-68f0f54ca362b63a8df4d5a9.m3u8
 #EXTINF:-1 tvg-id="MidsomerMurders.us@SD" tvg-name="Midsomer Murders" tvg-logo="https://i.imgur.com/VFqfyfY.png" tvg-country="US" tvg-language="eng" group-title="🌍 Серіали | EN",Midsomer Murders
 https://all3media-midsomer-1-us.roku.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="MissionImpossible.us@CA" tvg-name="Mission Impossible" tvg-logo="https://i.imgur.com/QS5lg0t.png" tvg-country="US" tvg-language="eng" group-title="🌍 Серіали | EN",Mission Impossible
-https://jmp2.uk/plu-62ea43aa0c43540007f2db96.m3u8
+#EXTINF:-1 tvg-id="MissionImpossible.us@SD" tvg-name="Mission Impossible" tvg-logo="https://i.imgur.com/QS5lg0t.png" tvg-country="US" tvg-language="eng" group-title="🌍 Серіали | EN",Mission Impossible
+https://jmp2.uk/plu-5f77977bd924d80007eee60c.m3u8
 #EXTINF:-1 tvg-id="MorePlutoTVComedy.us@CA" tvg-name="More Pluto TV Comedy" tvg-logo="https://images.pluto.tv/channels/62e91c3add66e00007eeb24c/colorLogoPNG_1759310317971.png" tvg-country="US" tvg-language="eng" group-title="🌍 Серіали | EN",More Pluto TV Comedy
 https://jmp2.uk/plu-62e91c3add66e00007eeb24c.m3u8
 #EXTINF:-1 tvg-id="MoreTrueCrime.us@SD" tvg-name="More True Crime" tvg-logo="https://images.pluto.tv/channels/6532e6a9bdf3cf000887ab29/colorLogoPNG.png" tvg-country="US" tvg-language="eng" group-title="🌍 Серіали | EN",More True Crime
@@ -279,6 +279,8 @@ https://jmp2.uk/plu-62ea3d24b8e02600071fa296.m3u8
 https://jmp2.uk/plu-5b64a245a202b3337f09e51d.m3u8
 #EXTINF:-1 tvg-id="PlutoTVFBI.us@CA" tvg-name="Pluto TV FBI" tvg-logo="https://images.pluto.tv/channels/693adae77f21340ef9746f56/colorLogoPNG_1767879898099.png" tvg-country="US" tvg-language="eng" group-title="🌍 Серіали | EN",Pluto TV FBI
 https://jmp2.uk/plu-693adae77f21340ef9746f56.m3u8
+#EXTINF:-1 tvg-id="PlutoTVHometownDrama.us@SD" tvg-name="Pluto TV Hometown Drama" tvg-logo="https://images.pluto.tv/channels/69d6c7befde57cd5ba0160c3/colorLogoPNG_1777488284970.png" tvg-country="US" tvg-language="eng" group-title="🌍 Серіали | EN",Pluto TV Hometown Drama
+https://jmp2.uk/plu-69d6c7befde57cd5ba0160c3.m3u8
 #EXTINF:-1 tvg-id="PlutoTVHorror.us@CA" tvg-name="Pluto TV Horror" tvg-logo="https://i.imgur.com/k6qttca.png" tvg-country="US" tvg-language="eng" group-title="🌍 Серіали | EN",Pluto TV Horror
 https://jmp2.uk/plu-62ea3f8a38acc80007072d26.m3u8
 #EXTINF:-1 tvg-id="PlutoTVInvestigation.de@GB" tvg-name="Pluto TV Investigation" tvg-logo="https://i.imgur.com/8LdACfR.png" tvg-country="DE" tvg-language="eng" group-title="🌍 Серіали | EN",Pluto TV Investigation
@@ -295,8 +297,6 @@ https://jmp2.uk/plu-5a66795ef91fef2c7031c599.m3u8
 https://jmp2.uk/plu-66166cb1307fa30008f275e7.m3u8
 #EXTINF:-1 tvg-id="PlutoTVScifiSeries.de@GB" tvg-name="Pluto TV Sci-fi Series" tvg-logo="https://i.imgur.com/Ubj8sEU.png" tvg-country="DE" tvg-language="eng" group-title="🌍 Серіали | EN",Pluto TV Sci-fi Series
 https://jmp2.uk/plu-619247c34a270700077c8415.m3u8
-#EXTINF:-1 tvg-id="PlutoTVSitcoms.de@GB" tvg-name="Pluto TV Sitcoms" tvg-logo="https://i.imgur.com/YzrUL8P.png" tvg-country="DE" tvg-language="eng" group-title="🌍 Серіали | EN",Pluto TV Sitcoms
-https://jmp2.uk/plu-62f53dc6ee9a0400071dc22b.m3u8
 #EXTINF:-1 tvg-id="PlutoTVToughJobs.de@GB" tvg-name="Pluto TV Tough Jobs" tvg-logo="https://images.pluto.tv/channels/600acaff5f2d6e000745effb/colorLogoPNG.png" tvg-country="DE" tvg-language="eng" group-title="🌍 Серіали | EN",Pluto TV Tough Jobs
 https://jmp2.uk/plu-600acaff5f2d6e000745effb.m3u8
 #EXTINF:-1 tvg-id="PlutoTVTrueCrime.us@CA" tvg-name="Pluto TV True Crime" tvg-logo="https://i.imgur.com/lNfaxiv.png" tvg-country="US" tvg-language="eng" group-title="🌍 Серіали | EN",Pluto TV True Crime
@@ -338,8 +338,8 @@ https://jmp2.uk/plu-62bdb1c5e25122000798ac79.m3u8
 https://jmp2.uk/plu-660bff28516d260008479e23.m3u8
 #EXTINF:-1 tvg-id="SouthParkEnFrancais.us@CA" tvg-name="South Park En Français" tvg-logo="https://images.pluto.tv/channels/62bdb919d36cbd0007e6ab8a/colorLogoPNG.png" tvg-country="US" tvg-language="eng" group-title="🌍 Серіали | EN",South Park En Français
 https://jmp2.uk/plu-62bdb919d36cbd0007e6ab8a.m3u8
-#EXTINF:-1 tvg-id="SouthParkRockinOut.se@NO" tvg-name="South Park Rockin' Out" tvg-logo="https://images.pluto.tv/channels/664f132c8ea5560008ce4d86/colorLogoPNG.png" tvg-country="SE" tvg-language="eng;nor" group-title="🌍 Серіали | EN",South Park Rockin' Out
-https://jmp2.uk/plu-664f1370f78a8500092df452.m3u8
+#EXTINF:-1 tvg-id="SouthParkRockinOut.se@DK" tvg-name="South Park Rockin' Out" tvg-logo="https://images.pluto.tv/channels/664f132c8ea5560008ce4d86/colorLogoPNG.png" tvg-country="SE" tvg-language="eng;dan" group-title="🌍 Серіали | EN",South Park Rockin' Out
+https://jmp2.uk/plu-664f132c8ea5560008ce4d86.m3u8
 #EXTINF:-1 tvg-id="SouthParkButtersCollection.se@DK" tvg-name="South Park: Butters Collection" tvg-logo="https://images.pluto.tv/channels/65d87a66ec9fda0008a5ac11/colorLogoPNG.png" tvg-country="SE" tvg-language="eng;dan" group-title="🌍 Серіали | EN",South Park: Butters Collection
 https://jmp2.uk/plu-65d87a66ec9fda0008a5ac11.m3u8
 #EXTINF:-1 tvg-id="SouthParkCartmanCollection.us@CA" tvg-name="South Park: Cartman Collection" tvg-logo="https://images.pluto.tv/channels/65df4934f7f0af0008c32545/colorLogoPNG.png" tvg-country="US" tvg-language="eng" group-title="🌍 Серіали | EN",South Park: Cartman Collection
@@ -360,8 +360,6 @@ https://jmp2.uk/plu-65c69bbfd77d450008c7ffee.m3u8
 https://jmp2.uk/plu-695c32e61ca20bb8ca802eb9.m3u8
 #EXTINF:-1 tvg-id="StarTrekTheOriginalSeries.se@DK" tvg-name="Star Trek: The Original Series" tvg-logo="https://images.pluto.tv/channels/693add137e308621c051e733/colorLogoPNG_1765465486347.png" tvg-country="SE" tvg-language="eng;dan" group-title="🌍 Серіали | EN",Star Trek: The Original Series
 https://jmp2.uk/plu-693add137e308621c051e733.m3u8
-#EXTINF:-1 tvg-id="StarTrekVoyager.us@SD" tvg-name="Star Trek: Voyager" tvg-logo="https://images.pluto.tv/channels/634dacf51d90320007fcd5fa/colorLogoPNG_1758310287876.png" tvg-country="US" tvg-language="eng" group-title="🌍 Серіали | EN",Star Trek: Voyager
-https://jmp2.uk/plu-634dacf51d90320007fcd5fa.m3u8
 #EXTINF:-1 tvg-id="StarzComedy.us@East" tvg-name="Starz Comedy" tvg-logo="https://i.imgur.com/JpKvjZe.png" tvg-country="US" tvg-language="eng;spa" group-title="🌍 Серіали | EN",Starz Comedy
 http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8
 #EXTINF:-1 tvg-id="PlutoTVStorageWars.us@SD" tvg-name="Storage Wars by A&E" tvg-logo="https://i.imgur.com/mnHRLlg.png" tvg-country="US" tvg-language="eng" group-title="🌍 Серіали | EN",Storage Wars by A&E
@@ -394,8 +392,8 @@ https://amg00426-lds-amg00426c11-rakuten-uk-3888.playouts.now.amagi.tv/playlist.
 https://jmp2.uk/plu-66e2a94d167a8b000813485d.m3u8
 #EXTINF:-1 tvg-id="TheJudgeJudyChannel.us@SD" tvg-name="The Judge Judy Channel" tvg-logo="https://i.imgur.com/RhD7gIW.png" tvg-country="US" tvg-language="eng" group-title="🌍 Серіали | EN",The Judge Judy Channel
 https://jmp2.uk/plu-6283d51144ad8f0007fa382d.m3u8
-#EXTINF:-1 tvg-id="TheLWord.se@NO" tvg-name="The L Word" tvg-logo="https://images.pluto.tv/channels/693ae48864476d678e9b6235/colorLogoPNG_1768226798170.png" tvg-country="SE" tvg-language="eng;nor" group-title="🌍 Серіали | EN",The L Word
-https://jmp2.uk/plu-693ae4b616c2bba998852c21.m3u8
+#EXTINF:-1 tvg-id="TheLWord.se@DK" tvg-name="The L Word" tvg-logo="https://images.pluto.tv/channels/693ae48864476d678e9b6235/colorLogoPNG_1768226798170.png" tvg-country="SE" tvg-language="eng;dan" group-title="🌍 Серіали | EN",The L Word
+https://jmp2.uk/plu-693ae48864476d678e9b6235.m3u8
 #EXTINF:-1 tvg-id="TheLoop.us@SD" tvg-name="The Loop" tvg-logo="https://i.imgur.com/iyYLuJj.png" tvg-country="US" tvg-language="eng" group-title="🌍 Серіали | EN",The Loop
 https://tgn.bozztv.com/watc57/watc57-theloop/watc57-theloop/index.m3u8
 #EXTINF:-1 tvg-id="TheNewDetectives.us@CA" tvg-name="The New Detectives" tvg-logo="https://i.imgur.com/GLXg9ge.png" tvg-country="US" tvg-language="eng" group-title="🌍 Серіали | EN",The New Detectives
@@ -456,8 +454,6 @@ https://origin.dpsgo.com/ssai/event/f4TrySe8SoiGF8Lu3EIq1g/master.m3u8
 https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8
 #EXTINF:-1 tvg-id="90210.de@DACH" tvg-name="90210" tvg-logo="https://i.imgur.com/xqo5PxO.png" tvg-country="DE" tvg-language="deu" group-title="🌍 Серіали | Інші мови",90210
 https://jmp2.uk/plu-65a67dd13af63d0008257f17.m3u8
-#EXTINF:-1 tvg-id="AcapulcoShore.us@LatAm" tvg-name="Acapulco Shore Pluto TV" tvg-logo="https://i.imgur.com/D2jgGOi.png" tvg-country="US" tvg-language="spa" group-title="🌍 Серіали | Інші мови",Acapulco Shore Pluto TV
-https://jmp2.uk/plu-61a52615cbef2500072876e2.m3u8
 #EXTINF:-1 tvg-id="AlerteaMalibu.us@France" tvg-name="Alerte à Malibu" tvg-logo="https://i.imgur.com/hBiB6uk.png" tvg-country="US" tvg-language="fra" group-title="🌍 Серіали | Інші мови",Alerte à Malibu
 https://jmp2.uk/plu-60afaa535580be0007ac9ee4.m3u8
 #EXTINF:-1 tvg-id="AllehassenChris.de@DACH" tvg-name="Alle hassen Chris" tvg-logo="https://images.pluto.tv/channels/622f6e1e2792150007e0b2ff/colorLogoPNG.png" tvg-country="DE" tvg-language="deu" group-title="🌍 Серіали | Інші мови",Alle hassen Chris
@@ -525,8 +521,8 @@ https://jmp2.uk/plu-61f1d27a189ed10007b7393e.m3u8
 https://jmp2.uk/plu-5f9992c685a2a80007fa414a.m3u8
 #EXTINF:-1 tvg-id="ElComisario.us@Spain" tvg-name="El Comisario" tvg-logo="https://i.imgur.com/XYt8utn.png" tvg-country="US" tvg-language="spa" group-title="🌍 Серіали | Інші мови",El Comisario
 https://jmp2.uk/plu-60c343007bcabe0007242aa6.m3u8
-#EXTINF:-1 tvg-id="Elencantadordeperros.us@Spain" tvg-name="El Encantador de Perros" tvg-logo="https://i.imgur.com/hYqjQ1n.png" tvg-country="US" tvg-language="spa" group-title="🌍 Серіали | Інші мови",El Encantador de Perros
-https://jmp2.uk/plu-61099f2b40d0640007fc5aa2.m3u8
+#EXTINF:-1 tvg-id="Elencantadordeperros.us@Spain" tvg-name="El encantador de perros" tvg-logo="https://i.imgur.com/hYqjQ1n.png" tvg-country="US" tvg-language="spa" group-title="🌍 Серіали | Інші мови",El encantador de perros
+https://jmp2.uk/plu-60e45687313c5f0007bc8e94.m3u8
 #EXTINF:-1 tvg-id="Empenosalobestia.us@Spain" tvg-name="Empeños a lo bestia" tvg-logo="https://i.imgur.com/EOttSdW.png" tvg-country="US" tvg-language="spa" group-title="🌍 Серіали | Інші мови",Empeños a lo bestia
 https://jmp2.uk/plu-60218baa464ef900073168c1.m3u8
 #EXTINF:-1 tvg-id="FailArmy.us@Italy" tvg-name="Failarmy" tvg-logo="https://i.imgur.com/VIpQJxL.png" tvg-country="US" tvg-language="ita" group-title="🌍 Серіали | Інші мови",Failarmy
@@ -582,7 +578,7 @@ https://jmp2.uk/plu-60549d97cd7b090007c73314.m3u8
 #EXTINF:-1 tvg-id="LesNouveauxDetectives.us@France" tvg-name="Les Nouveaux Detectives" tvg-logo="https://i.imgur.com/ego8ozn.png" tvg-country="US" tvg-language="fra" group-title="🌍 Серіали | Інші мови",Les Nouveaux Detectives
 https://jmp2.uk/plu-5f8edb6df1ebb800072edf10.m3u8
 #EXTINF:-1 tvg-id="LosarchivosdelFBI.us@Spain" tvg-name="Los archivos del FBI" tvg-logo="https://i.imgur.com/eDCdJO2.png" tvg-country="US" tvg-language="spa" group-title="🌍 Серіали | Інші мови",Los archivos del FBI
-https://jmp2.uk/plu-5f1acbed25948a0007ffbe65.m3u8
+https://jmp2.uk/plu-5e67d41b93312100076f3fca.m3u8
 #EXTINF:-1 tvg-id="LosAsesinatosdeMidsomer.us@Spain" tvg-name="Los Asesinatos de Midsomer" tvg-logo="https://i.imgur.com/JIbupT1.png" tvg-country="US" tvg-language="spa" group-title="🌍 Серіали | Інші мови",Los Asesinatos de Midsomer
 https://jmp2.uk/plu-5f1aca8310a30e00074fab92.m3u8
 #EXTINF:-1 tvg-id="LouisLaBrocante.us@France" tvg-name="Louis La Brocante" tvg-logo="https://i.imgur.com/I1w7rFb.png" tvg-country="US" tvg-language="fra" group-title="🌍 Серіали | Інші мови",Louis La Brocante
@@ -607,8 +603,8 @@ https://jmp2.uk/plu-5e46e64dc73db400094b5f0b.m3u8
 https://stream1.antenaplay.ro/live/MireasaExtra/playlist.m3u8
 #EXTINF:-1 tvg-id="PlutoTVMisteriosMedicos.us@SD" tvg-name="Misterios Medicos" tvg-logo="https://i.imgur.com/1WDFKF0.png" tvg-country="US" tvg-language="spa" group-title="🌍 Серіали | Інші мови",Misterios Medicos
 https://jmp2.uk/plu-5f230e416b68ff00075b0139.m3u8
-#EXTINF:-1 tvg-id="Misteriossinresolver.us@SD" tvg-name="Misterios sin Resolver" tvg-logo="https://i.imgur.com/8mnvubb.png" tvg-country="US" tvg-language="spa" group-title="🌍 Серіали | Інші мови",Misterios sin Resolver
-https://jmp2.uk/plu-5f610042272f68000867685b.m3u8
+#EXTINF:-1 tvg-id="Misteriossinresolver.us@SD" tvg-name="Misterios sin resolver" tvg-logo="https://i.imgur.com/8mnvubb.png" tvg-country="US" tvg-language="spa" group-title="🌍 Серіали | Інші мови",Misterios sin resolver
+https://jmp2.uk/plu-5f4d882d5233170007ee880e.m3u8
 #EXTINF:-1 tvg-id="MTVAreyoutheOne.us@BR" tvg-name="MTV Are you the One?" tvg-logo="https://i.imgur.com/kMB42wV.png" tvg-country="US" tvg-language="por" group-title="🌍 Серіали | Інші мови",MTV Are you the One?
 https://jmp2.uk/plu-5f6108d8cc331900075e98e4.m3u8
 #EXTINF:-1 tvg-id="MTVComoEx.us@BR" tvg-name="MTV Com o Ex" tvg-logo="https://i.imgur.com/sWqnNPm.png" tvg-country="US" tvg-language="por" group-title="🌍 Серіали | Інші мови",MTV Com o Ex
@@ -713,12 +709,14 @@ https://jmp2.uk/plu-6806d570c178637410ae4962.m3u8
 https://jmp2.uk/plu-65662f8a2c46f300088a84cc.m3u8
 #EXTINF:-1 tvg-id="PlutoTVSeriesLatinas.us@LatAm" tvg-name="Pluto TV Series Latinas" tvg-logo="https://i.imgur.com/hxl6Ctq.png" tvg-country="US" tvg-language="spa" group-title="🌍 Серіали | Інші мови",Pluto TV Series Latinas
 https://jmp2.uk/plu-5dd837642c6e9300098ad484.m3u8
+#EXTINF:-1 tvg-id="PlutoTVSitcoms.de@DACH" tvg-name="Pluto TV Sitcoms" tvg-logo="https://i.imgur.com/YzrUL8P.png" tvg-country="DE" tvg-language="deu" group-title="🌍 Серіали | Інші мови",Pluto TV Sitcoms
+https://jmp2.uk/plu-5d767ab2b456c8cf265ce921.m3u8
 #EXTINF:-1 tvg-id="PlutoTVStarTrek.de@DACH" tvg-name="Pluto TV Star Trek" tvg-logo="https://images.pluto.tv/channels/6152ee71bf99590007893a11/colorLogoPNG.png" tvg-country="DE" tvg-language="deu" group-title="🌍 Серіали | Інші мови",Pluto TV Star Trek
 https://jmp2.uk/plu-6152ee71bf99590007893a11.m3u8
 #EXTINF:-1 tvg-id="PlutoTVStarTrek.se@DK" tvg-name="Pluto TV Star Trek" tvg-logo="https://images.pluto.tv/channels/61c1979dfa307000070bbe4d/colorLogoPNG.png" tvg-country="SE" tvg-language="dan" group-title="🌍 Серіали | Інші мови",Pluto TV Star Trek
 https://jmp2.uk/plu-61c1979dfa307000070bbe4d.m3u8
-#EXTINF:-1 tvg-id="StarTrek.us@BR" tvg-name="Pluto TV Star Trek" tvg-logo="https://i.imgur.com/8cvXYiT.png" tvg-country="US" tvg-language="por" group-title="🌍 Серіали | Інші мови",Pluto TV Star Trek
-https://jmp2.uk/plu-5f99ac4fded33000078f29ab.m3u8
+#EXTINF:-1 tvg-id="StarTrek.us@LatAm" tvg-name="Pluto TV Star Trek" tvg-logo="https://i.imgur.com/8cvXYiT.png" tvg-country="US" tvg-language="spa" group-title="🌍 Серіали | Інші мови",Pluto TV Star Trek
+https://jmp2.uk/plu-5ec5761aabe4690007f6e047.m3u8
 #EXTINF:-1 tvg-id="PlutoTVSeriesAcao.us@BR" tvg-name="Pluto TV Séries Ação" tvg-logo="https://images.pluto.tv/channels/6474ab1da51cb80008bfb5f4/colorLogoPNG.png" tvg-country="US" tvg-language="por" group-title="🌍 Серіали | Інші мови",Pluto TV Séries Ação
 https://jmp2.uk/plu-6474ab1da51cb80008bfb5f4.m3u8
 #EXTINF:-1 tvg-id="PlutoTVSeriesComedia.us@BR" tvg-name="Pluto TV Séries Comédia" tvg-logo="https://i.imgur.com/INcTSkj.png" tvg-country="US" tvg-language="por" group-title="🌍 Серіали | Інші мови",Pluto TV Séries Comédia

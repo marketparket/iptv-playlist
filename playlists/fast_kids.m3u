@@ -23,6 +23,8 @@ https://jmp2.uk/stvp-IN4600009F9
 https://jmp2.uk/stvp-IN2500003JW
 #EXTINF:-1 tvg-chno="1821" tvg-id="IN800021X7" tvg-name="Epic Kids" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN800021X7_20260722T004233SQUARE.png" tvg-country="IN" tvg-language="" group-title="🌎 FAST Дитячі",Epic Kids
 https://jmp2.uk/stvp-IN800021X7
+#EXTINF:-1 tvg-chno="2026" tvg-id="USBD25000138Y" tvg-name="At Home with Family Handyman" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD25000138Y_20240520T221410SQUARE.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Дитячі",At Home with Family Handyman
+https://jmp2.uk/stvp-USBD25000138Y
 #EXTINF:-1 tvg-chno="2675" tvg-id="USBB3500003D6" tvg-name="Family Ties" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB3500003D6_20260421T142903SQUARE.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Дитячі",Family Ties
 https://jmp2.uk/stvp-USBB3500003D6
 #EXTINF:-1 tvg-chno="2841" tvg-id="US490000330" tvg-name="Family Feud Classic" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US490000330_20260421T141754SQUARE.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Дитячі",Family Feud Classic
@@ -75,8 +77,6 @@ https://live-content.xumo.com/186/content/XM0VW6ACKFMLRJ/26059459/master.m3u8
 https://epg.provider.plex.tv/library/parts/647f8d22a2fc3fadb4721685-686452b8fbd6d9b449de2be3/?X-Plex-Token=_J5xsc7yVZMx-3xguJ3j
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-63dea56a2a2abb171ff6dadf" tvg-name="ANIME x HIDIVE" tvg-logo="https://provider-static.plex.tv/6/epg/channels/logos/gracenote/666de197b5e5c34842b3a94ae5a12634.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Дитячі",ANIME x HIDIVE
 https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-63dea56a2a2abb171ff6dadf/?X-Plex-Token=_J5xsc7yVZMx-3xguJ3j
-#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-632270e3e67cf9cd9011fce1" tvg-name="At Home with Family Handyman" tvg-logo="https://provider-static.plex.tv/epg/cms/production/32fbd65b-0339-4652-989a-de219133f7ec/at-home-w-fhm_logo_dark_1500x1000.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Дитячі",At Home with Family Handyman
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-632270e3e67cf9cd9011fce1/?X-Plex-Token=_J5xsc7yVZMx-3xguJ3j
 #EXTINF:-1 tvg-id="64305451fc3be5947773c339-69333216ac5b3f9f53442374" tvg-name="Baby Einstein" tvg-logo="https://provider-static.plex.tv/epg/cms/production/e757f7e3-f3de-46f5-b6e0-9aa42bdb61d1/BabyEinstein_logo_1500x1000_light.png.png" tvg-country="GB" tvg-language="" group-title="🌎 FAST Дитячі",Baby Einstein
 https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-69333216ac5b3f9f53442374/?X-Plex-Token=_J5xsc7yVZMx-3xguJ3j
 #EXTINF:-1 tvg-id="64305451fc3be5947773c339-60d4eddeb2fdec002c141137" tvg-name="BABY SHARK TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f8f7c285-f574-4037-84cd-131a22066e57/Channel_Logo_dark_1500x1000_.png" tvg-country="GB" tvg-language="" group-title="🌎 FAST Дитячі",BABY SHARK TV
@@ -113,8 +113,6 @@ https://d38d8jwr5u7ckx.cloudfront.net/v1/master/2235ea0b65a152869ea53a8429808cfe
 https://wurljansonmedia.global.transmit.live/hls/69023f1166b49dcc2386bae5/playlist.m3u8
 #EXTINF:-1 tvg-id="99991761" tvg-name="Teletubbies" tvg-logo="https://image.xumo.com/v1/channels/channel/99991761/168x168.png?type=color_onBlack" tvg-country="US" tvg-language="" group-title="🌎 FAST Дитячі",Teletubbies
 https://live-content.xumo.com/1854/content/XM0R199GWRPIO1/25616572/master.m3u8
-#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-689fb7110a486aeba3c7917c" tvg-name="The Addams Family" tvg-logo="https://provider-static.plex.tv/epg/cms/production/ae901652-7714-41cd-8ff7-cb31fb07f6df/AddamsFamily_logo_Attribution_-_Carl_HoffelderRDX.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Дитячі",The Addams Family
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-689fb7110a486aeba3c7917c/?X-Plex-Token=_J5xsc7yVZMx-3xguJ3j
 #EXTINF:-1 tvg-id="64305451fc3be5947773c339-670858335b42d01c9391e325" tvg-name="The Kids in the Hall" tvg-logo="https://provider-static.plex.tv/epg/cms/production/60b4e759-0db0-40cc-ac85-8f0a1d3e2628/FilmRise_KidsInTheHall_Logo_WhiteRDX.png" tvg-country="GB" tvg-language="" group-title="🌎 FAST Дитячі",The Kids in the Hall
 https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-670858335b42d01c9391e325/?X-Plex-Token=_J5xsc7yVZMx-3xguJ3j
 #EXTINF:-1 tvg-id="tiny-pop" tvg-name="Tiny Pop" tvg-logo="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork-negative/3e1f26f4-f027-4c8f-b43c-3ab15af7252f.png" tvg-country="GB" tvg-language="" group-title="🌎 FAST Дитячі",Tiny Pop

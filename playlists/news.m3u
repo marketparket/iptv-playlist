@@ -343,6 +343,8 @@ https://stream.vocl.com/hls/lindelltv/index.m3u8
 https://a928c0678d284da5b383f29ecc5dfeec.msvdn.net/live/S57315730/8kTBWibNteJA/playlist.m3u8
 #EXTINF:-1 tvg-id="LiveNOWfromFOX.us@SD" tvg-name="LiveNOW from FOX" tvg-logo="https://i.imgur.com/1JnyzHv.png" tvg-country="US" tvg-language="eng" group-title="🌍 Новини",LiveNOW from FOX
 https://aka-live1050.delivery.roku.com/eaf7d889-16e0-4c14-a299-a2932df9f467/t2-origin/out/v1/live.m3u8
+#EXTINF:-1 tvg-id="LRTRadijas.lt@SD" tvg-name="LRT Radijas" tvg-logo="https://i.imgur.com/gYoaqju.png" tvg-country="LT" tvg-language="lit" group-title="🌍 Новини",LRT Radijas
+https://stream-live.lrt.lt/radijas/master.m3u8
 #EXTINF:-1 tvg-id="M95TelevisionMarbella.es@SD" tvg-name="M95 Televisión Marbella" tvg-logo="https://i.imgur.com/RzAkP1V.png" tvg-country="ES" tvg-language="spa" group-title="🌍 Новини",M95 Televisión Marbella
 https://limited2.todostreaming.es/live/m95-livestream.m3u8
 #EXTINF:-1 tvg-id="MartinCountyTV.us@SD" tvg-name="Martin County MCTV (Martin County FL)" tvg-logo="https://i.imgur.com/7VzlbLp.png" tvg-country="US" tvg-language="eng" group-title="🌍 Новини",Martin County MCTV (Martin County FL)

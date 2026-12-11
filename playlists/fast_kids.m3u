@@ -5,10 +5,10 @@ https://jmp2.uk/plu-6a7066a121d112e4a8635f36.m3u8
 https://jmp2.uk/plu-608181d420fc8500075f612a.m3u8
 #EXTINF:-1 tvg-chno="365" tvg-id="69aadcdb6c0414a7ecb56ede" tvg-name="Pluto TV Anime Retro" tvg-logo="https://images.pluto.tv/channels/69aadcdb6c0414a7ecb56ede/colorLogoPNG_1784711119803.png" tvg-country="FR" tvg-language="" group-title="🌎 FAST Дитячі",Pluto TV Anime Retro
 https://jmp2.uk/plu-69aadcdb6c0414a7ecb56ede.m3u8
-#EXTINF:-1 tvg-chno="374" tvg-id="6888928eb52fb742416673d2" tvg-name="Mattel Junior" tvg-logo="https://images.pluto.tv/channels/6888928eb52fb742416673d2/colorLogoPNG_1765806188472.png" tvg-country="ES" tvg-language="" group-title="🌎 FAST Дитячі",Mattel Junior
-https://jmp2.uk/plu-6888928eb52fb742416673d2.m3u8
 #EXTINF:-1 tvg-chno="590" tvg-id="611e6ddc7fcd580007d1eb5f" tvg-name="Pluto TV Kids Club" tvg-logo="https://images.pluto.tv/channels/611e6ddc7fcd580007d1eb5f/colorLogoPNG_1748852055317.png" tvg-country="FR" tvg-language="" group-title="🌎 FAST Дитячі",Pluto TV Kids Club
 https://jmp2.uk/plu-611e6ddc7fcd580007d1eb5f.m3u8
+#EXTINF:-1 tvg-chno="605" tvg-id="686e74b0e48af72bc266e798" tvg-name="Mattel Junior" tvg-logo="https://images.pluto.tv/channels/686e74b0e48af72bc266e798/colorLogoPNG_1765806081318.png" tvg-country="FR" tvg-language="" group-title="🌎 FAST Дитячі",Mattel Junior
+https://jmp2.uk/plu-686e74b0e48af72bc266e798.m3u8
 #EXTINF:-1 tvg-chno="627" tvg-id="5f92b625c1ffbc0007e60c37" tvg-name="Pluto TV Kids Collection" tvg-logo="https://images.pluto.tv/channels/5f92b625c1ffbc0007e60c37/colorLogoPNG-1608309673073.png" tvg-country="FR" tvg-language="" group-title="🌎 FAST Дитячі",Pluto TV Kids Collection
 https://jmp2.uk/plu-5f92b625c1ffbc0007e60c37.m3u8
 #EXTINF:-1 tvg-chno="645" tvg-id="5f8ecb336537e8000764a17f" tvg-name="Pluto TV Junior" tvg-logo="https://images.pluto.tv/channels/5f8ecb336537e8000764a17f/colorLogoPNG_1748328452590.png" tvg-country="FR" tvg-language="" group-title="🌎 FAST Дитячі",Pluto TV Junior
@@ -27,8 +27,6 @@ https://jmp2.uk/stvp-IN800021X7
 https://jmp2.uk/stvp-USBD25000138Y
 #EXTINF:-1 tvg-chno="2675" tvg-id="USBB3500003D6" tvg-name="Family Ties" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB3500003D6_20260421T142903SQUARE.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Дитячі",Family Ties
 https://jmp2.uk/stvp-USBB3500003D6
-#EXTINF:-1 tvg-chno="2840" tvg-id="US5000053YV" tvg-name="Family Feud" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US5000053YV_20261016T175648SQUARE.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Дитячі",Family Feud
-https://jmp2.uk/stvp-US5000053YV
 #EXTINF:-1 tvg-chno="2841" tvg-id="US490000330" tvg-name="Family Feud Classic" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US490000330_20260421T141754SQUARE.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Дитячі",Family Feud Classic
 https://jmp2.uk/stvp-US490000330
 #EXTINF:-1 tvg-chno="3202" tvg-id="US11000020V" tvg-name="It’s Anime" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US11000020V_20260609T035031SQUARE.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Дитячі",It’s Anime
@@ -47,6 +45,8 @@ https://jmp2.uk/stvp-US2900015RO
 https://jmp2.uk/plu-6a3c5fa46276c42ac6726b27.m3u8
 #EXTINF:-1 tvg-chno="4118" tvg-id="b5cde121f98257329346020e2a60295a" tvg-name="Moonbug Kids" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b5cde121f98257329346020e2a60295a/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1684954939211_MOONBUG_ROKU_LOGO_EPG_2023MONO.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Дитячі",Moonbug Kids
 https://jmp2.uk/rok-b5cde121f98257329346020e2a60295a.m3u8
+#EXTINF:-1 tvg-chno="4122" tvg-id="GB500007VM" tvg-name="Family Feud" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB500007VM_20250513T005729SQUARE.png" tvg-country="GB" tvg-language="" group-title="🌎 FAST Дитячі",Family Feud
+https://jmp2.uk/stvp-GB500007VM
 #EXTINF:-1 tvg-chno="4189" tvg-id="DE2000011C5" tvg-name="AKIBA Anime" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE2000011C5_20260929T040358SQUARE.png" tvg-country="DE" tvg-language="" group-title="🌎 FAST Дитячі",AKIBA Anime
 https://jmp2.uk/stvp-DE2000011C5
 #EXTINF:-1 tvg-chno="4190" tvg-id="ES300029LP" tvg-name="Anime Visión" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES300029LP_20250326T013525SQUARE.png" tvg-country="ES" tvg-language="" group-title="🌎 FAST Дитячі",Anime Visión
@@ -77,6 +77,8 @@ https://jmp2.uk/stvp-DEBA3300040CR
 https://jmp2.uk/rok-ec2faed50af3503e934f0c342a7952fe.m3u8
 #EXTINF:-1 tvg-id="99991253" tvg-name="All Babies Channel" tvg-logo="https://image.xumo.com/v1/channels/channel/99991253/168x168.png?type=color_onBlack" tvg-country="US" tvg-language="" group-title="🌎 FAST Дитячі",All Babies Channel
 https://live-content.xumo.com/186/content/XM0DA32NF46SLA/26129607/master.m3u8
+#EXTINF:-1 tvg-id="barbie-friends-rakuten-tv" tvg-name="Barbie & Friends" tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork-negative/7b4a665a-d3f8-4b27-a89b-7a6d9c07044e.png" tvg-country="GB" tvg-language="" group-title="🌎 FAST Дитячі",Barbie & Friends
+https://barbie-friends-rakuten-tv-uk.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-7628-playout/master.m3u8?ads.amznbrmid&ads.amznregion&ads.amznslots&ads.app_bundle=&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.app_version&ads.brand_name&ads.content_livestream=0&ads.content_url=rakuten.tv&ads.device_lmt=1&ads.device_make&ads.device_model&ads.device_year&ads.did&ads.env=prod&ads.extra_eids&ads.gam_correlator&ads.gdpr_consent&ads.google_ad_manager_nonce&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=51.89.194.151&ads.market=uk&ads.network_name=RakutenTV&ads.os_language&ads.placement=1&ads.platform=web&ads.player_height&ads.player_width&ads.pod_type=playerpage_midroll&ads.ppid&ads.prodq=1&ads.rating=7&ads.rtv_channel_id=7628&ads.rtv_channel_name=barbie-friends-rakuten-tv_uk&ads.rtv_content_id=7628&ads.rtv_content_language=en&ads.rtv_language=en&ads.rtvid=271858&ads.streaming_id=7e8ba4a0-9c5b-40ec-98b4-5b6d78187c67&ads.tivo_devcountry&ads.tivo_devmakedate&ads.tivo_mvpd&ads.tivo_platform&ads.tivo_usid&ads.tivo_uxloc&ads.user_type=visitor&channel_id=7628&publishing_platform_id=5&tenant_identifier=rtv
 #EXTINF:-1 tvg-id="99951584" tvg-name="Barney And Friends" tvg-logo="https://image.xumo.com/v1/channels/channel/99951584/168x168.png?type=color_onBlack" tvg-country="US" tvg-language="" group-title="🌎 FAST Дитячі",Barney And Friends
 https://live-content.xumo.com/1854/content/XM04YSUHTI0H7B/28977253/master.m3u8
 #EXTINF:-1 tvg-id="715948" tvg-name="Family Unscripted" tvg-logo="https://canvas-lb.tubitv.com/opts/g-TnN7dezapq7Q==/6ea6276d-0cdb-4348-a68f-5b6cc575c8cb/CHgQeDoFMS4xLjlAAQ==" tvg-country="US" tvg-language="" group-title="🌎 FAST Дитячі",Family Unscripted

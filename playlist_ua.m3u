@@ -236,6 +236,8 @@ https://ext.cdn.nashnet.tv/228.0.1.60/index.m3u8
 https://dash2.antik.sk/live/test_rybalka_tv_atktv/playlist.m3u8
 #EXTINF:-1 tvg-id="UTravel.ua@SD" tvg-name="U Travel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/U_Travel.svg/1920px-U_Travel.svg.png" tvg-country="UA" tvg-language="ukr" group-title="🎥 Документальні | UA",U Travel
 http://194.213.121.1:4321/udp/228.0.0.42:1234
+#EXTINF:-1 tvg-id="DocuBox.nl@Russia" tvg-name="DocuBox Russia" tvg-logo="https://i.imgur.com/pX4U9OG.png" tvg-country="NL" tvg-language="rus" group-title="🎥 Документальні | RU озвучка",DocuBox Russia
+http://194.213.121.1:4321/udp/228.0.0.226:1234
 #EXTINF:-1 tvg-id="PatefonaTV.il@SD" tvg-name="Patefona TV" tvg-logo="https://patefona.com/img/icon-512.png" tvg-country="IL" tvg-language="eng;rus" group-title="🎥 Документальні | RU озвучка",Patefona TV
 https://tv.patefona.com/tv/live.m3u8
 #EXTINF:-1 tvg-chno="53" tvg-id="kinoliving" tvg-name="Kinoliving" tvg-logo="https://iptvx.one/picons/kinoliving.png" tvg-country="UA" tvg-language="" group-title="🇺🇦 Кіно (нестабільні)",Kinoliving

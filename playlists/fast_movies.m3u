@@ -27,8 +27,6 @@ https://jmp2.uk/plu-5dd6ed41526c77000941411c.m3u8
 https://jmp2.uk/plu-6a329ace8b8fb5b94c6910eb.m3u8
 #EXTINF:-1 tvg-chno="204" tvg-id="6a300571cdfd39da91df9159" tvg-name="Pluto TV Crime Thrillers" tvg-logo="https://images.pluto.tv/channels/6a300571cdfd39da91df9159/colorLogoPNG_1784552750944.png" tvg-country="GB" tvg-language="" group-title="🌎 FAST Фільми",Pluto TV Crime Thrillers
 https://jmp2.uk/plu-6a300571cdfd39da91df9159.m3u8
-#EXTINF:-1 tvg-chno="208" tvg-id="68f0f7dea362b63a8df50bd4" tvg-name="Dr. Quinn Medicine Woman" tvg-logo="https://images.pluto.tv/channels/68f0f7dea362b63a8df50bd4/colorLogoPNG_1762757713795.png" tvg-country="SE" tvg-language="" group-title="🌎 FAST Фільми",Dr. Quinn Medicine Woman
-https://jmp2.uk/plu-68f0f7dea362b63a8df50bd4.m3u8
 #EXTINF:-1 tvg-chno="232" tvg-id="5f1ac2591dd8880007bb7d6d" tvg-name="Pluto TV Cine Acción" tvg-logo="https://images.pluto.tv/channels/5f1ac2591dd8880007bb7d6d/colorLogoPNG_1733440545178.png" tvg-country="ES" tvg-language="" group-title="🌎 FAST Фільми",Pluto TV Cine Acción
 https://jmp2.uk/plu-5f1ac2591dd8880007bb7d6d.m3u8
 #EXTINF:-1 tvg-chno="234" tvg-id="65251c3a9c7aeb00083741c9" tvg-name="Téléfilms de Noël by Pluto TV" tvg-logo="https://images.pluto.tv/channels/65251c3a9c7aeb00083741c9/colorLogoPNG.png" tvg-country="FR" tvg-language="" group-title="🌎 FAST Фільми",Téléfilms de Noël by Pluto TV
@@ -53,6 +51,8 @@ https://jmp2.uk/stvp-KRBC32000191N
 https://jmp2.uk/stvp-KR12000017G
 #EXTINF:-1 tvg-chno="744" tvg-id="KRBC3200004D1" tvg-name="MDSSPHERE MOVIES" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/KRBC3200004D1_20261026T044606SQUARE.png" tvg-country="KR" tvg-language="" group-title="🌎 FAST Фільми",MDSSPHERE MOVIES
 https://jmp2.uk/stvp-KRBC3200004D1
+#EXTINF:-1 tvg-chno="799" tvg-id="6a2b0f2509705ebdf781231d" tvg-name="Dr. Quinn Medicine Woman" tvg-logo="https://images.pluto.tv/channels/6a2b0f2509705ebdf781231d/colorLogoPNG_1782946772357.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Фільми",Dr. Quinn Medicine Woman
+https://jmp2.uk/plu-6a2b0f2509705ebdf781231d.m3u8
 #EXTINF:-1 tvg-chno="810" tvg-id="698392af0cca0cc3458666ab" tvg-name="AdoroCinema" tvg-logo="https://images.pluto.tv/channels/698392af0cca0cc3458666ab/colorLogoPNG_1772734593144.png" tvg-country="BR" tvg-language="" group-title="🌎 FAST Фільми",AdoroCinema
 https://jmp2.uk/plu-698392af0cca0cc3458666ab.m3u8
 #EXTINF:-1 tvg-chno="1002" tvg-id="IN38000072R" tvg-name="The Movie Club" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN38000072R_20261208T045027SQUARE.png" tvg-country="IN" tvg-language="" group-title="🌎 FAST Фільми",The Movie Club

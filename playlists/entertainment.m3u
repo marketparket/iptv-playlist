@@ -261,7 +261,7 @@ https://webtvstream.bhtelecom.ba/funbox.m3u8
 #EXTINF:-1 tvg-id="Fuse.us@East" tvg-name="Fuse" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c2/Fuse_Black_Logo_2017.png" tvg-country="US" tvg-language="eng" group-title="🌍 Розваги",Fuse
 http://23.237.104.106:8080/USA_FUSE/index.m3u8
 #EXTINF:-1 tvg-id="FXLatinAmerica.us@Panregional" tvg-name="FX Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" tvg-country="US" tvg-language="spa" group-title="🌍 Розваги",FX Latin America
-http://15.204.246.24:8080/FXHD/index.m3u8
+http://168.196.127.137:6001/play/a05u/index.m3u8
 #EXTINF:-1 tvg-id="FXX.us@East" tvg-name="FXX" tvg-logo="https://i.ibb.co/Q7jLGRLN/IMG-2452.png" tvg-country="US" tvg-language="eng" group-title="🌍 Розваги",FXX
 https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIyOTgiLCJjaGFpbiI6InIyIiwiZWdyZXNzSWQiOiIxOTVfNjNfMTlfMjUwXzEzMzkiLCJ0cyI6MTc5NjkzMzAxOTc3NH0
 #EXTINF:-1 tvg-id="FYI.us@East" tvg-name="FYI" tvg-logo="https://i.ibb.co/zWBsG1kx/IMG-2211.png" tvg-country="US" tvg-language="eng" group-title="🌍 Розваги",FYI
@@ -314,7 +314,7 @@ https://linear-59.frequency.stream/dist/plex/59/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="Historia.es@SD" tvg-name="Historia" tvg-logo="https://i.imgur.com/VUy8xIG.png" tvg-country="ES" tvg-language="spa" group-title="🌍 Розваги",Historia
 https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8
 #EXTINF:-1 tvg-id="HolaTVLatinAmerica.us@SD" tvg-name="Hola! TV Latin America" tvg-logo="https://i.imgur.com/i0Qexxd.png" tvg-country="US" tvg-language="spa" group-title="🌍 Розваги",Hola! TV Latin America
-http://15.204.246.24:8080/HOLATVHD/index.m3u8
+http://168.196.127.137:6001/play/a03q/index.m3u8
 #EXTINF:-1 tvg-id="HollyWire.us@SD" tvg-name="HollyWire" tvg-logo="https://i.imgur.com/oVNjFoj.png" tvg-country="US" tvg-language="eng" group-title="🌍 Розваги",HollyWire
 https://bozztv.com/hwotta/playlist/playlist.m3u8
 #EXTINF:-1 tvg-id="HotBench.us@SD" tvg-name="Hot Bench" tvg-logo="https://images.pluto.tv/channels/6036e6e7ac69c400072afca2/colorLogoPNG_1731835667408.png" tvg-country="US" tvg-language="eng" group-title="🌍 Розваги",Hot Bench
@@ -447,11 +447,11 @@ https://jmp2.uk/plu-62ac3d7dc23b400008ae5b5a.m3u8
 #EXTINF:-1 tvg-id="MTVJovenseMaes.us@BR" tvg-name="MTV Jovens e Mães" tvg-logo="https://images.pluto.tv/channels/620fdc7d8a36fc000710e3ba/colorLogoPNG.png" tvg-country="US" tvg-language="por" group-title="🌍 Розваги",MTV Jovens e Mães
 https://jmp2.uk/plu-620fdc7d8a36fc000710e3ba.m3u8
 #EXTINF:-1 tvg-id="MTVLatinAmerica.us@Panregional" tvg-name="MTV Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" tvg-country="US" tvg-language="spa" group-title="🌍 Розваги",MTV Latin America
-http://15.204.246.24:8080/MTVHD/index.m3u8
+https://streaming.onnethn.com/MTV/playlist.m3u8
 #EXTINF:-1 tvg-id="MTVOriginals.de@ES" tvg-name="MTV Originals" tvg-logo="https://i.imgur.com/qWf8Zku.png" tvg-country="DE" tvg-language="spa" group-title="🌍 Розваги",MTV Originals
 https://jmp2.uk/plu-5f1aadf373bed3000794d1d7.m3u8
-#EXTINF:-1 tvg-id="MTVPlutoTV.us@BR" tvg-name="MTV Pluto TV" tvg-logo="https://i.imgur.com/WsQRCmZ.png" tvg-country="US" tvg-language="por" group-title="🌍 Розваги",MTV Pluto TV
-https://jmp2.uk/plu-5f1212fb81e85c00077ae9ef.m3u8
+#EXTINF:-1 tvg-id="MTVPlutoTV.us@LatAm" tvg-name="MTV Pluto TV LatAm" tvg-logo="https://i.imgur.com/WsQRCmZ.png" tvg-country="US" tvg-language="spa" group-title="🌍 Розваги",MTV Pluto TV LatAm
+https://jmp2.uk/plu-5fab088b3279760007d4e4fd.m3u8
 #EXTINF:-1 tvg-id="MTVReality.us@BR" tvg-name="MTV Reality" tvg-logo="https://images.pluto.tv/channels/6493f4f566e485000853d640/colorLogoPNG.png" tvg-country="US" tvg-language="por" group-title="🌍 Розваги",MTV Reality
 https://jmp2.uk/plu-6851bdfc9ac48fde5e07f5ae.m3u8
 #EXTINF:-1 tvg-id="MTVRidiculousness.us@LatAm" tvg-name="MTV Ridiculousness" tvg-logo="https://i.imgur.com/GIKkbjT.png" tvg-country="US" tvg-language="spa" group-title="🌍 Розваги",MTV Ridiculousness
@@ -482,8 +482,8 @@ https://oitnhls.wns.live/hls/stream.m3u8
 http://23.237.104.106:8080/USA_OWN/index.m3u8
 #EXTINF:-1 tvg-id="Paradise.se@DK" tvg-name="Paradise" tvg-logo="https://images.pluto.tv/channels/629e095e511d4b00070c9f44/colorLogoPNG.png" tvg-country="SE" tvg-language="eng;dan" group-title="🌍 Розваги",Paradise
 https://jmp2.uk/plu-629e095e511d4b00070c9f44.m3u8
-#EXTINF:-1 tvg-id="ParadiseHotel.se@DK" tvg-name="Paradise Hotel" tvg-logo="https://images.pluto.tv/channels/61c19af83fae0a00078c8918/colorLogoPNG.png" tvg-country="SE" tvg-language="eng;dan" group-title="🌍 Розваги",Paradise Hotel
-https://jmp2.uk/plu-61c19af83fae0a00078c8918.m3u8
+#EXTINF:-1 tvg-id="ParadiseHotel.se@NO" tvg-name="Paradise Hotel" tvg-logo="https://images.pluto.tv/channels/61c19af83fae0a00078c8918/colorLogoPNG.png" tvg-country="SE" tvg-language="eng;nor" group-title="🌍 Розваги",Paradise Hotel
+https://jmp2.uk/plu-61c1db901346480007b7c345.m3u8
 #EXTINF:-1 tvg-id="ParadiseHotelUnderlagnerne.se@DK" tvg-name="Paradise Hotel: Under lagnerne" tvg-logo="https://images.pluto.tv/channels/662b71658dd8160008fc3abf/colorLogoPNG.png" tvg-country="SE" tvg-language="eng;dan" group-title="🌍 Розваги",Paradise Hotel: Under lagnerne
 https://jmp2.uk/plu-662b71658dd8160008fc3abf.m3u8
 #EXTINF:-1 tvg-id="ParanormalState.us@UK" tvg-name="Paranormal State" tvg-logo="https://i.imgur.com/NmxhvAE.png" tvg-country="US" tvg-language="eng" group-title="🌍 Розваги",Paranormal State

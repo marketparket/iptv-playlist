@@ -25,8 +25,6 @@ https://lsn.lv/bbcradio.m3u8?station=bbc_radio_three&bitrate=320000
 https://onic.dublin.live.stream.broadcasting.news/stream-fm104
 #EXTINF:-1 tvg-chno="3" tvg-id="France3.fr" tvg-name="France 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/France_3_2018.svg/960px-France_3_2018.svg.png" tvg-country="FR" tvg-language="fra" group-title="🌍 Загальні",France 3
 http://89.187.185.76:8080/France3/index.m3u8
-#EXTINF:-1 tvg-chno="3" tvg-id="LRTLituanica.lt" tvg-name="LRT Lituanica" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/LRT_Lituanica_Logo_2022.svg/500px-LRT_Lituanica_Logo_2022.svg.png" tvg-country="LT" tvg-language="lit" group-title="🌍 Загальні",LRT Lituanica
-https://stream-live.lrt.lt/lituanica/master.m3u8
 #EXTINF:-1 tvg-chno="3" tvg-id="MTV3.fi" tvg-name="MTV3" tvg-logo="https://i.imgur.com/kNbmc8n.png" tvg-country="FI" tvg-language="fin;swe" group-title="🌍 Загальні",MTV3
 https://live-fi.tvkaista.net/mtv3/live.m3u8?src=freetv
 #EXTINF:-1 tvg-chno="3" tvg-id="Boni-Records.com.us" tvg-name="Music Channel" tvg-logo="http://media.boni-records.com/logo.png" tvg-country="US" tvg-language="" group-title="🌍 Загальні",Music Channel
@@ -35,16 +33,14 @@ http://media.boni-records.com/index.m3u8
 https://oe24.mdn.ors.at/live/eds/oe24tv_hd/hls_nodrm/oe24tv_hd-nodrm.m3u8
 #EXTINF:-1 tvg-chno="3" tvg-id="TeleTicino.ch" tvg-name="Teleticino" tvg-logo="https://i.imgur.com/zm2ruqz.png" tvg-country="CH" tvg-language="ita" group-title="🌍 Загальні",Teleticino
 https://vstream-cdn.ch/hls/teleticino_720p/index.m3u8
-#EXTINF:-1 tvg-chno="3" tvg-id="TV2Ost.dk" tvg-name="TV 2/Øst" tvg-logo="https://i.imgur.com/H9l6Ulw.png" tvg-country="DK" tvg-language="dan" group-title="🌍 Загальні",TV 2/Øst
-http://grevsen.dk/live/catchuptv/catchuptv/16.m3u8
 #EXTINF:-1 tvg-chno="3" tvg-id="TVM3.ch" tvg-name="TVM 3" tvg-logo="https://i.imgur.com/3v6iZE6.png" tvg-country="CH" tvg-language="fra" group-title="🌍 Загальні",TVM 3
 http://livevideo.infomaniak.com/streaming/livecast/tvm3/playlist.m3u8
+#EXTINF:-1 tvg-chno="4" tvg-id="BBCRadio4FM.uk" tvg-name="BBC Radio 4" tvg-logo="https://experiencersinternational.github.io/tvsetup/tvg-ico/bbcrd4-epg.png" tvg-country="GB" tvg-language="" group-title="🌍 Загальні",BBC Radio 4
+https://lsn.lv/bbcradio.m3u8?station=bbc_radio_fourfm&bitrate=320000
 #EXTINF:-1 tvg-chno="4" tvg-id="Nelonen.fi" tvg-name="Nelonen" tvg-logo="https://i.imgur.com/BFbCyfY.png" tvg-country="FI" tvg-language="fin" group-title="🌍 Загальні",Nelonen
 https://live-fi.tvkaista.net/nelonen/live.m3u8?src=freetv
 #EXTINF:-1 tvg-chno="4" tvg-id="www.nova.ie" tvg-name="Radio Nova" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/a1/Nova-web1-228x150.jpg" tvg-country="IE" tvg-language="" group-title="🌍 Загальні",Radio Nova
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIONOVA.mp3
-#EXTINF:-1 tvg-chno="4" tvg-id="TV2Nord.dk" tvg-name="TV 2/Nord" tvg-logo="https://i.imgur.com/tEJ22UW.png" tvg-country="DK" tvg-language="dan" group-title="🌍 Загальні",TV 2/Nord
-http://grevsen.dk/live/catchuptv/catchuptv/14.m3u8
 #EXTINF:-1 tvg-chno="5" tvg-id="BBCRadio5Live.uk" tvg-name="BBC Radio 5 Live" tvg-logo="https://experiencersinternational.github.io/tvsetup/tvg-ico/bbcrd5l-epg.png" tvg-country="GB" tvg-language="" group-title="🌍 Загальні",BBC Radio 5 Live
 https://lsn.lv/bbcradio.m3u8?station=bbc_radio_five_live&bitrate=320000
 #EXTINF:-1 tvg-chno="5" tvg-id="HeartlandEastern.us" tvg-name="Heartland" tvg-logo="https://i.imgur.com/a67bbag.png" tvg-country="US" tvg-language="" group-title="🌍 Загальні",Heartland
@@ -61,8 +57,6 @@ https://live-bauerie.sharp-stream.com/NT
 https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/Revn/index.m3u8
 #EXTINF:-1 tvg-chno="6" tvg-id="RTVUtrecht.nl" tvg-name="RTV Utrecht" tvg-logo="https://i.imgur.com/c0I24N6.png" tvg-country="NL" tvg-language="nld" group-title="🌍 Загальні",RTV Utrecht
 http://media.rtvutrecht.nl/live/rtvutrecht/rtvutrecht/index.m3u8
-#EXTINF:-1 tvg-chno="6" tvg-id="TVMidtvest.dk" tvg-name="TV/Midt-Vest" tvg-logo="https://i.imgur.com/OU7xIVa.png" tvg-country="DK" tvg-language="dan" group-title="🌍 Загальні",TV/Midt-Vest
-http://grevsen.dk/live/catchuptv/catchuptv/13.m3u8
 #EXTINF:-1 tvg-chno="7" tvg-id="BBCRadio1Xtra.uk" tvg-name="BBC Radio 1Xtra" tvg-logo="https://experiencersinternational.github.io/tvsetup/tvg-ico/bbcrd1x-epg.png" tvg-country="GB" tvg-language="" group-title="🌍 Загальні",BBC Radio 1Xtra
 https://lsn.lv/bbcradio.m3u8?station=bbc_1xtra&bitrate=320000
 #EXTINF:-1 tvg-chno="7" tvg-id="q102.ie" tvg-name="Dublin's Q102" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e7/Dublins_Q102_Logo.png" tvg-country="IE" tvg-language="" group-title="🌍 Загальні",Dublin's Q102
@@ -71,8 +65,6 @@ https://onic.dublin.live.stream.broadcasting.news/stream-q102
 https://d1chghleocc9sm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-evfku205gqrtf/Live.m3u8
 #EXTINF:-1 tvg-chno="7" tvg-id="LifeTVEurope.ee" tvg-name="Life TV Europe" tvg-logo="https://i.imgur.com/JhrTB82.png" tvg-country="EE" tvg-language="" group-title="🌍 Загальні",Life TV Europe
 https://lifetv.bitflip.ee/live/stream1.m3u8
-#EXTINF:-1 tvg-chno="7" tvg-id="TV2Ostjylland.dk" tvg-name="TV 2/Østjylland" tvg-logo="https://i.imgur.com/qEUXjHp.png" tvg-country="DK" tvg-language="dan" group-title="🌍 Загальні",TV 2/Østjylland
-http://grevsen.dk/live/catchuptv/catchuptv/17.m3u8
 #EXTINF:-1 tvg-chno="7" tvg-id="TV5.fi" tvg-name="TV5 Finland" tvg-logo="https://i.imgur.com/MoukyGs.png" tvg-country="FI" tvg-language="fin" group-title="🌍 Загальні",TV5 Finland
 https://live-fi.tvkaista.net/tv5/live.m3u8?src=freetv
 #EXTINF:-1 tvg-chno="7" tvg-id="" tvg-name="ČT sport Plus" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ct-sport-cz.png" tvg-country="CZ" tvg-language="" group-title="🌍 Загальні",ČT sport Plus
@@ -133,6 +125,8 @@ https://jmp2.uk/plu-62cbef9ebb857100072fc187.m3u8
 https://sktv.mxnticek.eu/new/stream.php?ch=STVR%20Live
 #EXTINF:-1 tvg-chno="20" tvg-id="TA3.sk" tvg-name="TA3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/slovakia/ta3-sk.png" tvg-country="SK" tvg-language="slk" group-title="🌍 Загальні",TA3
 https://sktv.mxnticek.eu/new/stream.php?ch=TA3
+#EXTINF:-1 tvg-chno="21" tvg-id="PrimaMax.cz" tvg-name="Prima MAX" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/prima-max-cz.png" tvg-country="CZ" tvg-language="ces" group-title="🌍 Загальні",Prima MAX
+https://sktv.mxnticek.eu/new/stream.php?ch=PrimaMax
 #EXTINF:-1 tvg-chno="27" tvg-id="CFSKDT.ca" tvg-name="Global News Saskatoon" tvg-logo="https://i.imgur.com/IpfmG93.png" tvg-country="CA" tvg-language="" group-title="🌍 Загальні",Global News Saskatoon
 https://jmp2.uk/plu-62cc00359cb58900088dc840.m3u8
 #EXTINF:-1 tvg-chno="28" tvg-id="TV2000.va" tvg-name="TV 2000" tvg-logo="https://i.imgur.com/x7RaK3a.png" tvg-country="IT" tvg-language="" group-title="🌍 Загальні",TV 2000
@@ -205,8 +199,8 @@ https://streamsrv2.nets-sr.com:19360/4youtv/4youtv.m3u8
 https://load-balancer.azotosolutions.com/cdnedge37/canale50/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal7TeleValencia.es@SD" tvg-name="7 TeleValencia" tvg-logo="https://i.imgur.com/ILfXDRs.png" tvg-country="ES" tvg-language="spa;cat" group-title="🌍 Загальні",7 TeleValencia
 https://play.cdn.enetres.net/9E9557EFCEBB43A89CEC8FBD3C500247022/028/playlist.m3u8
-#EXTINF:-1 tvg-id="7TV.es@Cordoba" tvg-name="7TV" tvg-logo="https://i.imgur.com/rnzMR9R.png" tvg-country="ES" tvg-language="spa" group-title="🌍 Загальні",7TV
-https://streaming004.gestec-video.com/hls/7TVCORDOBA.m3u8
+#EXTINF:-1 tvg-id="7TV.es@Andalucia" tvg-name="7TV" tvg-logo="https://i.imgur.com/rnzMR9R.png" tvg-country="ES" tvg-language="spa" group-title="🌍 Загальні",7TV
+https://especial7tv.gestec-video.com/hls/regional.m3u8
 #EXTINF:-1 tvg-id="8LaMarinaTV.es@SD" tvg-name="8 La Marina TV" tvg-logo="https://i.imgur.com/BTJvvBK.png" tvg-country="ES" tvg-language="spa" group-title="🌍 Загальні",8 La Marina TV
 https://streaming005.gestec-video.com/hls/canal24.m3u8
 #EXTINF:-1 tvg-id="ANoveTV.es@SD" tvg-name="A Nove TV" tvg-logo="https://i.ibb.co/JKpTCwP/LOGO-TV-SOMBRA.png" tvg-country="ES" tvg-language="glg" group-title="🌍 Загальні",A Nove TV
@@ -316,7 +310,7 @@ https://a-cdn.klowdtv.com/live1/awe_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="AWEInternational.us@SD" tvg-name="AWE International" tvg-logo="https://i.imgur.com/VhxtMUQ.png" tvg-country="US" tvg-language="eng" group-title="🌍 Загальні",AWE International
 https://a-cdn.klowdtv.com/live1/aweint/playlist.m3u8
 #EXTINF:-1 tvg-id="AWEPlus.us@SD" tvg-name="AWE Plus" tvg-logo="https://i.imgur.com/hL8i7Ar.png" tvg-country="US" tvg-language="eng" group-title="🌍 Загальні",AWE Plus
-https://a-cdn.klowdtv.com/live1/awee/playlist.m3u8
+https://a-cdn.herringnetwork.com/affiliate/awee/playlist.m3u8
 #EXTINF:-1 tvg-id="AzStarTV.ca@SD" tvg-name="Az Star TV" tvg-logo="https://i.imgur.com/di3XX5L.png" tvg-country="CA" tvg-language="aze" group-title="🌍 Загальні",Az Star TV
 http://live.azstartv.com/azstar/smil:azstar.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AzzurraTV.it@SD" tvg-name="Azzurra TV" tvg-logo="https://i.imgur.com/qWIZNEc.png" tvg-country="IT" tvg-language="ita" group-title="🌍 Загальні",Azzurra TV
@@ -598,8 +592,6 @@ https://nlb2-live.emitstream.com/hls/3mn7wpcv7hbmxmdzaxap/master.m3u8
 http://ms2.mx-cd.net/tv/Omroep_Helmond.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="DiyaTV.us@SD" tvg-name="Diya TV" tvg-logo="https://i.imgur.com/1fC7tqH.png" tvg-country="US" tvg-language="eng;hin;pan" group-title="🌍 Загальні",Diya TV
 https://stream.diyatvinc.com/diya.m3u8
-#EXTINF:-1 tvg-id="dlaCiebietv.pl@SD" tvg-name="dlaCiebie.tv" tvg-logo="https://i.imgur.com/Tf32BJa.png" tvg-country="PL" tvg-language="pol" group-title="🌍 Загальні",dlaCiebie.tv
-https://6034e09794f07.streamlock.net/tv/dlaCiebieTv/playlist.m3u8
 #EXTINF:-1 tvg-id="DrGMedicalExaminer.pl@HD" tvg-name="Dr G Medical Examiner" tvg-logo="" tvg-country="PL" tvg-language="pol" group-title="🌍 Загальні",Dr G Medical Examiner
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883008
 #EXTINF:-1 tvg-id="SachsenFernsehenDresden.de@SD" tvg-name="Dresden Fernsehen" tvg-logo="https://i.imgur.com/rnvprGj.png" tvg-country="DE" tvg-language="deu" group-title="🌍 Загальні",Dresden Fernsehen
@@ -1139,8 +1131,10 @@ https://stream.polar.cz/polar/polarlive-1/playlist.m3u8
 http://92.114.85.87:8012/play/a006/index.m3u8
 #EXTINF:-1 tvg-id="Polsat1.pl@SD" tvg-name="Polsat 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Polsat_1_2021_gradient.svg/960px-Polsat_1_2021_gradient.svg.png" tvg-country="PL" tvg-language="pol" group-title="🌍 Загальні",Polsat 1
 https://raw.githubusercontent.com/yaskar661-lgtm/poland-iptv/refs/heads/main/test/polsat1.m3u8
-#EXTINF:-1 tvg-id="PolsatRodzina.pl@HD" tvg-name="Polsat Rodzina HD" tvg-logo="https://i.imgur.com/IS0AW48.png" tvg-country="PL" tvg-language="pol" group-title="🌍 Загальні",Polsat Rodzina HD
-http://92.114.85.87:8014/play/a00i/index.m3u8
+#EXTINF:-1 tvg-id="PolsatGames.pl@HD" tvg-name="Polsat Games HD" tvg-logo="https://i.imgur.com/OSCrBvh.png" tvg-country="PL" tvg-language="pol" group-title="🌍 Загальні",Polsat Games HD
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F426276697
+#EXTINF:-1 tvg-id="PolsatRodzina.pl@SD" tvg-name="Polsat Rodzina" tvg-logo="https://i.imgur.com/IS0AW48.png" tvg-country="PL" tvg-language="pol" group-title="🌍 Загальні",Polsat Rodzina
+http://92.5.166.217:3000/direct/4044346484
 #EXTINF:-1 tvg-id="PolsatX.pl@SD" tvg-name="Polsat X" tvg-logo="https://i.imgur.com/8juCHsb.png" tvg-country="PL" tvg-language="pol" group-title="🌍 Загальні",Polsat X
 https://bingbang.kotmiuaczek.workers.dev/?id=1594464
 #EXTINF:-1 tvg-id="PopularTVCantabria.es@SD" tvg-name="Popular TV Cantabria" tvg-logo="https://i.imgur.com/amgBFmH.png" tvg-country="ES" tvg-language="spa" group-title="🌍 Загальні",Popular TV Cantabria
@@ -1165,9 +1159,6 @@ http://88.212.15.50/live/prima_love_cz_avc/index.m3u8
 #EXTINF:-1 tvg-id="PrimaloveSK.sk@SD" tvg-name="Prima love SK" tvg-logo="https://www.jojgroup.sk/wp-content/uploads/PRIMA-LOVE-1.png" tvg-country="SK" tvg-language="slk" group-title="🌍 Загальні",Prima love SK
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.15.50/live/prima_love_avc_25p/playlist.m3u8
-#EXTINF:-1 tvg-id="PrimaMax.cz@SD" tvg-name="Prima Max" tvg-logo="https://i.imgur.com/ePrdyLi.png" tvg-country="CZ" tvg-language="ces" group-title="🌍 Загальні",Prima Max
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://88.212.15.50/live/test_prima_max_cz/playlist.m3u8
 #EXTINF:-1 tvg-id="PrimaShow.cz@SD" tvg-name="Prima Show" tvg-logo="https://i.imgur.com/XbwAwkp.png" tvg-country="CZ" tvg-language="ces" group-title="🌍 Загальні",Prima Show
 http://88.212.15.50/live/test_prima_show_hevc_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="PrimaSK.sk@HD" tvg-name="Prima SK" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fc/PRIMA_SK_logo_RGB.png" tvg-country="SK" tvg-language="slk" group-title="🌍 Загальні",Prima SK

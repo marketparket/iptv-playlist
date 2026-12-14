@@ -108,8 +108,7 @@ https://livestream.telvue.com/billerica3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/pl
 #EXTINF:-1 tvg-id="BEKNews.us@SD" tvg-name="BEK TV News" tvg-logo="https://i.imgur.com/m80uxdz.png" tvg-country="US" tvg-language="eng" group-title="🌍 Новини",BEK TV News
 https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEeast.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="BFMBusiness.fr@SD" tvg-name="BFM Business" tvg-logo="https://i.imgur.com/psqIHn4.png" tvg-country="FR" tvg-language="fra" group-title="🌍 Новини",BFM Business
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_BUSINESS/index.m3u8?end=END&start=LIVE
+https://live-cdn-stream-euw1.bfmb.bct.nextradiotv.com/master.m3u8
 #EXTINF:-1 tvg-id="BFMDICIAlpesduSud.fr@SD" tvg-name="BFM DICI Alpes du Sud" tvg-logo="https://i.imgur.com/bV77l68.png" tvg-country="FR" tvg-language="fra" group-title="🌍 Новини",BFM DICI Alpes du Sud
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_DICI_ALPESDUSUD/index.m3u8?end=END&start=LIVE
@@ -123,8 +122,7 @@ https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFMGRANDLILLE/index.m3u8?end=END&sta
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFMGRANDLITTORAL/index.m3u8?end=END&start=LIVE
 #EXTINF:-1 tvg-id="BFMLyon.fr@SD" tvg-name="BFM Lyon" tvg-logo="https://i.imgur.com/0uiiZRo.png" tvg-country="FR" tvg-language="fra" group-title="🌍 Новини",BFM Lyon
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_LYON/index.m3u8?end=END&start=LIVE
+https://live-cdn-bfmtvlyo-euw1.bfmtv.bct.nextradiotv.com/master.m3u8
 #EXTINF:-1 tvg-id="BFMMarseille.fr@SD" tvg-name="BFM Marseille" tvg-logo="https://i.imgur.com/h7t0l6q.png" tvg-country="FR" tvg-language="fra" group-title="🌍 Новини",BFM Marseille
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_MARSEILLEPROV/index.m3u8?end=END&start=LIVE
@@ -263,10 +261,10 @@ http://video.ct-n.com/live/web2stream/playlist.m3u8
 http://video.ct-n.com/live/ctnstream/playlist_DVR.m3u8
 #EXTINF:-1 tvg-id="CypressChannel36.us@SD" tvg-name="Cypress Public Access Channel 36 (Cypress CA)" tvg-logo="https://i.imgur.com/vOvoHBC.png" tvg-country="US" tvg-language="eng" group-title="🌍 Новини",Cypress Public Access Channel 36 (Cypress CA)
 https://livestream-us-east-edge-2.granicusops.com/live/cypressca/live-1-a/playlist.m3u8
+#EXTINF:-1 tvg-id="DCC.us@SD" tvg-name="DC Council Channel" tvg-logo="https://i.imgur.com/YBWbiWZ.png" tvg-country="US" tvg-language="eng" group-title="🌍 Новини",DC Council Channel
+https://video.oct.dc.gov/out/u/15_12.m3u8
 #EXTINF:-1 tvg-id="DCCouncilHearingRoom120.us@SD" tvg-name="DC.gov Council Hearing Room 120 (Washington DC)" tvg-logo="https://i.imgur.com/8fljC7g.png" tvg-country="US" tvg-language="eng" group-title="🌍 Новини",DC.gov Council Hearing Room 120 (Washington DC)
 https://video.oct.dc.gov/out/u/97_12.m3u8
-#EXTINF:-1 tvg-id="DCC.us@SD" tvg-name="DC.gov DCC (Washington DC)" tvg-logo="https://i.imgur.com/YBWbiWZ.png" tvg-country="US" tvg-language="eng" group-title="🌍 Новини",DC.gov DCC (Washington DC)
-https://video.oct.dc.gov/out/u/DCC.m3u8
 #EXTINF:-1 tvg-id="Denver8TV.us@SD" tvg-name="Denver 8 TV (Denver CO)" tvg-logo="https://i.imgur.com/wMIy5jb.png" tvg-country="US" tvg-language="eng" group-title="🌍 Новини",Denver 8 TV (Denver CO)
 https://cdn3.wowza.com/5/bGZUOHp2TnhudnM2/denver/G0080_002/playlist.m3u8
 #EXTINF:-1 tvg-id="DerryTV17.us@SD" tvg-name="DerryTV 17" tvg-logo="https://i.imgur.com/MRR6UL3.png" tvg-country="US" tvg-language="eng" group-title="🌍 Новини",DerryTV 17
@@ -466,6 +464,10 @@ https://livestream.telvue.com/ogat1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlis
 https://live.palitranews.ge/hls/palitratv/index.m3u8
 #EXTINF:-1 tvg-id="PBCTVChannel20.us@SD" tvg-name="Palm Beach County TV Channel 20 (Palm Beach County FL)" tvg-logo="https://i.imgur.com/2bGBbOZ.png" tvg-country="US" tvg-language="eng" group-title="🌍 Новини",Palm Beach County TV Channel 20 (Palm Beach County FL)
 https://pbcvideostreams1.pbc.gov/memfs/1af49f9a-6b90-4ec2-a640-7f65ceebed4a.m3u8
+#EXTINF:-1 tvg-id="Parlamentsfernsehen1.de@SD" tvg-name="Parlamentsfernsehen 1" tvg-logo="https://i.imgur.com/mksEgwx.png" tvg-country="DE" tvg-language="deu" group-title="🌍 Новини",Parlamentsfernsehen 1
+https://cldf-hlsgw.r53.cdn.tv1.eu/1000153copo/hk1.m3u8
+#EXTINF:-1 tvg-id="PascoTV.us@SD" tvg-name="Pasco TV (Pasco County FL)" tvg-logo="https://i.imgur.com/CM91sME.png" tvg-country="US" tvg-language="eng" group-title="🌍 Новини",Pasco TV (Pasco County FL)
+https://cpcdn.azureedge.net/PASCOCOFLLIVE1/PASCOCOFLLIVE1/playlist.m3u8
 #EXTINF:-1 tvg-id="PayvandTV.us@SD" tvg-name="Payvand TV" tvg-logo="https://i.imgur.com/A4gqEmG.png" tvg-country="US" tvg-language="eng" group-title="🌍 Новини",Payvand TV
 https://tgn.bozztv.com/cus01/ucur1/Payvand/index.m3u8
 #EXTINF:-1 tvg-id="PHLgovTV.us@SD" tvg-name="PHLgovTV" tvg-logo="https://i.imgur.com/BmNc3hu.png" tvg-country="US" tvg-language="eng" group-title="🌍 Новини",PHLgovTV

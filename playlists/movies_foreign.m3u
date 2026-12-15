@@ -96,6 +96,8 @@ https://d2tv4k5moji5m7.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://dz05z8iljgvbe.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="FlicksofFury.us@SD" tvg-name="Flicks of Fury" tvg-logo="https://i.imgur.com/rtL5L81.png" tvg-country="US" tvg-language="eng" group-title="🌍 Фільми | EN",Flicks of Fury
 https://jmp2.uk/plu-58e55b14ad8e9c364d55f717.m3u8
+#EXTINF:-1 tvg-id="FreeTVMovies10Stars.il@SD" tvg-name="FreeTV Movies 10 Stars" tvg-logo="https://antifriz.tv/storage/images/channel_logos/eea82b9c9355872e3b5d457aee38184c.png" tvg-country="IL" tvg-language="eng;heb" group-title="🌍 Фільми | EN",FreeTV Movies 10 Stars
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_10/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="FreeTVMoviesFeelGood.il@SD" tvg-name="FreeTV Movies Feel Good" tvg-logo="https://antifriz.tv/storage/images/channel_logos/a120d1faf7d9b1335944a248a25844bf.png" tvg-country="IL" tvg-language="eng;fra;heb" group-title="🌍 Фільми | EN",FreeTV Movies Feel Good
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="GirlfriendsFilms.us@SD" tvg-name="Girlfriends" tvg-logo="https://i.imgur.com/hCcdrOv.png" tvg-country="US" tvg-language="eng" group-title="🌍 Фільми | EN",Girlfriends
@@ -214,8 +216,8 @@ https://jmp2.uk/plu-68c01afa3efb41cd9759dafb.m3u8
 https://jmp2.uk/plu-62ea3f8a38acc80007072d26.m3u8
 #EXTINF:-1 tvg-id="PlutoTVIcons.us@SD" tvg-name="Pluto TV Icons" tvg-logo="https://images.pluto.tv/channels/64b585f84ea480000838e446/colorLogoPNG.png" tvg-country="US" tvg-language="eng" group-title="🌍 Фільми | EN",Pluto TV Icons
 https://jmp2.uk/plu-64b585f84ea480000838e446.m3u8
-#EXTINF:-1 tvg-id="PlutoTVJohnWayne.se@NO" tvg-name="Pluto TV John Wayne" tvg-logo="https://images.pluto.tv/channels/655ca7aa635c3c000855d655/colorLogoPNG.png" tvg-country="SE" tvg-language="eng;nor" group-title="🌍 Фільми | EN",Pluto TV John Wayne
-https://jmp2.uk/plu-655ca99dfbc15b00081f209c.m3u8
+#EXTINF:-1 tvg-id="PlutoTVJohnWayne.se@DK" tvg-name="Pluto TV John Wayne" tvg-logo="https://images.pluto.tv/channels/655ca7aa635c3c000855d655/colorLogoPNG.png" tvg-country="SE" tvg-language="eng;dan" group-title="🌍 Фільми | EN",Pluto TV John Wayne
+https://jmp2.uk/plu-655ca7aa635c3c000855d655.m3u8
 #EXTINF:-1 tvg-id="PlutoTVKomedi.se@SE" tvg-name="Pluto TV Komedi" tvg-logo="https://images.pluto.tv/channels/61c0b36d18447e000717d686/colorLogoPNG.png" tvg-country="SE" tvg-language="eng;swe" group-title="🌍 Фільми | EN",Pluto TV Komedi
 https://jmp2.uk/plu-61c0b36d18447e000717d686.m3u8
 #EXTINF:-1 tvg-id="PlutoTVKultfilmer.se@NO" tvg-name="Pluto TV Kultfilmer" tvg-logo="https://images.pluto.tv/channels/63dbe80f60bc8f0008aa7c78/colorLogoPNG.png" tvg-country="SE" tvg-language="eng;nor" group-title="🌍 Фільми | EN",Pluto TV Kultfilmer
@@ -230,8 +232,8 @@ https://jmp2.uk/plu-69aee8a1acb7eb0bb68df641.m3u8
 https://jmp2.uk/plu-630f1e6073bd1800082107f0.m3u8
 #EXTINF:-1 tvg-id="PlutoTVRomance.us@US" tvg-name="Pluto TV Romance" tvg-logo="https://i.imgur.com/GJBxfyf.png" tvg-country="US" tvg-language="eng" group-title="🌍 Фільми | EN",Pluto TV Romance
 https://jmp2.uk/plu-5a66795ef91fef2c7031c599.m3u8
-#EXTINF:-1 tvg-id="PlutoTVRomantik.se@SE" tvg-name="Pluto TV Romantik" tvg-logo="https://images.pluto.tv/channels/63a1c954d3897300079fcb12/colorLogoPNG_1767773445743.png" tvg-country="SE" tvg-language="eng;swe" group-title="🌍 Фільми | EN",Pluto TV Romantik
-https://jmp2.uk/plu-63a19da6847a090007f230da.m3u8
+#EXTINF:-1 tvg-id="PlutoTVRomantik.se@DK" tvg-name="Pluto TV Romantik" tvg-logo="https://images.pluto.tv/channels/63a1c954d3897300079fcb12/colorLogoPNG_1767773445743.png" tvg-country="SE" tvg-language="eng;dan" group-title="🌍 Фільми | EN",Pluto TV Romantik
+https://jmp2.uk/plu-63a1c954d3897300079fcb12.m3u8
 #EXTINF:-1 tvg-id="PlutoTVSciFi.us@CA" tvg-name="Pluto TV Sci-fi" tvg-logo="https://i.imgur.com/vSzd5m7.png" tvg-country="US" tvg-language="eng" group-title="🌍 Фільми | EN",Pluto TV Sci-fi
 https://jmp2.uk/plu-66166cb1307fa30008f275e7.m3u8
 #EXTINF:-1 tvg-id="PlutoTVSherlock.de@GB" tvg-name="Pluto TV Sherlock" tvg-logo="https://i.imgur.com/SL3FNcm.png" tvg-country="DE" tvg-language="eng" group-title="🌍 Фільми | EN",Pluto TV Sherlock
@@ -273,8 +275,8 @@ http://85.237.89.159:3342/ar-s/STAR-Action-HD/index.m3u8
 #EXTINF:-1 tvg-id="StarChannel.bg@SD" tvg-name="Star Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" tvg-country="BG" tvg-language="bul;eng" group-title="🌍 Фільми | EN",Star Channel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://213.91.179.28:8000/play/a0c9
-#EXTINF:-1 tvg-id="StarTrekMovies.se@DK" tvg-name="Star Trek Movies" tvg-logo="https://images.pluto.tv/channels/6400c281dff38e00083f59da/colorLogoPNG.png" tvg-country="SE" tvg-language="eng;dan" group-title="🌍 Фільми | EN",Star Trek Movies
-https://jmp2.uk/plu-6400c281dff38e00083f59da.m3u8
+#EXTINF:-1 tvg-id="StarTrekMovies.se@NO" tvg-name="Star Trek Movies" tvg-logo="https://images.pluto.tv/channels/6400c281dff38e00083f59da/colorLogoPNG.png" tvg-country="SE" tvg-language="eng;nor" group-title="🌍 Фільми | EN",Star Trek Movies
+https://jmp2.uk/plu-6400c228498393000878a9b7.m3u8
 #EXTINF:-1 tvg-id="StarTrekDeepSpaceNine.us@SD" tvg-name="Star Trek: Deep Space Nine" tvg-logo="https://images.pluto.tv/channels/65c69bbfd77d450008c7ffee/colorLogoPNG_1758310416057.png" tvg-country="US" tvg-language="eng" group-title="🌍 Фільми | EN",Star Trek: Deep Space Nine
 https://jmp2.uk/plu-65c69bbfd77d450008c7ffee.m3u8
 #EXTINF:-1 tvg-id="StarTrekTheNextGeneration.us@SD" tvg-name="Star Trek: The Next Generation" tvg-logo="https://images.pluto.tv/channels/695c32e61ca20bb8ca802eb9/colorLogoPNG_1768440087394.png" tvg-country="US" tvg-language="eng" group-title="🌍 Фільми | EN",Star Trek: The Next Generation
@@ -440,6 +442,8 @@ https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/624da1cd2
 http://45.70.201.81:8000/play/a010/index.m3u8
 #EXTINF:-1 tvg-id="AXN.br@SD" tvg-name="AXN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" tvg-country="BR" tvg-language="por" group-title="🌍 Фільми | Інші мови",AXN
 http://170.83.16.50/AXN/index.m3u8
+#EXTINF:-1 tvg-id="AXN.pt@SD" tvg-name="AXN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" tvg-country="PT" tvg-language="por" group-title="🌍 Фільми | Інші мови",AXN
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F538838100d0590731cf6d
 #EXTINF:-1 tvg-id="AXNAsia.sg@Vietnam" tvg-name="AXN Asia Vietnam" tvg-logo="https://i.imgur.com/w1nRcsf.png" tvg-country="SG" tvg-language="vie" group-title="🌍 Фільми | Інші мови",AXN Asia Vietnam
 http://antm.dynu.net:14285/rtp/232.84.1.14:8058
 #EXTINF:-1 tvg-id="AXNBlack.us@Poland" tvg-name="AXN Black Poland" tvg-logo="https://i.imgur.com/Peo1QiZ.png" tvg-country="US" tvg-language="pol" group-title="🌍 Фільми | Інші мови",AXN Black Poland
@@ -456,7 +460,8 @@ http://92.114.85.87:8014/play/a004/index.m3u8
 #EXTINF:-1 tvg-id="B4UBhojpuri.in@SD" tvg-name="B4U Bhojpuri" tvg-logo="https://i.imgur.com/NwOQUDp.png" tvg-country="IN" tvg-language="bho" group-title="🌍 Фільми | Інші мови",B4U Bhojpuri
 https://cdnb4u.wiseplayout.com/B4U_Bhojpuri/master.m3u8
 #EXTINF:-1 tvg-id="B4UKadak.in@SD" tvg-name="B4U Kadak" tvg-logo="https://dtil.tmsimg.com/assets/s142695_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="hin" group-title="🌍 Фільми | Інші мови",B4U Kadak
-https://cdn.pishow.tv/ott/live/227/master.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+https://fta.ektv.in/live/44/44_0.m3u8
 #EXTINF:-1 tvg-id="B4UMovies.in@India" tvg-name="B4U Movies" tvg-logo="https://dtil.tmsimg.com/assets/s140063_ld_h9_aa.png?lock=720x540" tvg-country="IN" tvg-language="hin" group-title="🌍 Фільми | Інші мови",B4U Movies
 https://cdn.pishow.tv/ott/live/419/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="BBC Drama – Pluto TV" tvg-logo="https://i.imgur.com/CrAqXHJ.png" tvg-country="" tvg-language="" group-title="🌍 Фільми | Інші мови",BBC Drama – Pluto TV
@@ -496,6 +501,8 @@ http://213.91.179.28:8000/play/a05i
 https://cafefhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="CanalCineDios.co@SD" tvg-name="Canal Cine Dios" tvg-logo="https://i.imgur.com/S4xqZgV.png" tvg-country="CO" tvg-language="spa" group-title="🌍 Фільми | Інші мови",Canal Cine Dios
 https://canal.mediaserver.com.co/live/cinedios.m3u8
+#EXTINF:-1 tvg-id="CanalPlusActionEurope.nl@Austria" tvg-name="Canal+ Action Europe Austria" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Canal%2B_Action_2024.svg/1920px-Canal%2B_Action_2024.svg.png" tvg-country="NL" tvg-language="ger" group-title="🌍 Фільми | Інші мови",Canal+ Action Europe Austria
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3856042964fb24f530c4bc
 #EXTINF:-1 tvg-id="" tvg-name="Car Chase – Pluto TV" tvg-logo="https://i.imgur.com/F1jXkhK.png" tvg-country="" tvg-language="" group-title="🌍 Фільми | Інші мови",Car Chase – Pluto TV
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/65a939fad77d450008863835/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-id="" tvg-name="Case Pazzesche – Pluto TV" tvg-logo="https://i.imgur.com/v8IDWwX.png" tvg-country="" tvg-language="" group-title="🌍 Фільми | Інші мови",Case Pazzesche – Pluto TV
@@ -522,6 +529,8 @@ https://jmp2.uk/plu-5d8d164d92e97a5e107638d2.m3u8
 https://jmp2.uk/plu-5f5136317aedfb0007016f93.m3u8
 #EXTINF:-1 tvg-id="CinePremiere.us@SD" tvg-name="Cine Premiere" tvg-logo="https://i.imgur.com/PdhWTO6.png" tvg-country="US" tvg-language="spa" group-title="🌍 Фільми | Інші мови",Cine Premiere
 https://jmp2.uk/plu-5cf968040ab7d8f181e6a68b.m3u8
+#EXTINF:-1 tvg-id="CinePlusClassic.fr@SD" tvg-name="Cine+ Classic" tvg-logo="https://i.imgur.com/y2zeLS3.jpeg" tvg-country="FR" tvg-language="fra" group-title="🌍 Фільми | Інші мови",Cine+ Classic
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027
 #EXTINF:-1 tvg-id="cinebox.bg@SD" tvg-name="cine.box" tvg-logo="" tvg-country="BG" tvg-language="bul" group-title="🌍 Фільми | Інші мови",cine.box
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://212.70.131.37:8000/play/a08b
@@ -532,12 +541,18 @@ http://168.196.127.137:6001/play/a08o/index.m3u8
 #EXTINF:-1 tvg-id="Cinema.mn@SD" tvg-name="Cinema" tvg-logo="https://i.imgur.com/yib6dM2.png" tvg-country="MN" tvg-language="mon" group-title="🌍 Фільми | Інші мови",Cinema
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn1.skygo.mn/live/disk1/CinemaTV/HLS-FTA/CinemaTV.m3u8
+#EXTINF:-1 tvg-id="Cinema1.ae@SD" tvg-name="Cinema 1" tvg-logo="https://i.imgur.com/qvfmqE1.png" tvg-country="AE" tvg-language="ara" group-title="🌍 Фільми | Інші мови",Cinema 1
+http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8
+#EXTINF:-1 tvg-id="Cinema2.ae@SD" tvg-name="Cinema 2" tvg-logo="https://i.imgur.com/rOvgTZf.png" tvg-country="AE" tvg-language="ara" group-title="🌍 Фільми | Інші мови",Cinema 2
+http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8
 #EXTINF:-1 tvg-id="PlutoTVCinemaItalianoItaly.it" tvg-name="Cinema Italiano – Pluto TV" tvg-logo="https://i.imgur.com/drDX5DC.png" tvg-country="" tvg-language="" group-title="🌍 Фільми | Інші мови",Cinema Italiano – Pluto TV
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608aa7d8359b270007861489/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-id="CineMaraton.ro@SD" tvg-name="CineMaraton" tvg-logo="https://i.imgur.com/BY8UZa0.png" tvg-country="RO" tvg-language="ron" group-title="🌍 Фільми | Інші мови",CineMaraton
 https://live.colatvromania.com/cinemaraton/manifest
 #EXTINF:-1 tvg-id="CinemaratonPlus.ro@HD" tvg-name="Cinemaraton Plus" tvg-logo="https://assets.antenaplay.ro/2026/03/10/RMNdkVBCTNfsogsYqHaB.png" tvg-country="RO" tvg-language="ron" group-title="🌍 Фільми | Інші мови",Cinemaraton Plus
 https://hls02ns.antenaplay.ro/hls/cinemaraton-plus-hd/index.m3u8
+#EXTINF:-1 tvg-id="Cinemax.br@SD" tvg-name="Cinemax" tvg-logo="https://i.imgur.com/cZWoJWD.png" tvg-country="BR" tvg-language="por" group-title="🌍 Фільми | Інші мови",Cinemax
+https://streaming.sattvgo.com.br/CINEMAX/playlist.m3u8
 #EXTINF:-1 tvg-id="Cinemax2.cz@Romania" tvg-name="Cinemax 2 Romania" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Cinemax_2_%282016%29.png/960px-Cinemax_2_%282016%29.png" tvg-country="CZ" tvg-language="ron" group-title="🌍 Фільми | Інші мови",Cinemax 2 Romania
 https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/xmas2/usergendxt1v8klq6rnd.m3u8
 #EXTINF:-1 tvg-id="CinemaxLatinAmerica.us@HD" tvg-name="Cinemax Latin America HD" tvg-logo="https://i.imgur.com/cZWoJWD.png" tvg-country="US" tvg-language="spa" group-title="🌍 Фільми | Інші мови",Cinemax Latin America HD
@@ -655,8 +670,9 @@ http://88.212.7.14/live/film_plus_hun_atk/index.m3u8
 #EXTINF:-1 tvg-id="Film4.hu@SD" tvg-name="Film4" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/19/Film4_2026.svg/revision/latest?cb=20260903130958" tvg-country="HU" tvg-language="hun" group-title="🌍 Фільми | Інші мови",Film4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/film4_hun/index.m3u8
-#EXTINF:-1 tvg-id="FILMBOXPlusComedy.pl@Poland" tvg-name="FILMBOX+ Comedy" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png" tvg-country="PL" tvg-language="pol" group-title="🌍 Фільми | Інші мови",FILMBOX+ Comedy
-http://92.114.85.87:8008/play/a009/index.m3u8
+#EXTINF:-1 tvg-id="FILMBOXPlusComedy.pl@Magyar" tvg-name="FILMBOX+ Comedy Magyar" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png" tvg-country="PL" tvg-language="hun" group-title="🌍 Фільми | Інші мови",FILMBOX+ Comedy Magyar
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+http://88.212.15.50/live/test_filmbox_family_hun_atk_1200/playlist.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusEmotion.pl@Hungary" tvg-name="FILMBOX+ Emotion Hungary" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png" tvg-country="PL" tvg-language="hun" group-title="🌍 Фільми | Інші мови",FILMBOX+ Emotion Hungary
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://88.212.15.50/live/test_filmbox_extra_hd_hun_atk_1200/playlist.m3u8
@@ -698,6 +714,8 @@ https://stream.hrbtv.net/yspd/playlist.m3u8
 http://88.212.15.50/live/test_hbo_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="HBO.ro@SD" tvg-name="HBO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" tvg-country="RO" tvg-language="ron" group-title="🌍 Фільми | Інші мови",HBO
 https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/h1/usergendx172s9rnd.m3u8
+#EXTINF:-1 tvg-id="HBO2.br@SD" tvg-name="HBO 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png" tvg-country="BR" tvg-language="por" group-title="🌍 Фільми | Інші мови",HBO 2
+https://streaming.sattvgo.com.br/HBO2/playlist.m3u8
 #EXTINF:-1 tvg-id="HBO2.cz@SD" tvg-name="HBO 2" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8f/HBO_2_%28Metallic%29.png/revision/latest/scale-to-width-down/1000?cb=20190715122226" tvg-country="CZ" tvg-language="ces" group-title="🌍 Фільми | Інші мови",HBO 2
 http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="HBO2.pl@SD" tvg-name="HBO 2" tvg-logo="https://i.imgur.com/2e3muOJ.png" tvg-country="PL" tvg-language="pol" group-title="🌍 Фільми | Інші мови",HBO 2
@@ -708,6 +726,14 @@ https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/h2/usergendxn430rnd.
 http://45.171.64.30:6060/play/a00i/index.m3u8
 #EXTINF:-1 tvg-id="HBO3.cz@SD" tvg-name="HBO 3" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/6f/HBO_3_%28Metallic%29.png/revision/latest/scale-to-width-down/1000?cb=20190715122202" tvg-country="CZ" tvg-language="ces" group-title="🌍 Фільми | Інші мови",HBO 3
 http://88.212.15.50/live/test_hbo3_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="HBO.br@HD" tvg-name="HBO HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" tvg-country="BR" tvg-language="por" group-title="🌍 Фільми | Інші мови",HBO HD
+https://streaming.sattvgo.com.br/HBO/playlist.m3u8
+#EXTINF:-1 tvg-id="HBOMundi.br@SD" tvg-name="HBO Mundi" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/HBO_Mundi.svg/960px-HBO_Mundi.svg.png" tvg-country="BR" tvg-language="por" group-title="🌍 Фільми | Інші мови",HBO Mundi
+https://streaming.sattvgo.com.br/HBO_MUNDI_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="HBOPop.br@SD" tvg-name="HBO Pop" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/HBO_Pop.svg/960px-HBO_Pop.svg.png" tvg-country="BR" tvg-language="por" group-title="🌍 Фільми | Інші мови",HBO Pop
+https://streaming.sattvgo.com.br/HBO_POP_HD/playlist.m3u8
+#EXTINF:-1 tvg-id="HBOSignature.br@SD" tvg-name="HBO Signature" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png" tvg-country="BR" tvg-language="por" group-title="🌍 Фільми | Інші мови",HBO Signature
+https://streaming.sattvgo.com.br/HBO_SIGNATURE/playlist.m3u8
 #EXTINF:-1 tvg-id="HBOXtremeLatinAmerica.us@SD" tvg-name="HBO Xtreme Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/960px-HBO_Xtreme.svg.png" tvg-country="US" tvg-language="spa" group-title="🌍 Фільми | Інші мови",HBO Xtreme Latin America
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
 https://cdnbarinas.tvzamora.com/hboxtreme/index.m3u8
@@ -1036,10 +1062,10 @@ https://jmp2.uk/plu-5de802659167b10009e7deba.m3u8
 http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5ba3fb9c4b078e0f37ad34e8/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=51&deviceId=5ba3fb9c4b078e0f37ad34e8&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&deviceLat=&deviceLon=&app_name=&appName=web&buildVersion=&appStoreUrl=&architecture=&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false
 #EXTINF:-1 tvg-id="" tvg-name="Pluto TV Staff Picks" tvg-logo="https://i.imgur.com/DFDHAT8.png" tvg-country="" tvg-language="" group-title="🌍 Фільми | Інші мови",Pluto TV Staff Picks
 http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f4d863b98b41000076cd061/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=90&deviceId=5f4d863b98b41000076cd061&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&deviceLat=&deviceLon=&app_name=&appName=web&buildVersion=&appStoreUrl=&architecture=&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false
-#EXTINF:-1 tvg-id="PlutoTVStarTrek.se@DK" tvg-name="Pluto TV Star Trek" tvg-logo="https://images.pluto.tv/channels/61c1979dfa307000070bbe4d/colorLogoPNG.png" tvg-country="SE" tvg-language="dan" group-title="🌍 Фільми | Інші мови",Pluto TV Star Trek
-https://jmp2.uk/plu-61c1979dfa307000070bbe4d.m3u8
 #EXTINF:-1 tvg-id="PlutoTVStarTrek.de@DACH" tvg-name="Pluto TV Star Trek" tvg-logo="https://images.pluto.tv/channels/6152ee71bf99590007893a11/colorLogoPNG.png" tvg-country="DE" tvg-language="deu" group-title="🌍 Фільми | Інші мови",Pluto TV Star Trek
 https://jmp2.uk/plu-6152ee71bf99590007893a11.m3u8
+#EXTINF:-1 tvg-id="PlutoTVStarTrek.se@DK" tvg-name="Pluto TV Star Trek" tvg-logo="https://images.pluto.tv/channels/61c1979dfa307000070bbe4d/colorLogoPNG.png" tvg-country="SE" tvg-language="dan" group-title="🌍 Фільми | Інші мови",Pluto TV Star Trek
+https://jmp2.uk/plu-61c1979dfa307000070bbe4d.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Pluto TV Terror" tvg-logo="https://i.imgur.com/JLgn5jC.png" tvg-country="" tvg-language="" group-title="🌍 Фільми | Інші мови",Pluto TV Terror
 http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5c6dc88fcd232425a6e0f06e/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=76&deviceId=5c6dc88fcd232425a6e0f06e&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&deviceLat=&deviceLon=&app_name=&appName=web&buildVersion=&appStoreUrl=&architecture=&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false
 #EXTINF:-1 tvg-id="PlutoTVTerrorTrash.us@BR" tvg-name="Pluto TV Terror Trash" tvg-logo="https://images.pluto.tv/channels/66aa67493a4ad2000806d91b/colorLogoPNG.png" tvg-country="US" tvg-language="por" group-title="🌍 Фільми | Інші мови",Pluto TV Terror Trash
@@ -1057,7 +1083,7 @@ https://jmp2.uk/plu-65786888b228b7000843ad9a.m3u8
 #EXTINF:-1 tvg-id="PopcornCentral.mx@SD" tvg-name="Popcorn Central" tvg-logo="https://i.imgur.com/ULGVjyC.png" tvg-country="MX" tvg-language="spa" group-title="🌍 Фільми | Інші мови",Popcorn Central
 https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8
 #EXTINF:-1 tvg-id="Primired.ar@HD" tvg-name="Primired" tvg-logo="https://primired.vercel.app/imgs/primired-logo.png" tvg-country="AR" tvg-language="spa" group-title="🌍 Фільми | Інші мови",Primired
-https://cdn.kift.live/webtv/Primired/index.m3u8
+https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-id="ProCinema.ro@SD" tvg-name="Pro Cinema" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a6/Pro_Cinema_logo_2022.svg/revision/latest/scale-to-width-down/1000?cb=20220419100521" tvg-country="RO" tvg-language="ron" group-title="🌍 Фільми | Інші мови",Pro Cinema
 https://live.colatvromania.com/procinema/manifest
 #EXTINF:-1 tvg-id="PublicMovies.in@SD" tvg-name="Public Movies" tvg-logo="https://dtil.tmsimg.com/assets/s143686_ld_h9_aa.png?lock=720x540" tvg-country="IN" tvg-language="kan" group-title="🌍 Фільми | Інші мови",Public Movies
@@ -1142,6 +1168,8 @@ http://138.121.15.230:9002/STAR-CHANNEL/index.m3u8
 http://15.204.246.24:8080/STARCHANNELHD/index.m3u8
 #EXTINF:-1 tvg-id="StarMaaMovies.in@HD" tvg-name="Star Maa Movies HD" tvg-logo="https://dtil.tmsimg.com/assets/s143825_ld_h15_aa.png?lock=720x540" tvg-country="IN" tvg-language="tel" group-title="🌍 Фільми | Інші мови",Star Maa Movies HD
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b2628000.m3u8
+#EXTINF:-1 tvg-id="StarMoviesMiddleEast.ae@SD" tvg-name="Star Movies Middle East" tvg-logo="https://i.imgur.com/JhT3k6R.png" tvg-country="AE" tvg-language="ara" group-title="🌍 Фільми | Інші мови",Star Movies Middle East
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Star Trek: The Original Series – Pluto TV" tvg-logo="https://i.imgur.com/VnUrFqB.png" tvg-country="" tvg-language="" group-title="🌍 Фільми | Інші мови",Star Trek: The Original Series – Pluto TV
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/6581a09edfed030008e12b39/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-id="" tvg-name="Storia – Pluto TV" tvg-logo="https://i.imgur.com/w5BYvsz.png" tvg-country="" tvg-language="" group-title="🌍 Фільми | Інші мови",Storia – Pluto TV

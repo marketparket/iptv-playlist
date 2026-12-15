@@ -198,11 +198,11 @@ https://tv.patefona.com/tv/live.m3u8
 http://138.201.201.47/playlist.php?id=viasat_kino
 #EXTINF:-1 tvg-id="CTVDlaCiebieTV.ee@SD" tvg-name="CTV Dla Ciebie TV" tvg-logo="https://ukrtvr.org/images/%D0%A1%D1%83%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B5/CTV%20-%20Dla%20Ciebie%20TV.png" tvg-country="EE" tvg-language="ukr;pol" group-title="📺 Серіали | UA",CTV Dla Ciebie TV
 http://90.183.52.46:4000/play/a065/index.m3u8
-#EXTINF:-1 tvg-chno="78" tvg-id="Nickelodeon.pl" tvg-name="Nickelodeon (Poland) (576i)" tvg-logo="https://i.imgur.com/E84jnP8.png" tvg-country="PL" tvg-language="pol;ukr" group-title="🧸 Дитячі | UA",Nickelodeon (Poland) (576i)
-http://92.114.85.87:8013/play/a005/index.m3u8
 #EXTINF:-1 tvg-id="Lale.ua@SD" tvg-name="Lale" tvg-logo="https://i.imgur.com/CNhqVHd.png" tvg-country="UA" tvg-language="ukr" group-title="🧸 Дитячі | UA",Lale
 #EXTVLCOPT:http-user-agent=curl/8.16.0
 https://ext.cdn.nashnet.tv/228.0.0.50/index.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.pl@SD" tvg-name="Nickelodeon" tvg-logo="https://i.imgur.com/E84jnP8.png" tvg-country="PL" tvg-language="pol;ukr" group-title="🧸 Дитячі | UA",Nickelodeon
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F5189779876700e71d303b
 #EXTINF:-1 tvg-id="PixelTV.ua@SD" tvg-name="Pixel TV" tvg-logo="https://i.imgur.com/ECro8Ah.png" tvg-country="UA" tvg-language="ukr" group-title="🧸 Дитячі | UA",Pixel TV
 https://cdn15.live-tv.cloud/ua_infinitas_tv/pixel-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="PLUSPLUS.ua@SD" tvg-name="PLUSPLUS" tvg-logo="https://i.imgur.com/9bPhStm.png" tvg-country="UA" tvg-language="ukr" group-title="🧸 Дитячі | UA",PLUSPLUS
@@ -218,6 +218,8 @@ https://dash2.antik.sk/live/test_rybalka_tv_atktv/playlist.m3u8
 http://194.213.121.1:4321/udp/228.0.0.42:1234
 #EXTINF:-1 tvg-id="DocuBox.nl@Russia" tvg-name="DocuBox Russia" tvg-logo="https://i.imgur.com/pX4U9OG.png" tvg-country="NL" tvg-language="rus" group-title="🎥 Документальні | RU озвучка",DocuBox Russia
 http://194.213.121.1:4321/udp/228.0.0.226:1234
+#EXTINF:-1 tvg-id="InvestigationDiscoveryEurope.us@SD" tvg-name="Investigation Discovery Europe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" tvg-country="US" tvg-language="eng;tur;bul;hun;ces;rus;ara;por" group-title="🎥 Документальні | RU озвучка",Investigation Discovery Europe
+http://edge01.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8
 #EXTINF:-1 tvg-id="PatefonaTV.il@SD" tvg-name="Patefona TV" tvg-logo="https://patefona.com/img/icon-512.png" tvg-country="IL" tvg-language="eng;rus" group-title="🎥 Документальні | RU озвучка",Patefona TV
 https://tv.patefona.com/tv/live.m3u8
 #EXTINF:-1 tvg-chno="53" tvg-id="kinoliving" tvg-name="Kinoliving" tvg-logo="https://iptvx.one/picons/kinoliving.png" tvg-country="UA" tvg-language="" group-title="🇺🇦 Кіно (нестабільні)",Kinoliving

@@ -17,6 +17,8 @@ https://jmp2.uk/plu-5f8ecb336537e8000764a17f.m3u8
 https://jmp2.uk/plu-67f4f99729b03f18cb36647e.m3u8
 #EXTINF:-1 tvg-chno="882" tvg-id="6a7b1e40ad0d80253c6e10ce" tvg-name="Family Feud Canada" tvg-logo="https://images.pluto.tv/channels/6a7b1e40ad0d80253c6e10ce/colorLogoPNG_1789751514509.png" tvg-country="CA" tvg-language="" group-title="🌎 FAST Дитячі",Family Feud Canada
 https://jmp2.uk/plu-6a7b1e40ad0d80253c6e10ce.m3u8
+#EXTINF:-1 tvg-chno="884" tvg-id="5ad8d54be738977e2c310940" tvg-name="Pluto TV Kids" tvg-logo="https://images.pluto.tv/channels/5ad8d54be738977e2c310940/colorLogoPNG.png" tvg-country="GB" tvg-language="" group-title="🌎 FAST Дитячі",Pluto TV Kids
+https://jmp2.uk/plu-5ad8d54be738977e2c310940.m3u8
 #EXTINF:-1 tvg-chno="1808" tvg-id="IN4600009F9" tvg-name="Hooray Kids" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4600009F9_20260623T015044SQUARE.png" tvg-country="IN" tvg-language="" group-title="🌎 FAST Дитячі",Hooray Kids
 https://jmp2.uk/stvp-IN4600009F9
 #EXTINF:-1 tvg-chno="1816" tvg-id="IN2500003JW" tvg-name="PowerKids TV" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN2500003JW_20261006T042333SQUARE.png" tvg-country="IN" tvg-language="" group-title="🌎 FAST Дитячі",PowerKids TV
@@ -67,8 +69,6 @@ https://jmp2.uk/stvp-IT2600014Z6
 https://jmp2.uk/stvp-DEBD5100001XP
 #EXTINF:-1 tvg-chno="4813" tvg-id="FRAJ38000035M" tvg-name="Pluto TV Toons" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRAJ38000035M_20250603T004908SQUARE.png" tvg-country="FR" tvg-language="" group-title="🌎 FAST Дитячі",Pluto TV Toons
 https://jmp2.uk/stvp-FRAJ38000035M
-#EXTINF:-1 tvg-chno="4821" tvg-id="ESAJ38000046O" tvg-name="Pluto TV Kids" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESAJ38000046O_20241022T050405SQUARE.png" tvg-country="ES" tvg-language="" group-title="🌎 FAST Дитячі",Pluto TV Kids
-https://jmp2.uk/stvp-ESAJ38000046O
 #EXTINF:-1 tvg-chno="4829" tvg-id="DEAJ700002N8" tvg-name="Nickelodeon Toons" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEAJ700002N8_20250603T004850SQUARE.png" tvg-country="DE" tvg-language="" group-title="🌎 FAST Дитячі",Nickelodeon Toons
 https://jmp2.uk/stvp-DEAJ700002N8
 #EXTINF:-1 tvg-chno="4859" tvg-id="DEBA3300040CR" tvg-name="Moviedome Family" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBA3300040CR_20250120T075816SQUARE.png" tvg-country="DE" tvg-language="" group-title="🌎 FAST Дитячі",Moviedome Family

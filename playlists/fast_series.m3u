@@ -1,14 +1,10 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/Plex/all.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/all.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/all.xml.gz,https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_epg.xml,https://raw.githubusercontent.com/BuddyChewChew/RakutenTV/main/epg.xml,https://raw.githubusercontent.com/JulioCesarXY/EPG-LG-Channels/main/lg_epg_us.xml,https://raw.githubusercontent.com/BuddyChewChew/xumo-playlist-generator/main/playlists/xumo_epg.xml.gz,https://raw.githubusercontent.com/vraomoturi/DistroTV/master/distrotv.xml.gz" url-tvg="https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/Plex/all.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/all.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/all.xml.gz,https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_epg.xml,https://raw.githubusercontent.com/BuddyChewChew/RakutenTV/main/epg.xml,https://raw.githubusercontent.com/JulioCesarXY/EPG-LG-Channels/main/lg_epg_us.xml,https://raw.githubusercontent.com/BuddyChewChew/xumo-playlist-generator/main/playlists/xumo_epg.xml.gz,https://raw.githubusercontent.com/vraomoturi/DistroTV/master/distrotv.xml.gz"
-#EXTINF:-1 tvg-chno="6" tvg-id="6aeb235c505ec141429edae4" tvg-name="Universal Crime" tvg-logo="https://images.pluto.tv/channels/6aeb235c505ec141429edae4/colorLogoPNG_1793812828594.png" tvg-country="CA" tvg-language="" group-title="🌎 FAST Серіали",Universal Crime
-https://jmp2.uk/plu-6aeb235c505ec141429edae4.m3u8
 #EXTINF:-1 tvg-chno="7" tvg-id="60c716084d842c00085f6e64" tvg-name="Comedy Central South Park" tvg-logo="https://images.pluto.tv/channels/60c716084d842c00085f6e64/colorLogoPNG_1748434979824.png" tvg-country="DE" tvg-language="" group-title="🌎 FAST Серіали",Comedy Central South Park
 https://jmp2.uk/plu-60c716084d842c00085f6e64.m3u8
 #EXTINF:-1 tvg-chno="13" tvg-id="5c363c2411c5ca053f198f97" tvg-name="Pluto TV Comedy Movies" tvg-logo="https://images.pluto.tv/channels/5c363c2411c5ca053f198f97/colorLogoPNG.png" tvg-country="GB" tvg-language="" group-title="🌎 FAST Серіали",Pluto TV Comedy Movies
 https://jmp2.uk/plu-5c363c2411c5ca053f198f97.m3u8
-#EXTINF:-1 tvg-chno="15" tvg-id="66337e6ba0a74e000889563b" tvg-name="MODUS Super Series Darts" tvg-logo="https://images.pluto.tv/channels/66337e6ba0a74e000889563b/colorLogoPNG_1732093439335.png" tvg-country="DE" tvg-language="" group-title="🌎 FAST Серіали",MODUS Super Series Darts
-https://jmp2.uk/plu-66337e6ba0a74e000889563b.m3u8
-#EXTINF:-1 tvg-chno="19" tvg-id="69776ce979545c21a1220bff" tvg-name="Star Trek: The Next Generation" tvg-logo="https://images.pluto.tv/channels/69776ce979545c21a1220bff/colorLogoPNG_1769434849537.png" tvg-country="DE" tvg-language="" group-title="🌎 FAST Серіали",Star Trek: The Next Generation
-https://jmp2.uk/plu-69776ce979545c21a1220bff.m3u8
+#EXTINF:-1 tvg-chno="15" tvg-id="67063e78b2ffb10008195d08" tvg-name="MODUS Super Series Darts" tvg-logo="https://images.pluto.tv/channels/67063e78b2ffb10008195d08/colorLogoPNG.png" tvg-country="GB" tvg-language="" group-title="🌎 FAST Серіали",MODUS Super Series Darts
+https://jmp2.uk/plu-67063e78b2ffb10008195d08.m3u8
 #EXTINF:-1 tvg-chno="25" tvg-id="6675c88da1d7ad00084762cb" tvg-name="Star Trek: The Motion Pictures" tvg-logo="https://images.pluto.tv/channels/6675c88da1d7ad00084762cb/colorLogoPNG.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Серіали",Star Trek: The Motion Pictures
 https://jmp2.uk/plu-6675c88da1d7ad00084762cb.m3u8
 #EXTINF:-1 tvg-chno="30" tvg-id="650af01da1217e00091a90ce" tvg-name="Doctor Who Christmas" tvg-logo="https://images.pluto.tv/channels/650af01da1217e00091a90ce/colorLogoPNG.png" tvg-country="ES" tvg-language="" group-title="🌎 FAST Серіали",Doctor Who Christmas
@@ -43,10 +39,10 @@ https://jmp2.uk/plu-6a300571cdfd39da91df9159.m3u8
 https://jmp2.uk/plu-6a3160eae022927e1c9eb429.m3u8
 #EXTINF:-1 tvg-chno="213" tvg-id="6a43d781500fdfdb6975e97c" tvg-name="Star Trek: Discovery" tvg-logo="https://images.pluto.tv/channels/6a43d781500fdfdb6975e97c/colorLogoPNG_1786036798231.png" tvg-country="DE" tvg-language="" group-title="🌎 FAST Серіали",Star Trek: Discovery
 https://jmp2.uk/plu-6a43d781500fdfdb6975e97c.m3u8
-#EXTINF:-1 tvg-chno="214" tvg-id="65a67d200c7ff50008cb131a" tvg-name="Star Trek: Deep Space Nine" tvg-logo="https://images.pluto.tv/channels/65a67d200c7ff50008cb131a/colorLogoPNG.png" tvg-country="DE" tvg-language="" group-title="🌎 FAST Серіали",Star Trek: Deep Space Nine
-https://jmp2.uk/plu-65a67d200c7ff50008cb131a.m3u8
 #EXTINF:-1 tvg-chno="222" tvg-id="69afee7a3bd16a4ed071080d" tvg-name="From Dusk Till Dawn: The Series" tvg-logo="https://images.pluto.tv/channels/69afee7a3bd16a4ed071080d/colorLogoPNG_1778675522972.png" tvg-country="SE" tvg-language="" group-title="🌎 FAST Серіали",From Dusk Till Dawn: The Series
 https://jmp2.uk/plu-69afee7a3bd16a4ed071080d.m3u8
+#EXTINF:-1 tvg-chno="225" tvg-id="60afb203ec391c00070ea1bf" tvg-name="Génération Sitcoms" tvg-logo="https://images.pluto.tv/channels/60afb203ec391c00070ea1bf/colorLogoPNG.png" tvg-country="FR" tvg-language="" group-title="🌎 FAST Серіали",Génération Sitcoms
+https://jmp2.uk/plu-60afb203ec391c00070ea1bf.m3u8
 #EXTINF:-1 tvg-chno="247" tvg-id="5f1ac947dcd00d0007937c08" tvg-name="Pluto TV Cine Drama" tvg-logo="https://images.pluto.tv/channels/5f1ac947dcd00d0007937c08/colorLogoPNG.png" tvg-country="ES" tvg-language="" group-title="🌎 FAST Серіали",Pluto TV Cine Drama
 https://jmp2.uk/plu-5f1ac947dcd00d0007937c08.m3u8
 #EXTINF:-1 tvg-chno="253" tvg-id="6a56ae15bd858f210ae007fe" tvg-name="Classic TV Comedy" tvg-logo="https://images.pluto.tv/channels/6a56ae15bd858f210ae007fe/colorLogoPNG_1784069906159.png" tvg-country="CA" tvg-language="" group-title="🌎 FAST Серіали",Classic TV Comedy
@@ -69,12 +65,16 @@ https://jmp2.uk/plu-66ba1e23d2d50d00084a1e57.m3u8
 https://jmp2.uk/plu-65ddec1ef7f0af0008be4b65.m3u8
 #EXTINF:-1 tvg-chno="515" tvg-id="6703a96763292d000836b4fa" tvg-name="Crime Up Close" tvg-logo="https://images.pluto.tv/channels/6703a96763292d000836b4fa/colorLogoPNG.png" tvg-country="CA" tvg-language="" group-title="🌎 FAST Серіали",Crime Up Close
 https://jmp2.uk/plu-6703a96763292d000836b4fa.m3u8
+#EXTINF:-1 tvg-chno="586" tvg-id="6a426f26fa7175aa69844a67" tvg-name="Star Trek: Deep Space Nine" tvg-logo="https://images.pluto.tv/channels/6a426f26fa7175aa69844a67/colorLogoPNG_1782738767303.png" tvg-country="SE" tvg-language="" group-title="🌎 FAST Серіали",Star Trek: Deep Space Nine
+https://jmp2.uk/plu-6a426f26fa7175aa69844a67.m3u8
 #EXTINF:-1 tvg-chno="592" tvg-id="6a4279d93a25d6cec631d16a" tvg-name="Star Trek: The Klingon Logs" tvg-logo="https://images.pluto.tv/channels/6a4279d93a25d6cec631d16a/colorLogoPNG_1787902291454.png" tvg-country="SE" tvg-language="" group-title="🌎 FAST Серіали",Star Trek: The Klingon Logs
 https://jmp2.uk/plu-6a4279d93a25d6cec631d16a.m3u8
 #EXTINF:-1 tvg-chno="593" tvg-id="6a427c9b539f6cfa9ccaa4e8" tvg-name="Star Trek: Fansens favoriter" tvg-logo="https://images.pluto.tv/channels/6a427c9b539f6cfa9ccaa4e8/colorLogoPNG_1788177721856.png" tvg-country="SE" tvg-language="" group-title="🌎 FAST Серіали",Star Trek: Fansens favoriter
 https://jmp2.uk/plu-6a427c9b539f6cfa9ccaa4e8.m3u8
 #EXTINF:-1 tvg-chno="645" tvg-id="62fb9ade112ca70007d8441d" tvg-name="Nonstop Drama" tvg-logo="https://images.pluto.tv/channels/62fb9ade112ca70007d8441d/colorLogoPNG.png" tvg-country="CA" tvg-language="" group-title="🌎 FAST Серіали",Nonstop Drama
 https://jmp2.uk/plu-62fb9ade112ca70007d8441d.m3u8
+#EXTINF:-1 tvg-chno="654" tvg-id="6a42707f7dd69d931963b5d4" tvg-name="Star Trek: The Next Generation" tvg-logo="https://images.pluto.tv/channels/6a42707f7dd69d931963b5d4/colorLogoPNG_1782739113794.png" tvg-country="DK" tvg-language="" group-title="🌎 FAST Серіали",Star Trek: The Next Generation
+https://jmp2.uk/plu-6a42707f7dd69d931963b5d4.m3u8
 #EXTINF:-1 tvg-chno="664" tvg-id="689221db83c26b27fdabe995" tvg-name="Star Trek: Fanfavoritter" tvg-logo="https://images.pluto.tv/channels/689221db83c26b27fdabe995/colorLogoPNG-1757069068335.png" tvg-country="DK" tvg-language="" group-title="🌎 FAST Серіали",Star Trek: Fanfavoritter
 https://jmp2.uk/plu-689221db83c26b27fdabe995.m3u8
 #EXTINF:-1 tvg-chno="714" tvg-id="64268f52b065d900085eb42b" tvg-name="Crime Scene Solvers" tvg-logo="https://images.pluto.tv/channels/64268f52b065d900085eb42b/colorLogoPNG.png" tvg-country="SE" tvg-language="" group-title="🌎 FAST Серіали",Crime Scene Solvers
@@ -127,6 +127,10 @@ https://jmp2.uk/stvp-USAJ26000015Y
 https://jmp2.uk/stvp-USBA2000001BR
 #EXTINF:-1 tvg-chno="1595" tvg-id="USBB3500002FL" tvg-name="TV Land Drama" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB3500002FL_20261210T171010SQUARE.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Серіали",TV Land Drama
 https://jmp2.uk/stvp-USBB3500002FL
+#EXTINF:-1 tvg-chno="1606" tvg-id="US4400006IX" tvg-name="Series K Edge" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4400006IX_20261201T052833SQUARE.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Серіали",Series K Edge
+https://jmp2.uk/stvp-US4400006IX
+#EXTINF:-1 tvg-chno="1607" tvg-id="US440000708" tvg-name="Series K Legacy" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US440000708_20261201T052839SQUARE.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Серіали",Series K Legacy
+https://jmp2.uk/stvp-US440000708
 #EXTINF:-1 tvg-chno="1608" tvg-id="US4300002FK" tvg-name="Series K Heart" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4300002FK_20261201T052827SQUARE.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Серіали",Series K Heart
 https://jmp2.uk/stvp-US4300002FK
 #EXTINF:-1 tvg-chno="1702" tvg-id="8d8befc9060e861eb1bdd5b21c0403b3" tvg-name="Lifetime Love & Drama" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/8d8befc9060e861eb1bdd5b21c0403b3/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1748881675113_LMLDHUD_logo_efefef_center_aligned_260x147.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Серіали",Lifetime Love & Drama
@@ -171,8 +175,6 @@ https://jmp2.uk/stvp-US4500004SQ
 https://jmp2.uk/stvp-USBD1200004NS
 #EXTINF:-1 tvg-chno="3905" tvg-id="US27000033D" tvg-name="Novelas Turcas" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US27000033D_20260421T142005SQUARE.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Серіали",Novelas Turcas
 https://jmp2.uk/stvp-US27000033D
-#EXTINF:-1 tvg-chno="3930" tvg-id="USBB44000099N" tvg-name="ViX Novelas de romance" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB44000099N_20261208T045631SQUARE.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Серіали",ViX Novelas de romance
-https://jmp2.uk/stvp-USBB44000099N
 #EXTINF:-1 tvg-chno="3945" tvg-id="USBC2100011WI" tvg-name="ViX Villanos de Novela" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC2100011WI_20261208T045543SQUARE.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Серіали",ViX Villanos de Novela
 https://jmp2.uk/stvp-USBC2100011WI
 #EXTINF:-1 tvg-chno="3991" tvg-id="US1700019P7" tvg-name="CJ ENM K-Novelas en Espanol" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1700019P7_20261201T052855SQUARE.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Серіали",CJ ENM K-Novelas en Espanol
@@ -185,36 +187,30 @@ https://jmp2.uk/plu-6049295e7dcef800073c2499.m3u8
 https://jmp2.uk/stvp-DEAK3504500A
 #EXTINF:-1 tvg-chno="4222" tvg-id="ES1700003C6" tvg-name="CJ ENM K-Novelas en Español" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1700003C6_20261201T052754SQUARE.png" tvg-country="ES" tvg-language="" group-title="🌎 FAST Серіали",CJ ENM K-Novelas en Español
 https://jmp2.uk/stvp-ES1700003C6
+#EXTINF:-1 tvg-chno="4233" tvg-id="IT2900001B5" tvg-name="BBC Series" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT2900001B5_20250916T003606SQUARE.png" tvg-country="IT" tvg-language="" group-title="🌎 FAST Серіали",BBC Series
+https://jmp2.uk/stvp-IT2900001B5
+#EXTINF:-1 tvg-chno="4235" tvg-id="ITAJ3800007P8" tvg-name="Pluto TV Serie" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITAJ3800007P8_20241022T051508SQUARE.png" tvg-country="IT" tvg-language="" group-title="🌎 FAST Серіали",Pluto TV Serie
+https://jmp2.uk/stvp-ITAJ3800007P8
 #EXTINF:-1 tvg-chno="4240" tvg-id="GB900005KI" tvg-name="Demand Drama" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB900005KI_20250708T031725SQUARE.png" tvg-country="GB" tvg-language="" group-title="🌎 FAST Серіали",Demand Drama
 https://jmp2.uk/stvp-GB900005KI
-#EXTINF:-1 tvg-chno="4241" tvg-id="DE21000031Z" tvg-name="BBC Series" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE21000031Z_20251111T013933SQUARE.png" tvg-country="DE" tvg-language="" group-title="🌎 FAST Серіали",BBC Series
-https://jmp2.uk/stvp-DE21000031Z
-#EXTINF:-1 tvg-chno="4244" tvg-id="DEBD4100002H1" tvg-name="K-Drama+" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBD4100002H1_20261208T060448SQUARE.png" tvg-country="DE" tvg-language="" group-title="🌎 FAST Серіали",K-Drama+
-https://jmp2.uk/stvp-DEBD4100002H1
 #EXTINF:-1 tvg-chno="4245" tvg-id="DE20004336" tvg-name="Merhaba Türkische Serien" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE20004336_20260428T031455SQUARE.png" tvg-country="DE" tvg-language="" group-title="🌎 FAST Серіали",Merhaba Türkische Serien
 https://jmp2.uk/stvp-DE20004336
-#EXTINF:-1 tvg-chno="4247" tvg-id="DEAJ700007OT" tvg-name="Pluto TV Serie" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEAJ700007OT_20250107T024004SQUARE.png" tvg-country="DE" tvg-language="" group-title="🌎 FAST Серіали",Pluto TV Serie
-https://jmp2.uk/stvp-DEAJ700007OT
 #EXTINF:-1 tvg-chno="4249" tvg-id="DEBA33000038I" tvg-name="Pluto TV - Star Trek" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBA33000038I_20250107T024905SQUARE.png" tvg-country="DE" tvg-language="" group-title="🌎 FAST Серіали",Pluto TV - Star Trek
 https://jmp2.uk/stvp-DEBA33000038I
 #EXTINF:-1 tvg-chno="4253" tvg-id="ITBD1900001R7" tvg-name="Martial Universe - La Serie Completa" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBD1900001R7_20241022T051652SQUARE.png" tvg-country="IT" tvg-language="" group-title="🌎 FAST Серіали",Martial Universe - La Serie Completa
 https://jmp2.uk/stvp-ITBD1900001R7
-#EXTINF:-1 tvg-chno="4254" tvg-id="GB20009440" tvg-name="Series K Edge" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB20009440_20261201T053533SQUARE.png" tvg-country="GB" tvg-language="" group-title="🌎 FAST Серіали",Series K Edge
-https://jmp2.uk/stvp-GB20009440
 #EXTINF:-1 tvg-chno="4255" tvg-id="DE3400003PW" tvg-name="Comedy & Shows" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE3400003PW_20251013T054848SQUARE.png" tvg-country="DE" tvg-language="" group-title="🌎 FAST Серіали",Comedy & Shows
 https://jmp2.uk/stvp-DE3400003PW
-#EXTINF:-1 tvg-chno="4255" tvg-id="FRBC4700001XG" tvg-name="Génération Sitcoms" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBC4700001XG_20260901T112228SQUARE.png" tvg-country="FR" tvg-language="" group-title="🌎 FAST Серіали",Génération Sitcoms
-https://jmp2.uk/stvp-FRBC4700001XG
 #EXTINF:-1 tvg-chno="4256" tvg-id="GB2100002R7" tvg-name="Genie K-Drama" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB2100002R7_20250811T172932SQUARE.png" tvg-country="GB" tvg-language="" group-title="🌎 FAST Серіали",Genie K-Drama
 https://jmp2.uk/stvp-GB2100002R7
 #EXTINF:-1 tvg-chno="4256" tvg-id="ES200040YF" tvg-name="Series K DRAMA" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES200040YF_20260127T040143SQUARE.png" tvg-country="ES" tvg-language="" group-title="🌎 FAST Серіали",Series K DRAMA
 https://jmp2.uk/stvp-ES200040YF
-#EXTINF:-1 tvg-chno="4257" tvg-id="DEAK3504508A" tvg-name="Pluto TV Sitcoms" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEAK3504508A_20250107T024006SQUARE.png" tvg-country="DE" tvg-language="" group-title="🌎 FAST Серіали",Pluto TV Sitcoms
-https://jmp2.uk/stvp-DEAK3504508A
+#EXTINF:-1 tvg-chno="4257" tvg-id="GBBD4100011RE" tvg-name="K-Drama+" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBD4100011RE_20261207T104320SQUARE.png" tvg-country="GB" tvg-language="" group-title="🌎 FAST Серіали",K-Drama+
+https://jmp2.uk/stvp-GBBD4100011RE
+#EXTINF:-1 tvg-chno="4257" tvg-id="ATAK3504505A" tvg-name="Pluto TV Sitcoms" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATAK3504505A_20250916T003136SQUARE.png" tvg-country="AT" tvg-language="" group-title="🌎 FAST Серіали",Pluto TV Sitcoms
+https://jmp2.uk/stvp-ATAK3504505A
 #EXTINF:-1 tvg-chno="4258" tvg-id="ES200041FT" tvg-name="Series K COMEDIA ROMÁNTICA" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES200041FT_20261201T052759SQUARE.png" tvg-country="ES" tvg-language="" group-title="🌎 FAST Серіали",Series K COMEDIA ROMÁNTICA
 https://jmp2.uk/stvp-ES200041FT
-#EXTINF:-1 tvg-chno="4259" tvg-id="GB200093HQ" tvg-name="Series K Legacy" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB200093HQ_20260505T035908SQUARE.png" tvg-country="GB" tvg-language="" group-title="🌎 FAST Серіали",Series K Legacy
-https://jmp2.uk/stvp-GB200093HQ
 #EXTINF:-1 tvg-chno="4260" tvg-id="CHBD200003G1" tvg-name="Génération Sitcoms [FR]" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CHBD200003G1_20250916T003200SQUARE.png" tvg-country="CH" tvg-language="" group-title="🌎 FAST Серіали",Génération Sitcoms [FR]
 https://jmp2.uk/stvp-CHBD200003G1
 #EXTINF:-1 tvg-chno="4261" tvg-id="FRBC800001X0" tvg-name="Fréquence Novelas" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBC800001X0_20260310T031725SQUARE.png" tvg-country="FR" tvg-language="" group-title="🌎 FAST Серіали",Fréquence Novelas
@@ -269,14 +265,16 @@ https://jmp2.uk/stvp-FRBD39000064E
 https://jmp2.uk/stvp-GBBD50000320
 #EXTINF:-1 tvg-chno="4459" tvg-id="6732499ce40c4a0008bb9894" tvg-name="Crimen" tvg-logo="https://images.pluto.tv/channels/6732499ce40c4a0008bb9894/colorLogoPNG.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Серіали",Crimen
 https://jmp2.uk/plu-6732499ce40c4a0008bb9894.m3u8
-#EXTINF:-1 tvg-chno="4909" tvg-id="DE1200001JW" tvg-name="Free Comedy" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE1200001JW_20250107T024838SQUARE.png" tvg-country="DE" tvg-language="" group-title="🌎 FAST Серіали",Free Comedy
-https://jmp2.uk/stvp-DE1200001JW
+#EXTINF:-1 tvg-chno="4909" tvg-id="AT12000011L" tvg-name="Free Comedy" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT12000011L_20250207T120848SQUARE.png" tvg-country="AT" tvg-language="" group-title="🌎 FAST Серіали",Free Comedy
+https://jmp2.uk/stvp-AT12000011L
 #EXTINF:-1 tvg-chno="4945" tvg-id="DE3800001CR" tvg-name="Horror Comedy" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE3800001CR_20251111T013957SQUARE.png" tvg-country="DE" tvg-language="" group-title="🌎 FAST Серіали",Horror Comedy
 https://jmp2.uk/stvp-DE3800001CR
 #EXTINF:-1 tvg-chno="4961" tvg-id="FR3700003N4" tvg-name="Box Office Drama" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR3700003N4_20250610T011321SQUARE.png" tvg-country="FR" tvg-language="" group-title="🌎 FAST Серіали",Box Office Drama
 https://jmp2.uk/stvp-FR3700003N4
 #EXTINF:-1 tvg-chno="5021" tvg-id="4010582bb66b58a69151a4f552de0823" tvg-name="FilmRise Series gratis" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/4010582bb66b58a69151a4f552de0823/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1772664425410_RokuChannel_FilmRiseSeriesGratis_HUD_Logo_260x147.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Серіали",FilmRise Series gratis
 https://jmp2.uk/rok-4010582bb66b58a69151a4f552de0823.m3u8
+#EXTINF:-1 tvg-chno="5070" tvg-id="396f57d10b5d5ec98648f810dcbe1f11" tvg-name="ViX Novelas de romance" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/396f57d10b5d5ec98648f810dcbe1f11/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1704751803812_NovelasDeRomance_RokuHub_260x147_White.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Серіали",ViX Novelas de romance
+https://jmp2.uk/rok-396f57d10b5d5ec98648f810dcbe1f11.m3u8
 #EXTINF:-1 tvg-chno="5073" tvg-id="ab6cd6569bf6557a8c5d9798cfce202b" tvg-name="ViX Novelas de oro" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/ab6cd6569bf6557a8c5d9798cfce202b/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1704751782970_NovelasdeOro_RokuHub_260x147_White.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Серіали",ViX Novelas de oro
 https://jmp2.uk/rok-ab6cd6569bf6557a8c5d9798cfce202b.m3u8
 #EXTINF:-1 tvg-chno="5074" tvg-id="1d889b474b205fe385a2c552aa909b94" tvg-name="ViX Novelas en familia" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/1d889b474b205fe385a2c552aa909b94/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1704751831441_NovelasEnFamilia_RokuHub_260x147_White.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Серіали",ViX Novelas en familia
@@ -515,6 +513,8 @@ https://wurltrublufactual.global.transmit.live/hls/6994cb0f5ee6d4ddfbe7d7e7/play
 https://dbrb49pjoymg4.cloudfront.net/10001/99951299/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951299&ads.xumo_streamId=99951299&ads.channelId=99951299&ads.channelName=TVOneCRIMEJUSTICEFASTCHANNEL&ads.caid=TVOneCRIMEJUSTICEFASTCHANNEL&ads.csid=xumo_web_TVOneCRIMEJUSTICEFASTCHANNEL_ssai&ads.genre=Documentary,Crime,DO,Entertainment,GV,SM&ads._fw_content_genre=Documentary,Crime,DO,Entertainment,GV,SM&ads._fw_coppa=0&ads.xumo_contentId=4024&ads.xumo_contentName=TVOneCRIMEJUSTICEFASTCHANNEL&ads.xumo_providerId=4024&ads.xumo_providerName=TVOneCRIMEJUSTICEFASTCHANNEL&ads.asnw=&ads.xumo_channelName=TVOneCRIMEJUSTICEFASTCHANNEL&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=a19ae28e-fd1d-4eb7-88b1-329a0ee8e3a9&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
 #EXTINF:-1 tvg-id="99951254" tvg-name="Universal Action" tvg-logo="https://image.xumo.com/v1/channels/channel/99951254/168x168.png?type=color_onBlack" tvg-country="US" tvg-language="" group-title="🌎 FAST Серіали",Universal Action
 https://d4whmvwm0rdvi.cloudfront.net/10007/99951254/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951254&ads.xumo_streamId=99951254&ads.channelId=99951254&ads.asnw=169843&ads.afid=380748649&ads.sfid=19301225&ads.csid=xumo_web_NBCUUniversalAction_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3948&ads.xumo_contentName=NBCUUniversalAction&ads.xumo_providerId=3948&ads.xumo_providerName=NBCUUniversalAction&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=9260742c-b050-4970-938d-31a88283fdc4&ads._fw_vcid2=512116:9260742c-b050-4970-938d-31a88283fdc4&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
+#EXTINF:-1 tvg-id="99951245" tvg-name="Universal Crime" tvg-logo="https://image.xumo.com/v1/channels/channel/99951245/168x168.png?type=color_onBlack" tvg-country="US" tvg-language="" group-title="🌎 FAST Серіали",Universal Crime
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951245/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951245&ads.xumo_streamId=99951245&ads.channelId=99951245&ads.asnw=169843&ads.afid=380752676&ads.sfid=19194700&ads.csid=xumo_web_NBCUUniversalCrime_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3939&ads.xumo_contentName=NBCUUniversalCrime&ads.xumo_providerId=3939&ads.xumo_providerName=NBCUUniversalCrime&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=31fab4f8-8e32-4bce-88df-439cff9343a4&ads._fw_vcid2=512116:31fab4f8-8e32-4bce-88df-439cff9343a4&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
 #EXTINF:-1 tvg-id="99951264" tvg-name="Universal Monsters" tvg-logo="https://image.xumo.com/v1/channels/channel/99951264/168x168.png?type=color_onBlack" tvg-country="US" tvg-language="" group-title="🌎 FAST Серіали",Universal Monsters
 https://d4whmvwm0rdvi.cloudfront.net/10007/99951264/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951264&ads.xumo_streamId=99951264&ads.channelId=99951264&ads.asnw=169843&ads.afid=380753606&ads.sfid=19301317&ads.csid=xumo_web_NBCUUniversalMonsters_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3940&ads.xumo_contentName=NBCUUniversalMonsters&ads.xumo_providerId=3940&ads.xumo_providerName=NBCUUniversalMonsters&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=35e5e505-b65f-41d4-8158-19563dc8c4f7&ads._fw_vcid2=512116:35e5e505-b65f-41d4-8158-19563dc8c4f7&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
 #EXTINF:-1 tvg-id="filmrise-unsolved-mysteries" tvg-name="Unsolved Mysteries" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork_negative/1ef4ffd4-cc6f-4d4d-887d-2c7947559006-filmrise-unsolved-mysteries-1643623239.png" tvg-country="GB" tvg-language="" group-title="🌎 FAST Серіали",Unsolved Mysteries

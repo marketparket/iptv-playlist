@@ -1,8 +1,6 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/Plex/all.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/all.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/all.xml.gz,https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_epg.xml,https://raw.githubusercontent.com/BuddyChewChew/RakutenTV/main/epg.xml,https://raw.githubusercontent.com/JulioCesarXY/EPG-LG-Channels/main/lg_epg_us.xml,https://raw.githubusercontent.com/BuddyChewChew/xumo-playlist-generator/main/playlists/xumo_epg.xml.gz,https://raw.githubusercontent.com/vraomoturi/DistroTV/master/distrotv.xml.gz" url-tvg="https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/Plex/all.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/all.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/all.xml.gz,https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/tubi_epg.xml,https://raw.githubusercontent.com/BuddyChewChew/RakutenTV/main/epg.xml,https://raw.githubusercontent.com/JulioCesarXY/EPG-LG-Channels/main/lg_epg_us.xml,https://raw.githubusercontent.com/BuddyChewChew/xumo-playlist-generator/main/playlists/xumo_epg.xml.gz,https://raw.githubusercontent.com/vraomoturi/DistroTV/master/distrotv.xml.gz"
 #EXTINF:-1 tvg-chno="40" tvg-id="6a7066a121d112e4a8635f36" tvg-name="Die Addams Family" tvg-logo="https://images.pluto.tv/channels/6a7066a121d112e4a8635f36/colorLogoPNG_1787660991761.png" tvg-country="DE" tvg-language="" group-title="🌎 FAST Дитячі",Die Addams Family
 https://jmp2.uk/plu-6a7066a121d112e4a8635f36.m3u8
-#EXTINF:-1 tvg-chno="128" tvg-id="62e920403bd6940007fb68b8" tvg-name="Family Ties" tvg-logo="https://images.pluto.tv/channels/62e920403bd6940007fb68b8/colorLogoPNG.png" tvg-country="CA" tvg-language="" group-title="🌎 FAST Дитячі",Family Ties
-https://jmp2.uk/plu-62e920403bd6940007fb68b8.m3u8
 #EXTINF:-1 tvg-chno="180" tvg-id="608181d420fc8500075f612a" tvg-name="Pluto TV Anime" tvg-logo="https://images.pluto.tv/channels/608181d420fc8500075f612a/colorLogoPNG_1747395463053.png" tvg-country="DE" tvg-language="" group-title="🌎 FAST Дитячі",Pluto TV Anime
 https://jmp2.uk/plu-608181d420fc8500075f612a.m3u8
 #EXTINF:-1 tvg-chno="365" tvg-id="69aadcdb6c0414a7ecb56ede" tvg-name="Pluto TV Anime Retro" tvg-logo="https://images.pluto.tv/channels/69aadcdb6c0414a7ecb56ede/colorLogoPNG_1784711119803.png" tvg-country="FR" tvg-language="" group-title="🌎 FAST Дитячі",Pluto TV Anime Retro
@@ -27,8 +25,12 @@ https://jmp2.uk/stvp-IN2500003JW
 https://jmp2.uk/stvp-IN800021X7
 #EXTINF:-1 tvg-chno="2026" tvg-id="USBD25000138Y" tvg-name="At Home with Family Handyman" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD25000138Y_20240520T221410SQUARE.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Дитячі",At Home with Family Handyman
 https://jmp2.uk/stvp-USBD25000138Y
+#EXTINF:-1 tvg-chno="2675" tvg-id="USBB3500003D6" tvg-name="Family Ties" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB3500003D6_20260421T142903SQUARE.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Дитячі",Family Ties
+https://jmp2.uk/stvp-USBB3500003D6
 #EXTINF:-1 tvg-chno="2841" tvg-id="US490000330" tvg-name="Family Feud Classic" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US490000330_20260421T141754SQUARE.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Дитячі",Family Feud Classic
 https://jmp2.uk/stvp-US490000330
+#EXTINF:-1 tvg-chno="3202" tvg-id="US11000020V" tvg-name="It’s Anime" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US11000020V_20260609T035031SQUARE.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Дитячі",It’s Anime
+https://jmp2.uk/stvp-US11000020V
 #EXTINF:-1 tvg-chno="3205" tvg-id="USAJ3504502A" tvg-name="Anime All day" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ3504502A_20260421T141927SQUARE.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Дитячі",Anime All day
 https://jmp2.uk/stvp-USAJ3504502A
 #EXTINF:-1 tvg-chno="3209" tvg-id="US15000032I" tvg-name="ANIME x HIDIVE" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US15000032I_20260421T141933SQUARE.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Дитячі",ANIME x HIDIVE
@@ -41,8 +43,6 @@ https://jmp2.uk/stvp-USBC44000072I
 https://jmp2.uk/stvp-US2900015RO
 #EXTINF:-1 tvg-chno="4032" tvg-id="6a3c5fa46276c42ac6726b27" tvg-name="Big A Anime" tvg-logo="https://images.pluto.tv/channels/6a3c5fa46276c42ac6726b27/colorLogoPNG_1785178474278.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Дитячі",Big A Anime
 https://jmp2.uk/plu-6a3c5fa46276c42ac6726b27.m3u8
-#EXTINF:-1 tvg-chno="4033" tvg-id="6a4fda4538f47f0af402bdb0" tvg-name="It's Anime" tvg-logo="https://images.pluto.tv/channels/6a4fda4538f47f0af402bdb0/colorLogoPNG_1787854579734.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Дитячі",It's Anime
-https://jmp2.uk/plu-6a4fda4538f47f0af402bdb0.m3u8
 #EXTINF:-1 tvg-chno="4118" tvg-id="b5cde121f98257329346020e2a60295a" tvg-name="Moonbug Kids" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b5cde121f98257329346020e2a60295a/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1684954939211_MOONBUG_ROKU_LOGO_EPG_2023MONO.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Дитячі",Moonbug Kids
 https://jmp2.uk/rok-b5cde121f98257329346020e2a60295a.m3u8
 #EXTINF:-1 tvg-chno="4122" tvg-id="GB500007VM" tvg-name="Family Feud" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB500007VM_20250513T005729SQUARE.png" tvg-country="GB" tvg-language="" group-title="🌎 FAST Дитячі",Family Feud
@@ -55,16 +55,16 @@ https://jmp2.uk/stvp-ES300029LP
 https://jmp2.uk/stvp-ES3000288I
 #EXTINF:-1 tvg-chno="4512" tvg-id="83d43dc731781826c0e004c1fa879a5f" tvg-name="Braxton Family Values" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/83d43dc731781826c0e004c1fa879a5f/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1763398151629_WEtv_BFV_ChannelLogo_EPG_260x147_InfoHUD2_Horiz_efefef_Bill_Watts.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Дитячі",Braxton Family Values
 https://jmp2.uk/rok-83d43dc731781826c0e004c1fa879a5f.m3u8
-#EXTINF:-1 tvg-chno="4772" tvg-id="GB430000144" tvg-name="LooLoo Kids" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB430000144_20250107T031148SQUARE.png" tvg-country="GB" tvg-language="" group-title="🌎 FAST Дитячі",LooLoo Kids
-https://jmp2.uk/stvp-GB430000144
+#EXTINF:-1 tvg-chno="4775" tvg-id="DEBD4700001UN" tvg-name="LooLoo Kids" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBD4700001UN_20250107T024337SQUARE.png" tvg-country="DE" tvg-language="" group-title="🌎 FAST Дитячі",LooLoo Kids
+https://jmp2.uk/stvp-DEBD4700001UN
 #EXTINF:-1 tvg-chno="4777" tvg-id="GB3400003A9" tvg-name="Ketchup Junior" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB3400003A9_20261124T073152SQUARE.png" tvg-country="GB" tvg-language="" group-title="🌎 FAST Дитячі",Ketchup Junior
 https://jmp2.uk/stvp-GB3400003A9
 #EXTINF:-1 tvg-chno="4778" tvg-id="ITBD3200007SZ" tvg-name="DeAPlaneta Kids" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBD3200007SZ_20251028T011522SQUARE.png" tvg-country="IT" tvg-language="" group-title="🌎 FAST Дитячі",DeAPlaneta Kids
 https://jmp2.uk/stvp-ITBD3200007SZ
-#EXTINF:-1 tvg-chno="4783" tvg-id="GBBD5100001HL" tvg-name="SuperToons TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBD5100001HL_20260407T040219SQUARE.png" tvg-country="GB" tvg-language="" group-title="🌎 FAST Дитячі",SuperToons TV
-https://jmp2.uk/stvp-GBBD5100001HL
 #EXTINF:-1 tvg-chno="4797" tvg-id="IT2600014Z6" tvg-name="BeJoy Kids" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT2600014Z6_20261117T041850SQUARE.png" tvg-country="IT" tvg-language="" group-title="🌎 FAST Дитячі",BeJoy Kids
 https://jmp2.uk/stvp-IT2600014Z6
+#EXTINF:-1 tvg-chno="4801" tvg-id="DEBD5100001XP" tvg-name="SuperToons TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBD5100001XP_20260407T035910SQUARE.png" tvg-country="DE" tvg-language="" group-title="🌎 FAST Дитячі",SuperToons TV
+https://jmp2.uk/stvp-DEBD5100001XP
 #EXTINF:-1 tvg-chno="4813" tvg-id="FRAJ38000035M" tvg-name="Pluto TV Toons" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRAJ38000035M_20250603T004908SQUARE.png" tvg-country="FR" tvg-language="" group-title="🌎 FAST Дитячі",Pluto TV Toons
 https://jmp2.uk/stvp-FRAJ38000035M
 #EXTINF:-1 tvg-chno="4821" tvg-id="ESAJ38000046O" tvg-name="Pluto TV Kids" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESAJ38000046O_20241022T050405SQUARE.png" tvg-country="ES" tvg-language="" group-title="🌎 FAST Дитячі",Pluto TV Kids

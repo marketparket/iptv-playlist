@@ -121,8 +121,6 @@ https://tv.nucast.tv/lb/ge/bmg/index.m3u8
 https://dlttx48mxf9m3.cloudfront.net/vod_clients/bolton/live/ch3/video.m3u8
 #EXTINF:-1 tvg-id="BotflixNewsNetwork.us@HD" tvg-name="Botflix News Network" tvg-logo="https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp" tvg-country="US" tvg-language="eng" group-title="🌍 Новини",Botflix News Network
 https://hls.botflix.tv/bnn/index.m3u8
-#EXTINF:-1 tvg-id="BrevardGovernmentAccessTV.us@SD" tvg-name="Brevard County Government Access TV (Brevard FL)" tvg-logo="https://i.imgur.com/eUTDIQ2.png" tvg-country="US" tvg-language="eng" group-title="🌍 Новини",Brevard County Government Access TV (Brevard FL)
-https://cdn3.wowza.com/5/cXdyRHF0Z3kxN0k2/brevardfl/G2111_002/playlist.m3u8
 #EXTINF:-1 tvg-id="BTBInfo.pl@SD" tvg-name="BTB Info" tvg-logo="https://btb.j00r.us/img.php?id=87fa06e1418604cb096a0bb3f24e4371&type=Primary&w=400&t=BTB+Info" tvg-country="PL" tvg-language="pol;eng" group-title="🌍 Новини",BTB Info
 https://emisja2.btb.j00r.us/iptv/session/4/hls.m3u8
 #EXTINF:-1 tvg-id="BPTV.us@SD" tvg-name="Buena Park Television" tvg-logo="https://i.imgur.com/ObNBL7L.png" tvg-country="US" tvg-language="eng" group-title="🌍 Новини",Buena Park Television

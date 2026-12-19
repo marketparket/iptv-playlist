@@ -3,5 +3,7 @@
 http://194.213.121.1:4321/udp/228.0.0.226:1234
 #EXTINF:-1 tvg-id="InvestigationDiscoveryEurope.us@SD" tvg-name="Investigation Discovery Europe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" tvg-country="US" tvg-language="eng;tur;bul;hun;ces;rus;ara;por" group-title="🎥 Документальні | RU озвучка",Investigation Discovery Europe
 http://edge01.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8
+#EXTINF:-1 tvg-id="LoveNature.ca@HD" tvg-name="Love Nature HD" tvg-logo="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png" tvg-country="CA" tvg-language="eng;zho;tur;bul;ces;hun;rus;spa" group-title="🎥 Документальні | RU озвучка",Love Nature HD
+https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
 #EXTINF:-1 tvg-id="PatefonaTV.il@SD" tvg-name="Patefona TV" tvg-logo="https://patefona.com/img/icon-512.png" tvg-country="IL" tvg-language="eng;rus" group-title="🎥 Документальні | RU озвучка",Patefona TV
 https://tv.patefona.com/tv/live.m3u8

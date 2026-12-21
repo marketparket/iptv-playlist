@@ -75,8 +75,8 @@ https://jmp2.uk/plu-6a4279d93a25d6cec631d16a.m3u8
 https://jmp2.uk/plu-6a427c9b539f6cfa9ccaa4e8.m3u8
 #EXTINF:-1 tvg-chno="645" tvg-id="62fb9ade112ca70007d8441d" tvg-name="Nonstop Drama" tvg-logo="https://images.pluto.tv/channels/62fb9ade112ca70007d8441d/colorLogoPNG.png" tvg-country="CA" tvg-language="" group-title="🌎 FAST Серіали",Nonstop Drama
 https://jmp2.uk/plu-62fb9ade112ca70007d8441d.m3u8
-#EXTINF:-1 tvg-chno="664" tvg-id="689221db83c26b27fdabe995" tvg-name="Star Trek: Fanfavoritter" tvg-logo="https://images.pluto.tv/channels/689221db83c26b27fdabe995/colorLogoPNG-1757069068335.png" tvg-country="DK" tvg-language="" group-title="🌎 FAST Серіали",Star Trek: Fanfavoritter
-https://jmp2.uk/plu-689221db83c26b27fdabe995.m3u8
+#EXTINF:-1 tvg-chno="646" tvg-id="6a427cd153ad8a71107749cc" tvg-name="Star Trek: Fanfavoritter" tvg-logo="https://images.pluto.tv/channels/6a427cd153ad8a71107749cc/colorLogoPNG_1782742538396.png" tvg-country="NO" tvg-language="" group-title="🌎 FAST Серіали",Star Trek: Fanfavoritter
+https://jmp2.uk/plu-6a427cd153ad8a71107749cc.m3u8
 #EXTINF:-1 tvg-chno="714" tvg-id="64268f52b065d900085eb42b" tvg-name="Crime Scene Solvers" tvg-logo="https://images.pluto.tv/channels/64268f52b065d900085eb42b/colorLogoPNG.png" tvg-country="SE" tvg-language="" group-title="🌎 FAST Серіали",Crime Scene Solvers
 https://jmp2.uk/plu-64268f52b065d900085eb42b.m3u8
 #EXTINF:-1 tvg-chno="848" tvg-id="695c32671ca20bb8ca7fd8f7" tvg-name="Star Trek: Enterprise" tvg-logo="https://images.pluto.tv/channels/695c32671ca20bb8ca7fd8f7/colorLogoPNG_1768440939423.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Серіали",Star Trek: Enterprise
@@ -255,6 +255,8 @@ https://jmp2.uk/stvp-GB3600001XM
 https://jmp2.uk/stvp-DE1400003DP
 #EXTINF:-1 tvg-chno="4305" tvg-id="GB37000128Y" tvg-name="Bloodline Detectives" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB37000128Y_20251111T012218SQUARE.png" tvg-country="GB" tvg-language="" group-title="🌎 FAST Серіали",Bloodline Detectives
 https://jmp2.uk/stvp-GB37000128Y
+#EXTINF:-1 tvg-chno="4305" tvg-id="ES2600005G9" tvg-name="Crimen - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2600005G9_20241126T043110SQUARE.png" tvg-country="ES" tvg-language="" group-title="🌎 FAST Серіали",Crimen - Rakuten TV
+https://jmp2.uk/stvp-ES2600005G9
 #EXTINF:-1 tvg-chno="4307" tvg-id="FR300032ZK" tvg-name="IntoCrime" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR300032ZK_20250304T015622SQUARE.png" tvg-country="FR" tvg-language="" group-title="🌎 FAST Серіали",IntoCrime
 https://jmp2.uk/stvp-FR300032ZK
 #EXTINF:-1 tvg-chno="4308" tvg-id="DE2600004U3" tvg-name="Crime Serien - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE2600004U3_20260707T050026SQUARE.png" tvg-country="DE" tvg-language="" group-title="🌎 FAST Серіали",Crime Serien - Rakuten TV
@@ -267,6 +269,8 @@ https://jmp2.uk/stvp-FRBD39000064E
 https://jmp2.uk/stvp-GBBD50000320
 #EXTINF:-1 tvg-chno="4459" tvg-id="6732499ce40c4a0008bb9894" tvg-name="Crimen" tvg-logo="https://images.pluto.tv/channels/6732499ce40c4a0008bb9894/colorLogoPNG.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Серіали",Crimen
 https://jmp2.uk/plu-6732499ce40c4a0008bb9894.m3u8
+#EXTINF:-1 tvg-chno="4906" tvg-id="GB2600020OP" tvg-name="Comedy Movies - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB2600020OP_20260707T052017SQUARE.png" tvg-country="GB" tvg-language="" group-title="🌎 FAST Серіали",Comedy Movies - Rakuten TV
+https://jmp2.uk/stvp-GB2600020OP
 #EXTINF:-1 tvg-chno="4909" tvg-id="DE1200001JW" tvg-name="Free Comedy" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE1200001JW_20250107T024838SQUARE.png" tvg-country="DE" tvg-language="" group-title="🌎 FAST Серіали",Free Comedy
 https://jmp2.uk/stvp-DE1200001JW
 #EXTINF:-1 tvg-chno="4945" tvg-id="DE3800001CR" tvg-name="Horror Comedy" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE3800001CR_20251111T013957SQUARE.png" tvg-country="DE" tvg-language="" group-title="🌎 FAST Серіали",Horror Comedy

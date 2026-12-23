@@ -97,8 +97,6 @@ https://jmp2.uk/stvp-IN2100007QM
 https://jmp2.uk/stvp-USBA300005MK
 #EXTINF:-1 tvg-chno="1408" tvg-id="USBB32000196O" tvg-name="FilmRise Western" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB32000196O_20260421T133834SQUARE.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Фільми",FilmRise Western
 https://jmp2.uk/stvp-USBB32000196O
-#EXTINF:-1 tvg-chno="1508" tvg-id="8346cc0f3d415e39875fca80b67fd951" tvg-name="Universal Westerns" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/8346cc0f3d415e39875fca80b67fd951/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1701820121460_Universal-Western-ROKU-HUD-LOGO-260x147.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Фільми",Universal Westerns
-https://jmp2.uk/rok-8346cc0f3d415e39875fca80b67fd951.m3u8
 #EXTINF:-1 tvg-chno="1518" tvg-id="6a739fb3c1842722eaf5eb1f" tvg-name="Stingray Época Dorada del Cine Mexicano" tvg-logo="https://images.pluto.tv/channels/6a739fb3c1842722eaf5eb1f/colorLogoPNG_1788376112882.png" tvg-country="MX" tvg-language="" group-title="🌎 FAST Фільми",Stingray Época Dorada del Cine Mexicano
 https://jmp2.uk/plu-6a739fb3c1842722eaf5eb1f.m3u8
 #EXTINF:-1 tvg-chno="1724" tvg-id="b953c51bbdf5866b3816740c3da7c124" tvg-name="Xumo Her Movies" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/b953c51bbdf5866b3816740c3da7c124/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1787712789843_XumoHERFreeMovies_HUDlogo_centered_260x147_EFEFEF.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Фільми",Xumo Her Movies
@@ -131,8 +129,8 @@ https://jmp2.uk/plu-6334a4d7ae975100073994a2.m3u8
 https://jmp2.uk/stvp-FR1100001V1
 #EXTINF:-1 tvg-chno="4460" tvg-id="US4700003DP" tvg-name="Stingray Movie Music" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US4700003DP_20260421T141750SQUARE.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Фільми",Stingray Movie Music
 https://jmp2.uk/stvp-US4700003DP
-#EXTINF:-1 tvg-chno="4859" tvg-id="DEBA3300040CR" tvg-name="Moviedome Family" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBA3300040CR_20250120T075816SQUARE.png" tvg-country="DE" tvg-language="" group-title="🌎 FAST Фільми",Moviedome Family
-https://jmp2.uk/stvp-DEBA3300040CR
+#EXTINF:-1 tvg-chno="4859" tvg-id="ATBA330002946" tvg-name="Moviedome Family" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBA330002946_20250117T111941SQUARE.png" tvg-country="AT" tvg-language="" group-title="🌎 FAST Фільми",Moviedome Family
+https://jmp2.uk/stvp-ATBA330002946
 #EXTINF:-1 tvg-chno="4866" tvg-id="FRBA1000009KO" tvg-name="Brefcinema" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBA1000009KO_20241106T142654SQUARE.png" tvg-country="FR" tvg-language="" group-title="🌎 FAST Фільми",Brefcinema
 https://jmp2.uk/stvp-FRBA1000009KO
 #EXTINF:-1 tvg-chno="4866" tvg-id="GBBC900007Q5" tvg-name="Great! Movies" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC900007Q5_20251125T095955SQUARE.png" tvg-country="GB" tvg-language="" group-title="🌎 FAST Фільми",Great! Movies
@@ -157,8 +155,8 @@ https://jmp2.uk/stvp-ITBD1400003D0
 https://jmp2.uk/stvp-ESAJ3800001KT
 #EXTINF:-1 tvg-chno="4876" tvg-id="ITAJ38000055E" tvg-name="Pluto TV Film" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITAJ38000055E_20241022T051450SQUARE.png" tvg-country="IT" tvg-language="" group-title="🌎 FAST Фільми",Pluto TV Film
 https://jmp2.uk/stvp-ITAJ38000055E
-#EXTINF:-1 tvg-chno="4877" tvg-id="DE30000067I" tvg-name="Deutsches Kino - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE30000067I_20250107T024828SQUARE.png" tvg-country="DE" tvg-language="" group-title="🌎 FAST Фільми",Deutsches Kino - Rakuten TV
-https://jmp2.uk/stvp-DE30000067I
+#EXTINF:-1 tvg-chno="4877" tvg-id="CH3000001PT" tvg-name="Deutsches Kino - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CH3000001PT_20250107T025457SQUARE.png" tvg-country="CH" tvg-language="" group-title="🌎 FAST Фільми",Deutsches Kino - Rakuten TV
+https://jmp2.uk/stvp-CH3000001PT
 #EXTINF:-1 tvg-chno="4878" tvg-id="GB12000052F" tvg-name="Icon Film Channel" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB12000052F_20260113T032609SQUARE.png" tvg-country="GB" tvg-language="" group-title="🌎 FAST Фільми",Icon Film Channel
 https://jmp2.uk/stvp-GB12000052F
 #EXTINF:-1 tvg-chno="4880" tvg-id="ITBD600001CL" tvg-name="Brividy Cinema" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBD600001CL_20261026T042717SQUARE.png" tvg-country="IT" tvg-language="" group-title="🌎 FAST Фільми",Brividy Cinema
@@ -183,8 +181,8 @@ https://jmp2.uk/stvp-DE43000043H
 https://jmp2.uk/stvp-ITAJ3800009J1
 #EXTINF:-1 tvg-chno="4904" tvg-id="ESBC2700012RP" tvg-name="Cine Feel Good – Verdi TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC2700012RP_20241022T050510SQUARE.png" tvg-country="ES" tvg-language="" group-title="🌎 FAST Фільми",Cine Feel Good – Verdi TV
 https://jmp2.uk/stvp-ESBC2700012RP
-#EXTINF:-1 tvg-chno="4905" tvg-id="DEBC35000020P" tvg-name="Filmgold" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEBC35000020P_20250107T024328SQUARE.png" tvg-country="DE" tvg-language="" group-title="🌎 FAST Фільми",Filmgold
-https://jmp2.uk/stvp-DEBC35000020P
+#EXTINF:-1 tvg-chno="4905" tvg-id="ATBC300000551" tvg-name="Filmgold" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBC300000551_20250107T022117SQUARE.png" tvg-country="AT" tvg-language="" group-title="🌎 FAST Фільми",Filmgold
+https://jmp2.uk/stvp-ATBC300000551
 #EXTINF:-1 tvg-chno="4908" tvg-id="IT300029U3" tvg-name="Cinemalizia" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT300029U3_20250415T022336SQUARE.png" tvg-country="IT" tvg-language="" group-title="🌎 FAST Фільми",Cinemalizia
 https://jmp2.uk/stvp-IT300029U3
 #EXTINF:-1 tvg-chno="4909" tvg-id="ITBD140000119" tvg-name="CG Cine Mania" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBD140000119_20260818T051118SQUARE.png" tvg-country="IT" tvg-language="" group-title="🌎 FAST Фільми",CG Cine Mania
@@ -207,10 +205,8 @@ https://jmp2.uk/stvp-ITBD10000019E
 https://jmp2.uk/stvp-IT3600004TW
 #EXTINF:-1 tvg-chno="4939" tvg-id="DEAK0500448A" tvg-name="Artflix" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEAK0500448A_20250107T023839SQUARE.png" tvg-country="DE" tvg-language="" group-title="🌎 FAST Фільми",Artflix
 https://jmp2.uk/stvp-DEAK0500448A
-#EXTINF:-1 tvg-chno="4941" tvg-id="DE1900001NT" tvg-name="Himmlisches Kino" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DE1900001NT_20250107T024845SQUARE.png" tvg-country="DE" tvg-language="" group-title="🌎 FAST Фільми",Himmlisches Kino
-https://jmp2.uk/stvp-DE1900001NT
-#EXTINF:-1 tvg-chno="4942" tvg-id="IT2600006JG" tvg-name="Film Asiatici - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT2600006JG_20250121T012630SQUARE.png" tvg-country="IT" tvg-language="" group-title="🌎 FAST Фільми",Film Asiatici - Rakuten TV
-https://jmp2.uk/stvp-IT2600006JG
+#EXTINF:-1 tvg-chno="4941" tvg-id="AT19000012X" tvg-name="Himmlisches Kino" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT19000012X_20250107T022130SQUARE.png" tvg-country="AT" tvg-language="" group-title="🌎 FAST Фільми",Himmlisches Kino
+https://jmp2.uk/stvp-AT19000012X
 #EXTINF:-1 tvg-chno="4942" tvg-id="ES2800001G7" tvg-name="Planeta de Cine" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2800001G7_20250624T022314SQUARE.png" tvg-country="ES" tvg-language="" group-title="🌎 FAST Фільми",Planeta de Cine
 https://jmp2.uk/stvp-ES2800001G7
 #EXTINF:-1 tvg-chno="4944" tvg-id="GB21000038X" tvg-name="Genie K-Movie" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB21000038X_20250811T172936SQUARE.png" tvg-country="GB" tvg-language="" group-title="🌎 FAST Фільми",Genie K-Movie
@@ -231,8 +227,6 @@ https://jmp2.uk/stvp-IT3600005AL
 https://jmp2.uk/stvp-IT36000081V
 #EXTINF:-1 tvg-chno="4961" tvg-id="DEAK3504517A" tvg-name="Pluto TV Movies" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DEAK3504517A_20250107T023955SQUARE.png" tvg-country="DE" tvg-language="" group-title="🌎 FAST Фільми",Pluto TV Movies
 https://jmp2.uk/stvp-DEAK3504517A
-#EXTINF:-1 tvg-chno="4963" tvg-id="GB4100003VP" tvg-name="Thrillers - Rakuten TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB4100003VP_20261102T070511SQUARE.png" tvg-country="GB" tvg-language="" group-title="🌎 FAST Фільми",Thrillers - Rakuten TV
-https://jmp2.uk/stvp-GB4100003VP
 #EXTINF:-1 tvg-chno="4964" tvg-id="FR3700001AG" tvg-name="Box Office Thriller" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR3700001AG_20260324T034928SQUARE.png" tvg-country="FR" tvg-language="" group-title="🌎 FAST Фільми",Box Office Thriller
 https://jmp2.uk/stvp-FR3700001AG
 #EXTINF:-1 tvg-chno="4965" tvg-id="ITBD3200002DU" tvg-name="Cine Thriller" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBD3200002DU_20250708T031020SQUARE.png" tvg-country="IT" tvg-language="" group-title="🌎 FAST Фільми",Cine Thriller
@@ -339,6 +333,8 @@ https://live-content.xumo.com/260/content/XM0FN0K9JCV5JI/22043108/master.m3u8
 https://d4whmvwm0rdvi.cloudfront.net/10007/99951525/hls/master.m3u8?ads.xumo_channelId=99951525&ads.xumo_streamId=99951525&ads.channelId=99951525&ads.asnw=169843&ads.afid=454098683&ads.sfid=24189313&ads.csid=xumo_web_NBCUTheVirginian_ssai_cro&ads._fw_content_genre=Western&ads._fw_coppa=0&ads.xumo_contentId=4358&ads.xumo_contentName=NBCUTheVirginian&ads.xumo_providerId=4358&ads.xumo_providerName=NBCUTheVirginian&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_ifa_type=&ads._fw_did=c38c47a0-2a63-4b8d-b276-6ec5aa11dd12&ads._fw_vcid2=512116:c38c47a0-2a63-4b8d-b276-6ec5aa11dd12&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumoplay
 #EXTINF:-1 tvg-id="99991621" tvg-name="Universal Movies" tvg-logo="https://image.xumo.com/v1/channels/channel/99991621/168x168.png?type=color_onBlack" tvg-country="US" tvg-language="" group-title="🌎 FAST Фільми",Universal Movies
 https://d4whmvwm0rdvi.cloudfront.net/10007/99991621/hls/master.m3u8?ads.xumo_channelId=99991621&ads.asnw=169843&ads.afid=158702674&ads.sfid=16926435&ads.csid=xumo_web_rottentomatoesrttv_ssai_cro&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads._fw_did=52d8c896-a4f5-491c-be4b-f58cda0f69ea&ads._fw_vcid2=512116:52d8c896-a4f5-491c-be4b-f58cda0f69ea&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads.appName=XumoPlay&ads.xumo_contentId=2659&ads.xumo_contentName=RottenTomatoesRTTV&ads.xumo_providerId=2659&ads.xumo_providerName=RottenTomatoesRTTV&ads.channelId=99991621&ads._fw_ifa_type=
+#EXTINF:-1 tvg-id="99951255" tvg-name="Universal Westerns" tvg-logo="https://image.xumo.com/v1/channels/channel/99951255/168x168.png?type=color_onBlack" tvg-country="US" tvg-language="" group-title="🌎 FAST Фільми",Universal Westerns
+https://d4whmvwm0rdvi.cloudfront.net/10007/99951255/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951255&ads.xumo_streamId=99951255&ads.channelId=99951255&ads.asnw=169843&ads.afid=380752734&ads.sfid=19301248&ads.csid=xumo_web_NBCUUniversalWesterns_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=3947&ads.xumo_contentName=NBCUUniversalWesterns&ads.xumo_providerId=3947&ads.xumo_providerName=NBCUUniversalWesterns&ads.caid=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=0741fbeb-8ebb-44bc-88e3-3c6b9af12452&ads._fw_vcid2=512116:0741fbeb-8ebb-44bc-88e3-3c6b9af12452&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
 #EXTINF:-1 tvg-id="99951379" tvg-name="Urban TV + Movies by TV One" tvg-logo="https://image.xumo.com/v1/channels/channel/99951379/168x168.png?type=color_onBlack" tvg-country="US" tvg-language="" group-title="🌎 FAST Фільми",Urban TV + Movies by TV One
 https://dbrb49pjoymg4.cloudfront.net/10001/99951379/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951379&ads.xumo_streamId=99951379&ads.channelId=99951379&ads.channelName=TVOneStarsandStories&ads.caid=TVOneStarsandStories&ads.csid=xumo_web_TVOneStarsandStories_ssai&ads.genre=Entertainment&ads._fw_content_genre=Entertainment&ads._fw_coppa=0&ads.xumo_contentId=4176&ads.xumo_contentName=TVOneStarsandStories&ads.xumo_providerId=4176&ads.xumo_providerName=TVOneStarsandStories&ads.asnw=&ads.xumo_channelName=TVOneStarsandStories&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=0cd956de-1520-4261-b9bf-d0760d6ba543&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
 #EXTINF:-1 tvg-id="99951160" tvg-name="Western Bound Wrangled by INSP" tvg-logo="https://image.xumo.com/v1/channels/channel/99951160/168x168.png?type=color_onBlack" tvg-country="US" tvg-language="" group-title="🌎 FAST Фільми",Western Bound Wrangled by INSP

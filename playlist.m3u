@@ -67,7 +67,7 @@ https://dash2.antik.sk/live/test_film_drama_atktv/playlist.m3u8
 #EXTINF:-1 tvg-id="FREEDOM.ua@SD" tvg-name="FREEDOM" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/FreeDOMUAlogo.svg/960px-FreeDOMUAlogo.svg.png" tvg-country="UA" tvg-language="rus" group-title="🇺🇦 Україна",FREEDOM
 https://dash4.antik.sk/live/test_uatv/playlist.m3u8
 #EXTINF:-1 tvg-id="HappyRadioTV.ua@HD" tvg-name="Happy Radio TV" tvg-logo="https://i.imgur.com/PAw36qJ.png" tvg-country="UA" tvg-language="eng" group-title="🇺🇦 Україна",Happy Radio TV
-https://tv.mediacp.eu:8081/happyradio/index.m3u8
+https://tv.happyradio.fm/live/index.m3u8
 #EXTINF:-1 tvg-id="InterPlus.ua@SD" tvg-name="Inter+" tvg-logo="https://i.imgur.com/Y392Hh4.png" tvg-country="UA" tvg-language="ukr" group-title="🇺🇦 Україна",Inter+
 https://cdn15.live-tv.cloud/ua_infinitas_tv/inter-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="IRT.ua@SD" tvg-name="IRT" tvg-logo="https://i.imgur.com/tDTUIRm.png" tvg-country="UA" tvg-language="ukr" group-title="🇺🇦 Україна",IRT
@@ -137,6 +137,9 @@ http://194.213.121.1:4321/udp/228.0.3.173:1234
 http://194.213.121.1:4321/udp/228.0.3.175:1234
 #EXTINF:-1 tvg-id="UTravel.ua@SD" tvg-name="U Travel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/U_Travel.svg/1920px-U_Travel.svg.png" tvg-country="UA" tvg-language="ukr" group-title="🇺🇦 Україна",U Travel
 http://194.213.121.1:4321/udp/228.0.0.42:1234
+#EXTINF:-1 tvg-id="ViasatKino.ua@SD" tvg-name="Viasat Kino" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2b/Viasat_Kino_Logo_2025.svg" tvg-country="UA" tvg-language="rus;eng" group-title="🇺🇦 Україна",Viasat Kino
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://138.201.201.47/playlist.php?id=viasat_kino
 #EXTINF:-1 tvg-id="ViasatKinoAction.ua@SD" tvg-name="Viasat Kino Action" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a9/Viasat_Kino_Action_2025.svg/revision/latest?cb=20250506212526" tvg-country="UA" tvg-language="rus;eng;lat" group-title="🇺🇦 Україна",Viasat Kino Action
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://138.201.201.47/playlist.php?id=viasat_action
@@ -166,6 +169,9 @@ http://194.213.121.1:4321/udp/228.0.3.175:1234
 https://xykt-fix.github.io/cinerama_edge01/hls/BOLLYWOOD_RU/Movie009.m3u8
 #EXTINF:-1 tvg-id="PatefonaTV.il@SD" tvg-name="Patefona TV" tvg-logo="https://patefona.com/img/icon-512.png" tvg-country="IL" tvg-language="eng;rus" group-title="🎬 Фільми | RU озвучка",Patefona TV
 https://tv.patefona.com/tv/live.m3u8
+#EXTINF:-1 tvg-id="ViasatKino.ua@SD" tvg-name="Viasat Kino" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2b/Viasat_Kino_Logo_2025.svg" tvg-country="UA" tvg-language="rus;eng" group-title="🎬 Фільми | RU озвучка",Viasat Kino
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://138.201.201.47/playlist.php?id=viasat_kino
 #EXTINF:-1 tvg-id="ViasatKinoAction.ua@SD" tvg-name="Viasat Kino Action" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a9/Viasat_Kino_Action_2025.svg/revision/latest?cb=20250506212526" tvg-country="UA" tvg-language="rus;eng;lat" group-title="🎬 Фільми | RU озвучка",Viasat Kino Action
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://138.201.201.47/playlist.php?id=viasat_action
@@ -206,7 +212,7 @@ http://iptv.prosto.tv:7000/ch59/video.m3u8
 #EXTINF:-1 tvg-chno="62" tvg-id="4ever-theater" tvg-name="4ever Theater" tvg-logo="https://iptvx.one/picons/4ever-theater.png" tvg-country="UA" tvg-language="" group-title="🇺🇦 Кіно (нестабільні)",4ever Theater
 http://cdnua05.hls.tv/923/hls/8743361621b245838bee193c9ec28322/4837/stream.m3u8
 #EXTINF:-1 tvg-chno="64" tvg-id="tv1000-cee" tvg-name="Viasat Kino" tvg-logo="https://iptvx.one/picons/tv1000-cee.png" tvg-country="UA" tvg-language="" group-title="🇺🇦 Кіно (нестабільні)",Viasat Kino
-http://cdnua05.hls.tv/524/hls/8743361621b245838bee193c9ec28322/311/stream.m3u8
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444189
 #EXTINF:-1 tvg-chno="65" tvg-id="tv1000-action-cee" tvg-name="Viasat Kino Action" tvg-logo="https://iptvx.one/picons/tv1000-action-cee.png" tvg-country="UA" tvg-language="" group-title="🇺🇦 Кіно (нестабільні)",Viasat Kino Action
 http://cdnua05.hls.tv/524/hls/8743361621b245838bee193c9ec28322/308/stream.m3u8
 #EXTINF:-1 tvg-chno="66" tvg-id="vip-comedy-cee" tvg-name="Viasat Kino Comedy" tvg-logo="https://iptvx.one/picons/vip-comedy-cee.png" tvg-country="UA" tvg-language="" group-title="🇺🇦 Кіно (нестабільні)",Viasat Kino Comedy
@@ -271,10 +277,6 @@ https://30a-tv.com/feeds/pzaz/30atvmovies.m3u8
 https://jmp2.uk/plu-68487fb3f212bedacf5a53e3.m3u8
 #EXTINF:-1 tvg-id="70sCinema.us@SD" tvg-name="70s Cinema" tvg-logo="https://i.imgur.com/mgXeEE4.png" tvg-country="US" tvg-language="eng" group-title="🌍 Фільми | EN",70s Cinema
 https://jmp2.uk/plu-5f4d878d3d19b30007d2e782.m3u8
-#EXTINF:-1 tvg-id="80sRewind.us@SD" tvg-name="80s Rewind" tvg-logo="https://i.imgur.com/nkEeYfI.png" tvg-country="US" tvg-language="eng" group-title="🌍 Фільми | EN",80s Rewind
-https://jmp2.uk/plu-5ca525b650be2571e3943c63.m3u8
-#EXTINF:-1 tvg-id="90sThrowback.us@SD" tvg-name="90s Throwback" tvg-logo="https://i.imgur.com/KoGko6M.png" tvg-country="US" tvg-language="eng" group-title="🌍 Фільми | EN",90s Throwback
-https://jmp2.uk/plu-5f4d86f519358a00072b978e.m3u8
 #EXTINF:-1 tvg-id="ABNBibleMoviesChannel.us@SD" tvg-name="ABN Bible Movies" tvg-logo="https://i.imgur.com/NCqZdaL.png" tvg-country="US" tvg-language="eng" group-title="🌍 Фільми | EN",ABN Bible Movies
 https://mediaserver.abnvideos.com/streams/abnbiblemovies.m3u8
 #EXTINF:-1 tvg-id="DUST.us@SD" tvg-name="Alien Nation by DUST" tvg-logo="https://i.imgur.com/FxYhME9.png" tvg-country="US" tvg-language="eng" group-title="🌍 Фільми | EN",Alien Nation by DUST
@@ -297,6 +299,8 @@ https://direct.animationvideophoto.fr/avptv/auto/index.m3u8
 https://amogonetworx-artflix-1-nl.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="AXNAsia.sg@Singapore" tvg-name="AXN Asia" tvg-logo="https://i.imgur.com/w1nRcsf.png" tvg-country="SG" tvg-language="eng" group-title="🌍 Фільми | EN",AXN Asia
 https://live.msnetworks.net/axn/master.m3u8
+#EXTINF:-1 tvg-id="AXNCEE.es@RomaniaHD" tvg-name="AXN CEE Romania HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" tvg-country="ES" tvg-language="eng" group-title="🌍 Фільми | EN",AXN CEE Romania HD
+https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/axy/usergend3h5jkc9rnd.m3u8
 #EXTINF:-1 tvg-id="AXNCrime.us@SD" tvg-name="AXN Crime" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8c/AXN_Crime_%282026%29.svg/revision/latest?cb=20261217110017" tvg-country="US" tvg-language="eng" group-title="🌍 Фільми | EN",AXN Crime
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/viasat_film/index.m3u8
@@ -328,6 +332,8 @@ https://jmp2.uk/plu-61f33318210549000806a530.m3u8
 https://jmp2.uk/plu-561c5b0dada51f8004c4d855.m3u8
 #EXTINF:-1 tvg-id="ClassicTVCrimeDrama.us@SD" tvg-name="Classic TV Crime Drama" tvg-logo="https://images.pluto.tv/channels/61325c4f982acd000723287e/colorLogoPNG.png" tvg-country="US" tvg-language="eng" group-title="🌍 Фільми | EN",Classic TV Crime Drama
 https://jmp2.uk/plu-61325c4f982acd000723287e.m3u8
+#EXTINF:-1 tvg-id="Film4.uk@HD" tvg-name="Film4 HD" tvg-logo="https://i.imgur.com/MTSgoGI.png" tvg-country="UK" tvg-language="eng" group-title="🌍 Фільми | EN",Film4 HD
+http://85.237.89.70:9590/uk-s/Film-4-HD/index.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusFestival.pl@HD" tvg-name="FILMBOX+ Festival HD" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bfestival.png" tvg-country="PL" tvg-language="eng" group-title="🌍 Фільми | EN",FILMBOX+ Festival HD
 https://nosignal1.antenaplay.ro/hls/fb-festival-hd/index.m3u8
 #EXTINF:-1 tvg-id="FILMBOXPlusHits.pl@Adria" tvg-name="FILMBOX+ Hits Adria" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png" tvg-country="PL" tvg-language="eng" group-title="🌍 Фільми | EN",FILMBOX+ Hits Adria
@@ -374,6 +380,8 @@ https://43wrzjnpqoxe-hls-live.wmncdn.net/indywood/indywoodtv/index.m3u8
 https://live.msnetworks.net/in-plus/master.m3u8
 #EXTINF:-1 tvg-id="KCM.sg@SD" tvg-name="KCM" tvg-logo="https://img1.wsimg.com/isteam/ip/31e9f2fb-aa91-4437-b7ce-f34ad0f7e457/blob-c09ea31.png" tvg-country="SG" tvg-language="eng" group-title="🌍 Фільми | EN",KCM
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8
+#EXTINF:-1 tvg-id="KidsMovieClub.us@SD" tvg-name="Kids Movie Club" tvg-logo="https://i.imgur.com/avFk0Tt.png" tvg-country="US" tvg-language="eng" group-title="🌍 Фільми | EN",Kids Movie Club
+https://jmp2.uk/plu-5db0ad56edc89300090d2ebb.m3u8
 #EXTINF:-1 tvg-id="KidsFlix.us@SD" tvg-name="KidsFlix" tvg-logo="https://i.imgur.com/4Pn0ADQ.png" tvg-country="US" tvg-language="eng" group-title="🌍 Фільми | EN",KidsFlix
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=50
 #EXTINF:-1 tvg-id="LifetimeMovies.us@East" tvg-name="Lifetime Movies" tvg-logo="https://i.imgur.com/BWmqYTO.png" tvg-country="US" tvg-language="eng;spa" group-title="🌍 Фільми | EN",Lifetime Movies
@@ -666,12 +674,12 @@ https://cdn1.skygo.mn/live/disk1/CinemaTV/HLS-FTA/CinemaTV.m3u8
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608aa7d8359b270007861489/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-id="CinemaratonPlus.ro@HD" tvg-name="Cinemaraton Plus" tvg-logo="https://assets.antenaplay.ro/2026/03/10/RMNdkVBCTNfsogsYqHaB.png" tvg-country="RO" tvg-language="ron" group-title="🌍 Фільми | Інші мови",Cinemaraton Plus
 https://hls02ns.antenaplay.ro/hls/cinemaraton-plus-hd/index.m3u8
+#EXTINF:-1 tvg-id="Cinemax.cz@Czechia" tvg-name="Cinemax" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png" tvg-country="CZ" tvg-language="ces" group-title="🌍 Фільми | Інші мови",Cinemax
+http://88.212.15.50/live/test_cinemax_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="Cinemax2.cz@Romania" tvg-name="Cinemax 2 Romania" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Cinemax_2_%282016%29.png/960px-Cinemax_2_%282016%29.png" tvg-country="CZ" tvg-language="ron" group-title="🌍 Фільми | Інші мови",Cinemax 2 Romania
 https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/xmas2/usergendxt1v8klq6rnd.m3u8
 #EXTINF:-1 tvg-id="CinemaxLatinAmerica.us@SD" tvg-name="Cinemax Latin America" tvg-logo="https://i.imgur.com/cZWoJWD.png" tvg-country="US" tvg-language="spa" group-title="🌍 Фільми | Інші мови",Cinemax Latin America
 https://streaming.onnethn.com/CINEMAX/playlist.m3u8
-#EXTINF:-1 tvg-id="Cinemax.cz@Romania" tvg-name="Cinemax Romania" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png" tvg-country="CZ" tvg-language="ron" group-title="🌍 Фільми | Інші мови",Cinemax Romania
-https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/xmas1/usergendx27y41s0rnd.m3u8
 #EXTINF:-1 tvg-id="CineStar1Bulgaria.bg@SD" tvg-name="CineStar 1 Bulgaria" tvg-logo="https://i.imgur.com/t9vVTLH.png" tvg-country="BG" tvg-language="bul" group-title="🌍 Фільми | Інші мови",CineStar 1 Bulgaria
 http://213.91.179.28:8000/play/a05h
 #EXTINF:-1 tvg-id="CineStarActionBulgaria.bg@SD" tvg-name="CineStar Action Bulgaria" tvg-logo="https://i.imgur.com/bTf7A9J.png" tvg-country="BG" tvg-language="bul" group-title="🌍 Фільми | Інші мови",CineStar Action Bulgaria
@@ -960,6 +968,8 @@ https://newfhls.wns.live/hls/stream.m3u8
 https://live.enhdtv.com:19360/nexthd/nexthd.m3u8
 #EXTINF:-1 tvg-id="NHTamilGold.in@HD" tvg-name="NH Tamil Gold" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN400061DB_20260623T015348SQUARE.png" tvg-country="IN" tvg-language="tam" group-title="🌍 Фільми | Інші мови",NH Tamil Gold
 https://d3arbp6l7f096k.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-gv6wgpbb4mgwk/playlist.m3u8?ads.ads_cdn=cf&ads.app_domain=APP_DOMAIN&ads.cdn=cf
+#EXTINF:-1 tvg-id="NileCinema.eg@SD" tvg-name="Nile Cinema" tvg-logo="https://i.imgur.com/SCpizej.png" tvg-country="EG" tvg-language="ara" group-title="🌍 Фільми | Інші мови",Nile Cinema
+http://185.9.2.18/chid_706/index.m3u8
 #EXTINF:-1 tvg-id="NileDrama.eg@SD" tvg-name="Nile Drama" tvg-logo="https://i.imgur.com/FasJFMM.png" tvg-country="EG" tvg-language="ara" group-title="🌍 Фільми | Інші мови",Nile Drama
 #EXTVLCOPT:http-referrer=https://entv.dz/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/109.0.0.0 Safari/537.36
@@ -970,7 +980,8 @@ http://213.91.179.28:8000/play/a03q
 #EXTINF:-1 tvg-id="NostalgiaTV.ro@HD" tvg-name="Nostalgia TV" tvg-logo="https://assets.antenaplay.ro/2026/03/10/fX5tvuPLymvvR8lQmwO7.png" tvg-country="RO" tvg-language="ron" group-title="🌍 Фільми | Інші мови",Nostalgia TV
 https://hls02ns.antenaplay.ro/hls/nostalgia-hd/index.m3u8
 #EXTINF:-1 tvg-id="OscarMoviesBhojpuri.in@SD" tvg-name="Oscar Movies Bhojpuri" tvg-logo="https://dtil.tmsimg.com/assets/s143638_ld_h9_ab.png?lock=720x540" tvg-country="IN" tvg-language="bho" group-title="🌍 Фільми | Інші мови",Oscar Movies Bhojpuri
-https://cdn.pishow.tv/ott/live/233/master.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+https://fta.ektv.in/live/348/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Paramount Movie Channel" tvg-logo="https://i.imgur.com/CfqRav0.png" tvg-country="" tvg-language="" group-title="🌍 Фільми | Інші мови",Paramount Movie Channel
 http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5cb0cae7a461406ffe3f5213/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=100&deviceId=5cb0cae7a461406ffe3f5213&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&deviceLat=&deviceLon=&app_name=&appName=web&buildVersion=&appStoreUrl=&architecture=&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false
 #EXTINF:-1 tvg-id="ParamountNetwork.nl@SD" tvg-name="Paramount Network" tvg-logo="https://i.imgur.com/I0JJySN.png" tvg-country="NL" tvg-language="nld" group-title="🌍 Фільми | Інші мови",Paramount Network
@@ -999,6 +1010,8 @@ https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/636a4eaf7
 https://d2lk5u59tns74c.cloudfront.net/out/v1/500a6b45f5ae41dda445d912b59eaa09/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Pluto TV Action" tvg-logo="https://i.imgur.com/g8PCdh6.png" tvg-country="" tvg-language="" group-title="🌍 Фільми | Інші мови",Pluto TV Action
 http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/561d7d484dc7c8770484914a/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=54&deviceId=561d7d484dc7c8770484914a&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&deviceLat=&deviceLon=&app_name=&appName=web&buildVersion=&appStoreUrl=&architecture=&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-id="PlutoTVCineDrama.us@BR" tvg-name="Pluto TV Cine Drama" tvg-logo="https://i.imgur.com/AQBtheU.png" tvg-country="US" tvg-language="por" group-title="🌍 Фільми | Інші мови",Pluto TV Cine Drama
+https://jmp2.uk/plu-5f1210d14ae1f80007bafb1d.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Pluto TV Comedy" tvg-logo="https://i.imgur.com/Pjs4lgs.png" tvg-country="" tvg-language="" group-title="🌍 Фільми | Інші мови",Pluto TV Comedy
 http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5a4d3a00ad95e4718ae8d8db/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=57&deviceId=5a4d3a00ad95e4718ae8d8db&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&deviceLat=&deviceLon=&app_name=&appName=web&buildVersion=&appStoreUrl=&architecture=&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false
 #EXTINF:-1 tvg-id="" tvg-name="Pluto TV Crime Movies" tvg-logo="https://i.imgur.com/PlAQrIb.png" tvg-country="" tvg-language="" group-title="🌍 Фільми | Інші мови",Pluto TV Crime Movies
@@ -1215,8 +1228,6 @@ https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/636a4173e
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/63c923944207be0007fd0887/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-id="WarnerChannel.us@Colombia" tvg-name="Warner Channel Colombia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png" tvg-country="US" tvg-language="spa" group-title="🌍 Фільми | Інші мови",Warner Channel Colombia
 http://38.134.250.110:8000/play/a029/index.m3u8
-#EXTINF:-1 tvg-id="WarnerTV.cz@SD" tvg-name="Warner TV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/c7/WarnerTV_2021.svg/revision/latest/scale-to-width-down/1000?cb=20230818123400" tvg-country="CZ" tvg-language="ces" group-title="🌍 Фільми | Інші мови",Warner TV
-http://88.212.15.50/live/warner_tv/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Western – Pluto TV" tvg-logo="https://i.imgur.com/6vmgQBl.png" tvg-country="" tvg-language="" group-title="🌍 Фільми | Інші мови",Western – Pluto TV
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/62e7fb67478a5b0007e6c50c/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-id="" tvg-name="World poker tour – Pluto TV" tvg-logo="https://i.imgur.com/AF1ON8u.png" tvg-country="" tvg-language="" group-title="🌍 Фільми | Інші мови",World poker tour – Pluto TV
@@ -1289,8 +1300,8 @@ https://bbc-antiquesroadshowuk-1-us.roku.wurl.tv/playlist.m3u8
 https://amg00353-lionsgatestudio-arewethereyet-samsunguk-6h2ju.amagi.tv/playlist/amg00353-lionsgatestudio-arewethereyet-samsunguk/playlist.m3u8
 #EXTINF:-1 tvg-id="AtHomewithFamilyHandyman.us@SD" tvg-name="At Home with Family Handyman" tvg-logo="https://i.imgur.com/WfKlGbX.png" tvg-country="US" tvg-language="eng" group-title="🌍 Серіали | EN",At Home with Family Handyman
 https://d1ik2p49apxqjf.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-id="AuctionHunters.se@SE" tvg-name="Auction Hunters" tvg-logo="https://images.pluto.tv/channels/62da73c4ec46c000070f4cb1/colorLogoPNG.png" tvg-country="SE" tvg-language="eng;swe" group-title="🌍 Серіали | EN",Auction Hunters
-https://jmp2.uk/plu-62da7380478a5b0007e610d9.m3u8
+#EXTINF:-1 tvg-id="AuctionHunters.se@NO" tvg-name="Auction Hunters" tvg-logo="https://images.pluto.tv/channels/62da73c4ec46c000070f4cb1/colorLogoPNG.png" tvg-country="SE" tvg-language="eng;nor" group-title="🌍 Серіали | EN",Auction Hunters
+https://jmp2.uk/plu-62da7159ca8f220008032730.m3u8
 #EXTINF:-1 tvg-id="AXNAsia.sg@Singapore" tvg-name="AXN Asia" tvg-logo="https://i.imgur.com/w1nRcsf.png" tvg-country="SG" tvg-language="eng" group-title="🌍 Серіали | EN",AXN Asia
 https://live.msnetworks.net/axn/master.m3u8
 #EXTINF:-1 tvg-id="BarRescue.us@SD" tvg-name="Bar Rescue" tvg-logo="https://i.imgur.com/WFgWGPb.png" tvg-country="US" tvg-language="eng" group-title="🌍 Серіали | EN",Bar Rescue
@@ -1335,6 +1346,8 @@ https://jmp2.uk/plu-64e87c6b28cec700088ceb55.m3u8
 https://wurltricoast.global.transmit.live/hls/67f032bce3ed1615e41629bf/playlist.m3u8
 #EXTINF:-1 tvg-id="DealorNoDeal.us@SD" tvg-name="Deal or No Deal" tvg-logo="https://i.imgur.com/lZvNXA1.png" tvg-country="US" tvg-language="eng" group-title="🌍 Серіали | EN",Deal or No Deal
 https://amg00627-banijaygroup-dealornodeal-samsungau-si7xg.amagi.tv/playlist/amg00627-banijaygroup-dealornodeal-samsungau/playlist.m3u8
+#EXTINF:-1 tvg-id="DocMartin.us@CA" tvg-name="Doc Martin" tvg-logo="https://images.pluto.tv/channels/62e922f6675f71000736db3b/colorLogoPNG.png" tvg-country="US" tvg-language="eng" group-title="🌍 Серіали | EN",Doc Martin
+https://jmp2.uk/plu-62e922f6675f71000736db3b.m3u8
 #EXTINF:-1 tvg-id="DogtheBountyHunter.us@UK" tvg-name="Dog The Bounty Hunter [Geo-blocked]" tvg-logo="https://i.imgur.com/lMICupK.png" tvg-country="US" tvg-language="eng" group-title="🌍 Серіали | EN",Dog The Bounty Hunter [Geo-blocked]
 https://amg00276-amg00276c11-rakuten-uk-3446.playouts.now.amagi.tv/playlist/amg00276-aetelevisionnetworksfast-dogthebountyhunterall-rakutenuk/playlist.m3u8
 #EXTINF:-1 tvg-id="DontTellTheBride.uk@SD" tvg-name="Don't Tell The Bride" tvg-logo="https://i.imgur.com/h0bc3Fa.png" tvg-country="UK" tvg-language="eng" group-title="🌍 Серіали | EN",Don't Tell The Bride
@@ -1345,8 +1358,6 @@ https://drybar-drybarcomedy-1-au.samsung.wurl.tv/playlist.m3u8
 https://amg00276-amg00276c2-samsung-gb-3485.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="EuropaEuropa.ar@SD" tvg-name="Europa Europa" tvg-logo="https://i.imgur.com/w5SOfyJ.png" tvg-country="AR" tvg-language="spa;eng" group-title="🌍 Серіали | EN",Europa Europa
 http://138.121.15.230:9002/EUROPA-EUROPA/index.m3u8
-#EXTINF:-1 tvg-id="EverybodyHatesChris.se@DK" tvg-name="Everybody Hates Chris" tvg-logo="https://images.pluto.tv/channels/63a1cab19ab2df0007bf1c8b/colorLogoPNG.png" tvg-country="SE" tvg-language="eng;dan" group-title="🌍 Серіали | EN",Everybody Hates Chris
-https://jmp2.uk/plu-63a1cab19ab2df0007bf1c8b.m3u8
 #EXTINF:-1 tvg-id="FearFactor.us@US" tvg-name="Fear Factor" tvg-logo="https://i.imgur.com/CIYnLWz.png" tvg-country="US" tvg-language="eng" group-title="🌍 Серіали | EN",Fear Factor
 https://amg00627-banijaygroup-fearfactor-samsungau-9vdod.amagi.tv/playlist/amg00627-banijaygroup-fearfactor-samsungau/playlist.m3u8
 #EXTINF:-1 tvg-id="GhostHunters.us@UK" tvg-name="Ghost Hunters" tvg-logo="https://i.imgur.com/KdBr6rG.png" tvg-country="US" tvg-language="eng" group-title="🌍 Серіали | EN",Ghost Hunters
@@ -1381,6 +1392,10 @@ https://jmp2.uk/plu-6380c36389eccc000858c50f.m3u8
 https://amg00514-noseybaxterllc-realnosey-cineverse-tqbpv.amagi.tv/playlist/amg00514-noseybaxterllc-realnosey-cineverse/playlist.m3u8
 #EXTINF:-1 tvg-id="JustforLaughsGags.us@SD" tvg-name="Just for Laughs Gags" tvg-logo="https://i.imgur.com/HjVEVMJ.png" tvg-country="US" tvg-language="eng" group-title="🌍 Серіали | EN",Just for Laughs Gags
 https://streams2.sofast.tv/ptnr-yupptv/title-JUST_FOR_LAUGHS_GAGS_YUPPTV/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2790d143-5874-4146-bf91-9063c52b2f15/manifest.m3u8
+#EXTINF:-1 tvg-id="KeyPeele.se@DK" tvg-name="Key & Peele" tvg-logo="https://images.pluto.tv/channels/65cba715dc10a40008034917/colorLogoPNG.png" tvg-country="SE" tvg-language="eng;dan" group-title="🌍 Серіали | EN",Key & Peele
+https://jmp2.uk/plu-65cba715dc10a40008034917.m3u8
+#EXTINF:-1 tvg-id="Klovn.se@SE" tvg-name="Klovn" tvg-logo="https://images.pluto.tv/channels/65a63ff00d9ab400080b101c/colorLogoPNG.png" tvg-country="SE" tvg-language="eng;swe" group-title="🌍 Серіали | EN",Klovn
+https://jmp2.uk/plu-65a63ff00d9ab400080b101c.m3u8
 #EXTINF:-1 tvg-id="McLeodsDaughters.us@UK" tvg-name="Mcleod's Daughters" tvg-logo="https://i.imgur.com/q4BBDzw.png" tvg-country="US" tvg-language="eng" group-title="🌍 Серіали | EN",Mcleod's Daughters
 https://amg00627-amg00627c5-samsung-nz-2807.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mcleodsdaughters-samsungnz/playlist.m3u8
 #EXTINF:-1 tvg-id="MidsomerMurders.us@SD" tvg-name="Midsomer Murders" tvg-logo="https://i.imgur.com/VFqfyfY.png" tvg-country="US" tvg-language="eng" group-title="🌍 Серіали | EN",Midsomer Murders
@@ -1442,6 +1457,8 @@ https://wurlcineverse.global.transmit.live/hls/678863ef58870f59fceabf94/v1/cined
 https://amg00426-lds-amg00426c11-rakuten-uk-3888.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TheLoop.us@SD" tvg-name="The Loop" tvg-logo="https://i.imgur.com/iyYLuJj.png" tvg-country="US" tvg-language="eng" group-title="🌍 Серіали | EN",The Loop
 https://tgn.bozztv.com/watc57/watc57-theloop/watc57-theloop/index.m3u8
+#EXTINF:-1 tvg-id="TheRifleman.us@SD" tvg-name="The Rifleman" tvg-logo="https://i.imgur.com/60YejJs.png" tvg-country="US" tvg-language="eng" group-title="🌍 Серіали | EN",The Rifleman
+https://jmp2.uk/plu-5e825550e758c700077b0aef.m3u8
 #EXTINF:-1 tvg-id="ThisOldHouse.us@SD" tvg-name="This Old House" tvg-logo="https://i.imgur.com/nrVLyE6.png" tvg-country="US" tvg-language="eng" group-title="🌍 Серіали | EN",This Old House
 https://thisoldhouse-2-us.roku.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TinyHouseNation.us@SD" tvg-name="Tiny House Nation" tvg-logo="https://i.imgur.com/ai1P06C.png" tvg-country="US" tvg-language="eng" group-title="🌍 Серіали | EN",Tiny House Nation
@@ -1452,10 +1469,10 @@ https://streaming.onnethn.com/TNT_SERIES/index.m3u8
 https://jmp2.uk/plu-5dae084727c8af0009fe40a4.m3u8
 #EXTINF:-1 tvg-id="TrueCrime.uk@SD" tvg-name="True Crime UK" tvg-logo="https://i.imgur.com/LK2NFst.png" tvg-country="UK" tvg-language="eng" group-title="🌍 Серіали | EN",True Crime UK
 https://b6cca454.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9UcnVlQ3JpbWVVS2Zyb21DQlNSZWFsaXR5X0hMUw/playlist.m3u8
-#EXTINF:-1 tvg-id="TVLandSitcoms.us@SD" tvg-name="TV Land Sitcoms" tvg-logo="https://i.imgur.com/phHHs7l.png" tvg-country="US" tvg-language="eng" group-title="🌍 Серіали | EN",TV Land Sitcoms
-https://jmp2.uk/plu-5c2d64ffbdf11b71587184b8.m3u8
 #EXTINF:-1 tvg-id="TVSComedyNetwork.us@SD" tvg-name="TVS Comedy Network" tvg-logo="https://i.imgur.com/rXORbti.png" tvg-country="US" tvg-language="eng" group-title="🌍 Серіали | EN",TVS Comedy Network
 https://rpn.bozztv.com/gusa/gusa-tvscomedy/index.m3u8
+#EXTINF:-1 tvg-id="UAlibi.uk@SD" tvg-name="U&Alibi" tvg-logo="https://i.imgur.com/uazjv8g.png" tvg-country="UK" tvg-language="eng" group-title="🌍 Серіали | EN",U&Alibi
+http://85.237.89.70:9590/uk-s/Alibi-HD/index.m3u8
 #EXTINF:-1 tvg-id="UngaMammor.se@NO" tvg-name="Unga Mammor" tvg-logo="https://images.pluto.tv/channels/61c1e1c445b45d0007aad03e/colorLogoPNG.png" tvg-country="SE" tvg-language="eng;nor" group-title="🌍 Серіали | EN",Unga Mammor
 https://jmp2.uk/plu-61c1e1c445b45d0007aad03e.m3u8
 #EXTINF:-1 tvg-id="UniversalCrime.us@East" tvg-name="Universal Crime" tvg-logo="https://i.imgur.com/OwSlGMu.png" tvg-country="US" tvg-language="eng" group-title="🌍 Серіали | EN",Universal Crime
@@ -1525,6 +1542,10 @@ https://jmp2.uk/plu-69162b1ef189e235142b17ab.m3u8
 https://jmp2.uk/plu-5ffcc5130fd98c0007f2e216.m3u8
 #EXTINF:-1 tvg-id="LatinaClasicos.pe@SD" tvg-name="Latina Clasicos" tvg-logo="https://i.imgur.com/q0dAWyj.png" tvg-country="PE" tvg-language="spa" group-title="🌍 Серіали | Інші мови",Latina Clasicos
 https://redirector.rudo.video/hls-video/plus226/latina2/latina2.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Lemiracledelamour.us@France" tvg-name="Le miracle de l'amour" tvg-logo="https://i.imgur.com/3Xz4hjD.png" tvg-country="US" tvg-language="fra" group-title="🌍 Серіали | Інші мови",Le miracle de l'amour
+https://jmp2.uk/plu-60549c238c3f21000753d3e0.m3u8
+#EXTINF:-1 tvg-id="LesAnneesfac.us@France" tvg-name="Les Années fac" tvg-logo="https://i.imgur.com/M1OjaB0.png" tvg-country="US" tvg-language="fra" group-title="🌍 Серіали | Інші мови",Les Années fac
+https://jmp2.uk/plu-60afae68a7fc50000737186d.m3u8
 #EXTINF:-1 tvg-id="Maraya.sa@HD" tvg-name="Maraya" tvg-logo="https://shahid.mbc.net/mediaObject/d089a559-4f41-4def-a786-f98fcfbf0464?height=auto&width=288&croppingPoint=&version=1&type=png" tvg-country="SA" tvg-language="ara" group-title="🌍 Серіали | Інші мови",Maraya
 https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8
 #EXTINF:-1 tvg-id="MBCDramaUSA.us@SD" tvg-name="MBC Drama USA" tvg-logo="https://i.imgur.com/g5PWnqp.png" tvg-country="US" tvg-language="ara" group-title="🌍 Серіали | Інші мови",MBC Drama USA
@@ -1534,7 +1555,7 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6
 #EXTINF:-1 tvg-id="MemoriasTVSeries.co@SD" tvg-name="Memorias TV Series" tvg-logo="https://i.imgur.com/ohCSMhY.png" tvg-country="CO" tvg-language="spa" group-title="🌍 Серіали | Інші мови",Memorias TV Series
 http://190.60.41.52:25000/play/a053/index.m3u8
 #EXTINF:-1 tvg-id="Mireasa.ro@SD" tvg-name="Mireasa" tvg-logo="https://i.imgur.com/k0VO0LH.png" tvg-country="RO" tvg-language="ron" group-title="🌍 Серіали | Інші мови",Mireasa
-https://live77cdn2.antenaplay.ro/live2_mireasaunu/live2_mireasaunu.m3u8
+https://stream1.antenaplay.ro/live/MireasaExtra/playlist.m3u8
 #EXTINF:-1 tvg-id="Novelisima.us@SD" tvg-name="Novelisima" tvg-logo="https://i.imgur.com/8dUS3Ih.png" tvg-country="US" tvg-language="spa" group-title="🌍 Серіали | Інші мови",Novelisima
 http://138.59.177.78:9999/play/a0gg/index.m3u8
 #EXTINF:-1 tvg-id="Numbers.us@BR" tvg-name="Numbers" tvg-logo="https://images.pluto.tv/channels/67f960c5441853fe50e7afc1/colorLogoPNG_1747430170532.png" tvg-country="US" tvg-language="por" group-title="🌍 Серіали | Інші мови",Numbers
@@ -1651,24 +1672,22 @@ https://jmp2.uk/plu-65652f7fc0fc88000883537a.m3u8
 http://45.251.32.131:8096/DISCOVERY_KIDS/index.m3u8
 #EXTINF:-1 tvg-id="DisneyChannel.bg@SD" tvg-name="Disney Channel" tvg-logo="https://i.imgur.com/UxrAiAe.png" tvg-country="BG" tvg-language="bul;eng" group-title="🌍 Дитячі | EN",Disney Channel
 http://87.120.179.187:8000/play/a010
+#EXTINF:-1 tvg-id="DisneyChannel.us@East" tvg-name="Disney Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" tvg-country="US" tvg-language="eng;spa" group-title="🌍 Дитячі | EN",Disney Channel
+https://sxcce.dpdns.org/live/31962.m3u8
 #EXTINF:-1 tvg-id="DisneyChannel.il@SD" tvg-name="Disney Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" tvg-country="IL" tvg-language="eng" group-title="🌍 Дитячі | EN",Disney Channel
 http://bethoven.af-stream.com:8080/s/jus4m2r6/yes-disney-il-hd/video.m3u8
-#EXTINF:-1 tvg-id="DisneyChannelEMEA.uk@SD" tvg-name="Disney Channel EMEA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" tvg-country="UK" tvg-language="eng;ell;ara" group-title="🌍 Дитячі | EN",Disney Channel EMEA
-http://5.57.74.130/Disney/index.m3u8
 #EXTINF:-1 tvg-id="DisneyInternationalHD.in@SD" tvg-name="Disney International HD" tvg-logo="https://i.imgur.com/JkGvrc6.png" tvg-country="IN" tvg-language="eng" group-title="🌍 Дитячі | EN",Disney International HD
 http://58.147.140.106:8000/play/a0bi/index.m3u8
 #EXTINF:-1 tvg-id="DisneyJunior.us@East" tvg-name="Disney Junior" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" tvg-country="US" tvg-language="eng;spa" group-title="🌍 Дитячі | EN",Disney Junior
 http://85.237.89.70:9590/uk-s/Disney-Junior-HD/index.m3u8
 #EXTINF:-1 tvg-id="DisneyJunior.il@SD" tvg-name="Disney Junior" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" tvg-country="IL" tvg-language="eng" group-title="🌍 Дитячі | EN",Disney Junior
 http://bethoven.af-stream.com:8080/s/jus4m2r6/disney-jr-il/video.m3u8
-#EXTINF:-1 tvg-id="DisneyJunior.ro@SD" tvg-name="Disney Junior" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" tvg-country="RO" tvg-language="eng" group-title="🌍 Дитячі | EN",Disney Junior
-https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/disjr/usergendxvoq4rnd.m3u8
 #EXTINF:-1 tvg-id="DisneyXD.us@East" tvg-name="Disney XD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a8/2015_Disney_XD_logo.svg" tvg-country="US" tvg-language="eng;spa" group-title="🌍 Дитячі | EN",Disney XD
 http://85.237.89.70:9590/uk-s/Disney-XD/index.m3u8
 #EXTINF:-1 tvg-id="DoveChannel.us@SD" tvg-name="Dove Channel" tvg-logo="" tvg-country="US" tvg-language="eng" group-title="🌍 Дитячі | EN",Dove Channel
 https://linear-896.frequency.stream/dist/cineverse/896/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="ducktv.sk@SD" tvg-name="ducktv" tvg-logo="https://i.imgur.com/gRFQ35W.png" tvg-country="SK" tvg-language="eng" group-title="🌍 Дитячі | EN",ducktv
-https://mmm-dk.otteravision.com/DexaYJdJXkLqFxTK_DuckTVHDSAMS/DuckTVHDSAMS.stream/playlist.m3u8
+https://jmp2.uk/stvp-ESBC4700001GR
 #EXTINF:-1 tvg-id="FilmRiseAnime.us@SD" tvg-name="FilmRise Anime" tvg-logo="https://i.imgur.com/3wqeGXM.png" tvg-country="US" tvg-language="eng;jap" group-title="🌍 Дитячі | EN",FilmRise Anime
 https://dvu7aia8rjlfm.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="GiggleMug.us@SD" tvg-name="Giggle Mug" tvg-logo="https://i.imgur.com/NbNHJXo.png" tvg-country="US" tvg-language="eng" group-title="🌍 Дитячі | EN",Giggle Mug
@@ -1683,10 +1702,12 @@ https://5f22d76e220e1.streamlock.net/iuniortv/iuniortv/chunklist_w774879328.m3u8
 http://204.152.198.164:520/stream/pruebas/jimjamme/master.m3u8
 #EXTINF:-1 tvg-id="KartoonChannel.us@SD" tvg-name="Kartoon Channel" tvg-logo="https://i.imgur.com/1luzP3T.png" tvg-country="US" tvg-language="eng" group-title="🌍 Дитячі | EN",Kartoon Channel
 https://lightning-fnf-samsungaus.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="KidsMovieClub.us@SD" tvg-name="Kids Movie Club" tvg-logo="https://i.imgur.com/avFk0Tt.png" tvg-country="US" tvg-language="eng" group-title="🌍 Дитячі | EN",Kids Movie Club
+https://jmp2.uk/plu-5db0ad56edc89300090d2ebb.m3u8
 #EXTINF:-1 tvg-id="KidsFlix.us@SD" tvg-name="KidsFlix" tvg-logo="https://i.imgur.com/4Pn0ADQ.png" tvg-country="US" tvg-language="eng" group-title="🌍 Дитячі | EN",KidsFlix
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=50
-#EXTINF:-1 tvg-id="LEGOKidsTV.us@SD" tvg-name="LEGO Kids TV" tvg-logo="https://i.imgur.com/tMfEsVr.png" tvg-country="US" tvg-language="eng" group-title="🌍 Дитячі | EN",LEGO Kids TV
-https://jmp2.uk/plu-60fb01a24795a6000762fe83.m3u8
+#EXTINF:-1 tvg-id="LittleStarsUniverse.us@SD" tvg-name="Little Stars Universe" tvg-logo="https://i.imgur.com/RasrA0s.png" tvg-country="US" tvg-language="eng" group-title="🌍 Дитячі | EN",Little Stars Universe
+https://jmp2.uk/plu-51c75f7bb6f26ba1cd00002f.m3u8
 #EXTINF:-1 tvg-id="MCITelevision.co@SD" tvg-name="MCI Televisión" tvg-logo="https://pbs.twimg.com/profile_images/1836009952420274177/FfYonU6r_400x400.jpg" tvg-country="CO" tvg-language="spa;eng" group-title="🌍 Дитячі | EN",MCI Televisión
 https://video.ejeserver.com/live/mcitelevision.m3u8
 #EXTINF:-1 tvg-id="MCN6MusicChannel.us@SD" tvg-name="MCN6 Music Channel" tvg-logo="https://i.imgur.com/j6IiysJ.png" tvg-country="US" tvg-language="eng" group-title="🌍 Дитячі | EN",MCN6 Music Channel
@@ -1750,6 +1771,8 @@ https://livestream.pbskids.org/out/v1/3fe3030a2c8045a3932f4289d9eba3e6/mst.m3u8
 https://livestream.pbskids.org/out/v1/11f2e6b73eaa4887b3746cb863960e79/pst.m3u8
 #EXTINF:-1 tvg-id="Placid.us@EastHD" tvg-name="Placid" tvg-logo="https://static.wikitide.net/indietvwiki/0/03/Placid_(2026).svg" tvg-country="US" tvg-language="eng" group-title="🌍 Дитячі | EN",Placid
 https://toy.vcdn.fyi/placid/index.m3u8
+#EXTINF:-1 tvg-id="PlutoTVAnimeMovies.us@SD" tvg-name="Pluto TV Anime Movies" tvg-logo="https://images.pluto.tv/channels/67ed8f7e443f0671bc2b2368/colorLogoPNG.png" tvg-country="US" tvg-language="eng;jap" group-title="🌍 Дитячі | EN",Pluto TV Anime Movies
+https://jmp2.uk/plu-67ed8f7e443f0671bc2b2368.m3u8
 #EXTINF:-1 tvg-id="pocketwatch.us@SD" tvg-name="pocket.watch Game On" tvg-logo="https://i.imgur.com/T0V90Lz.png" tvg-country="US" tvg-language="eng" group-title="🌍 Дитячі | EN",pocket.watch Game On
 https://dl74gpgmnb7i8.cloudfront.net/pocketwatch_GameOn.m3u8
 #EXTINF:-1 tvg-id="PolsatJimJam.pl@SD" tvg-name="Polsat JimJam" tvg-logo="https://i.imgur.com/GjppUlg.png" tvg-country="PL" tvg-language="pol;eng" group-title="🌍 Дитячі | EN",Polsat JimJam
@@ -1764,8 +1787,6 @@ https://ryanandfriends-samsungau.amagi.tv/playlist.m3u8
 http://23.237.104.106:8080/USA_SHOWTIME_FAMILY/index.m3u8
 #EXTINF:-1 tvg-id="SkwadPlay.us@SD" tvg-name="SKWAD" tvg-logo="https://i.imgur.com/cP56PrG.png" tvg-country="US" tvg-language="eng" group-title="🌍 Дитячі | EN",SKWAD
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=71
-#EXTINF:-1 tvg-id="SkyKids.uk@SD" tvg-name="Sky Kids" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1147.png" tvg-country="UK" tvg-language="eng" group-title="🌍 Дитячі | EN",Sky Kids
-http://85.237.89.70:9590/uk-s/Sky-Kids-HD/index.m3u8
 #EXTINF:-1 tvg-id="SmurfTV.us@SD" tvg-name="Smurf TV" tvg-logo="https://img.static-ottera.com/prod/tg/linear_channel/thumbnails/widescreen/EJIyYyBMkbW5UntSCAkGp-uLla7Z8KWHvDjyEqoOf3k.jpg" tvg-country="US" tvg-language="eng" group-title="🌍 Дитячі | EN",Smurf TV
 https://ta-sg1.vidinfra.com/ta-sg1/97bf70b4-9756-4e85-9012-11a984082df0/master.m3u8
 #EXTINF:-1 tvg-id="StarzKidsFamily.us@East" tvg-name="Starz Kids & Family" tvg-logo="https://i.imgur.com/eE9FzEP.png" tvg-country="US" tvg-language="eng;spa" group-title="🌍 Дитячі | EN",Starz Kids & Family
@@ -1802,14 +1823,14 @@ https://fastly.live.brightcove.com/6369851620112/us-east-1/15364602001/eyJhbGciO
 https://rpn.bozztv.com/gusa/gusa-TVSFamilyChannel/index.m3u8
 #EXTINF:-1 tvg-id="TVSHiTops.us@SD" tvg-name="TVS Hi Tops" tvg-logo="https://i.imgur.com/RiWg1IA.png" tvg-country="US" tvg-language="eng" group-title="🌍 Дитячі | EN",TVS Hi Tops
 https://rpn.bozztv.com/gusa/gusa-hitops/index.m3u8
+#EXTINF:-1 tvg-id="WatchitKID.us@SD" tvg-name="Watch it KID!" tvg-logo="https://i.imgur.com/YNx0j1b.png" tvg-country="US" tvg-language="eng" group-title="🌍 Дитячі | EN",Watch it KID!
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2245
 #EXTINF:-1 tvg-id="YuGiOh.us@SD" tvg-name="Yu-Gi-Oh!" tvg-logo="https://i.imgur.com/Tl6aW2u.png" tvg-country="US" tvg-language="eng" group-title="🌍 Дитячі | EN",Yu-Gi-Oh!
 https://amg01796-amg01796c19-rakuten-gb-7486.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugioh2en-rakutengb/playlist.m3u8
 #EXTINF:-1 tvg-id="ZooMoo.sg@SD" tvg-name="Zoo Moo (Australia)" tvg-logo="https://i.imgur.com/ciTJrnl.png" tvg-country="SG" tvg-language="eng" group-title="🌍 Дитячі | EN",Zoo Moo (Australia)
 https://zoomoo-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-chno="5" tvg-id="MBC3.ae" tvg-name="MBC 3" tvg-logo="https://i.imgur.com/PVt8OPN.png" tvg-country="AE" tvg-language="ara" group-title="🌍 Дитячі | Інші мови",MBC 3
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8
-#EXTINF:-1 tvg-chno="5" tvg-id="CTDecko.cz" tvg-name="ČT :D" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ct-d-cz.png" tvg-country="CZ" tvg-language="ces" group-title="🌍 Дитячі | Інші мови",ČT :D
-https://sktv.mxnticek.eu/new/stream.php?ch=CT_D
 #EXTINF:-1 tvg-id="123TV.ve@SD" tvg-name="123TV" tvg-logo="https://i.imgur.com/xXGeZms.png" tvg-country="VE" tvg-language="spa" group-title="🌍 Дитячі | Інші мови",123TV
 http://200.59.191.177:8000/play/a0lb/index.m3u8
 #EXTINF:-1 tvg-id="4FunKids.pl@SD" tvg-name="4 Fun Kids" tvg-logo="https://i.imgur.com/2JO5Y8c.png" tvg-country="PL" tvg-language="pol" group-title="🌍 Дитячі | Інші мови",4 Fun Kids
@@ -1860,8 +1881,8 @@ https://tv-m3u8.onrender.com/rec/CARTON_NETWORK.m3u8
 http://149.100.11.252:8000/play/a056/index.m3u8
 #EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@SouthAtlantic" tvg-name="Cartoon Network Latin America South Atlantic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-country="US" tvg-language="spa" group-title="🌍 Дитячі | Інші мови",Cartoon Network Latin America South Atlantic
 http://158.172.217.18:8000/play/a03a/index.m3u8
-#EXTINF:-1 tvg-id="CartoonitoCEE.uk@Romania" tvg-name="Cartoonito CEE Romania" tvg-logo="https://i.imgur.com/9MrzLb1.png" tvg-country="UK" tvg-language="ron" group-title="🌍 Дитячі | Інші мови",Cartoonito CEE Romania
-https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/bomer/usergenrx2c86jey.m3u8
+#EXTINF:-1 tvg-id="CartoonitoCEE.uk@Bulgary" tvg-name="Cartoonito CEE Bulgary" tvg-logo="https://i.imgur.com/9MrzLb1.png" tvg-country="UK" tvg-language="bul" group-title="🌍 Дитячі | Інші мови",Cartoonito CEE Bulgary
+http://213.91.179.28:8000/play/a0c7
 #EXTINF:-1 tvg-id="Cartoonito.it@HD" tvg-name="Cartoonito HD" tvg-logo="https://i.imgur.com/6vYWCD0.png" tvg-country="IT" tvg-language="ita" group-title="🌍 Дитячі | Інші мови",Cartoonito HD
 https://boing.akamaized.net/6380673432112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDY3MzQzMjExMiJ9.WACYETOZxZYmZHRpxwRrATxVZQBdSoeaWdfhtLKx1kI/playlist-hls.m3u8
 #EXTINF:-1 tvg-id="CartoonitoLatinAmerica.us@Brazil" tvg-name="Cartoonito Latin America Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png" tvg-country="US" tvg-language="por" group-title="🌍 Дитячі | Інші мови",Cartoonito Latin America Brazil
@@ -1891,8 +1912,6 @@ http://88.212.15.50/live/test_disney/playlist.m3u8
 #EXTINF:-1 tvg-id="DisneyChannel.hu@SD" tvg-name="Disney Channel" tvg-logo="https://i.imgur.com/aOa73uT.png" tvg-country="HU" tvg-language="hun;ces" group-title="🌍 Дитячі | Інші мови",Disney Channel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/disney_channel_hun/index.m3u8
-#EXTINF:-1 tvg-id="DisneyChannel.ro@SD" tvg-name="Disney Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" tvg-country="RO" tvg-language="ron" group-title="🌍 Дитячі | Інші мови",Disney Channel
-https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/dysnee/usergendx0k2rnd.m3u8
 #EXTINF:-1 tvg-id="DisneyChannel.pl@HD" tvg-name="Disney Channel HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg" tvg-country="PL" tvg-language="pol" group-title="🌍 Дитячі | Інші мови",Disney Channel HD
 http://185.227.34.179:8080/disney-channel-hd/index.m3u8
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Center" tvg-name="Disney Channel Latin America Center" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" tvg-country="AR" tvg-language="spa" group-title="🌍 Дитячі | Інші мови",Disney Channel Latin America Center
@@ -1934,8 +1953,6 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/fomo/live.livx/playlist.m3u
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_4/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="FunBox.cl@SD" tvg-name="FunBox" tvg-logo="" tvg-country="CL" tvg-language="spa" group-title="🌍 Дитячі | Інші мови",FunBox
 http://186.148.196.100:8000/play/a00d
-#EXTINF:-1 tvg-id="Geekdot.br@SD" tvg-name="Geekdot" tvg-logo="https://i.imgur.com/jML1u4O.png" tvg-country="BR" tvg-language="por" group-title="🌍 Дитячі | Інші мови",Geekdot
-https://stream.ichibantv.com:3764/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="GikTVMX.mx@SD" tvg-name="GikTVMX" tvg-logo="https://i.imgur.com/Gwz78jZ.png" tvg-country="MX" tvg-language="spa" group-title="🌍 Дитячі | Інші мови",GikTVMX
 https://pistream.ddns.net/hls/stream.m3u8
 #EXTINF:-1 tvg-id="Gong.fr@SD" tvg-name="Gong" tvg-logo="https://i.imgur.com/lA9UFMG.png" tvg-country="FR" tvg-language="fra" group-title="🌍 Дитячі | Інші мови",Gong
@@ -2010,8 +2027,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nicktoons/live.livx/playlist.m3
 #EXTINF:-1 tvg-id="Nicktoons.hu@SD" tvg-name="Nicktoons" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png" tvg-country="HU" tvg-language="hun" group-title="🌍 Дитячі | Інші мови",Nicktoons
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/nicktoons_hungary/index.m3u8
-#EXTINF:-1 tvg-id="OReinoInfantil.us@Brazil" tvg-name="O Reino Infantil" tvg-logo="https://i.imgur.com/qoVxc13.png" tvg-country="US" tvg-language="por" group-title="🌍 Дитячі | Інші мови",O Reino Infantil
-https://jmp2.uk/plu-5f5c216df68f920007888315.m3u8
 #EXTINF:-1 tvg-id="IRIBOmid.ir@SD" tvg-name="Omid" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/IRIB_Omid.svg/500px-IRIB_Omid.svg.png" tvg-country="IR" tvg-language="fas" group-title="🌍 Дитячі | Інші мови",Omid
 https://ncdn.telewebion.ir/omid/live/playlist.m3u8
 #EXTINF:-1 tvg-id="ONBiBi.vn@SD" tvg-name="ON BiBi" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/VTVCab8%20-%20ON%20BiBi.png" tvg-country="VN" tvg-language="vie" group-title="🌍 Дитячі | Інші мови",ON BiBi
@@ -2055,10 +2070,10 @@ https://d3bxvshzgfq6in.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist.m3u8
 #EXTINF:-1 tvg-id="SuperiCarly.us@Italy" tvg-name="Super! iCarly" tvg-logo="https://i.imgur.com/IWcQfF2.png" tvg-country="US" tvg-language="ita" group-title="🌍 Дитячі | Інші мови",Super! iCarly
 https://jmp2.uk/plu-609401db8cf51c00084b592e.m3u8
-#EXTINF:-1 tvg-id="SuperPop.us@Italy" tvg-name="Super! Pop" tvg-logo="https://i.imgur.com/2FfREQE.png" tvg-country="US" tvg-language="ita" group-title="🌍 Дитячі | Інші мови",Super! Pop
-https://jmp2.uk/plu-6093f7b5bb49b90007cecaad.m3u8
 #EXTINF:-1 tvg-id="TahaTV.lb@SD" tvg-name="Taha TV" tvg-logo="https://i.imgur.com/hdsrxvX.png" tvg-country="LB" tvg-language="ara" group-title="🌍 Дитячі | Інші мови",Taha TV
 https://stream.starmenajo.com/hls/app/live/ts:fhd.m3u8
+#EXTINF:-1 tvg-id="TeenageMutantNinjaTurtles.de@IT" tvg-name="Teenage Mutant Ninja Turtles" tvg-logo="https://images.pluto.tv/channels/62619405c733e8000732d1fe/colorLogoPNG.png" tvg-country="DE" tvg-language="ita" group-title="🌍 Дитячі | Інші мови",Teenage Mutant Ninja Turtles
+https://jmp2.uk/plu-62619405c733e8000732d1fe.m3u8
 #EXTINF:-1 tvg-id="TheJungleBook.in@SD" tvg-name="The Jungle Book" tvg-logo="https://pash.ink/storage/uploads/JungleBook_Logo.png" tvg-country="IN" tvg-language="hin" group-title="🌍 Дитячі | Інші мови",The Jungle Book
 https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8
 #EXTINF:-1 tvg-id="TigueritoTV.do@HD" tvg-name="Tiguerito TV" tvg-logo="https://dominicanchannels.com/wp-content/uploads/tigueritos-tv.jpg" tvg-country="DO" tvg-language="spa" group-title="🌍 Дитячі | Інші мови",Tiguerito TV
@@ -2106,10 +2121,14 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/yoyo/live.livx/playlist.m3u
 https://amg01796-amg01796c18-rakuten-es-7491.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugiohees-rakutenes/playlist.m3u8
 #EXTINF:-1 tvg-id="ZBCartoon.in@HD" tvg-name="ZB Cartoon" tvg-logo="https://i.imgur.com/BbFNpMr.jpeg" tvg-country="IN" tvg-language="ben" group-title="🌍 Дитячі | Інші мови",ZB Cartoon
 https://server.zillarbarta.com/zbcatun/video.m3u8
+#EXTINF:-1 tvg-id="CTDecko.cz@SD" tvg-name="ČT:D/ČT art" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/%C4%8CT-D_logo.svg/960px-%C4%8CT-D_logo.svg.png" tvg-country="CZ" tvg-language="ces" group-title="🌍 Дитячі | Інші мови",ČT:D/ČT art
+http://88.212.15.50/live/ct_art_avc_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="30ADarcizzleOffshore.us@SD" tvg-name="30A Darcizzle Offshore" tvg-logo="https://i.imgur.com/Q4l2uao.png" tvg-country="US" tvg-language="eng" group-title="🌍 Документальні | EN",30A Darcizzle Offshore
 https://30a-tv.com/darcizzle.m3u8
 #EXTINF:-1 tvg-id="Crime360.us@SD" tvg-name="A&E: Crime 360" tvg-logo="https://i.imgur.com/IjtaG1m.png" tvg-country="US" tvg-language="eng" group-title="🌍 Документальні | EN",A&E: Crime 360
 https://f82e592c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQ3JpbWUzNjBfSExT/playlist.m3u8
+#EXTINF:-1 tvg-id="KIIOLD104.us@SD" tvg-name="AABC TV" tvg-logo="https://i.imgur.com/Spu4s89.png" tvg-country="US" tvg-language="hye;eng" group-title="🌍 Документальні | EN",AABC TV
+https://streamer1.connectto.com/AABC_WEB_1201/index.m3u8
 #EXTINF:-1 tvg-id="ABCEntertains.au@Sydney" tvg-name="ABC Entertains" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/35/ABC_Entertains_logo.svg/960px-ABC_Entertains_logo.svg.png" tvg-country="AU" tvg-language="eng" group-title="🌍 Документальні | EN",ABC Entertains
 https://c.mjh.nz/abc-me.m3u8
 #EXTINF:-1 tvg-id="AMP2.us@SD" tvg-name="Access Media Productions Community Channel" tvg-logo="https://i.imgur.com/nfur3FR.png" tvg-country="US" tvg-language="eng;spa" group-title="🌍 Документальні | EN",Access Media Productions Community Channel
@@ -2302,6 +2321,8 @@ http://23.237.104.106:8080/USA_NAT_GEO/index.m3u8
 https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8
 #EXTINF:-1 tvg-id="NationalGeographicWild.us@East" tvg-name="National Geographic Wild" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" tvg-country="US" tvg-language="eng" group-title="🌍 Документальні | EN",National Geographic Wild
 http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8
+#EXTINF:-1 tvg-id="NationalGeographicWild.uk@HD" tvg-name="National Geographic Wild HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" tvg-country="UK" tvg-language="eng" group-title="🌍 Документальні | EN",National Geographic Wild HD
+http://85.237.89.70:9590/uk-s/Nat-Geo-Wild-HD/index.m3u8
 #EXTINF:-1 tvg-id="NatureTime.ca@AU" tvg-name="NatureTime" tvg-logo="https://i.imgur.com/72JmyjM.png" tvg-country="CA" tvg-language="eng" group-title="🌍 Документальні | EN",NatureTime
 https://amg00090-blueantllc-lovenature-au-samsungau-wggcn.amagi.tv/playlist/amg00090-blueantllc-lovenature-au-samsungau/playlist.m3u8
 #EXTINF:-1 tvg-id="KNOVCD411.us@HD" tvg-name="NOTV New Orleans TV" tvg-logo="https://i.imgur.com/D7Lzqyl.png" tvg-country="US" tvg-language="eng" group-title="🌍 Документальні | EN",NOTV New Orleans TV
@@ -2332,6 +2353,8 @@ https://livestream.pbskids.org/out/v1/3fe3030a2c8045a3932f4289d9eba3e6/mst.m3u8
 https://livestream.pbskids.org/out/v1/11f2e6b73eaa4887b3746cb863960e79/pst.m3u8
 #EXTINF:-1 tvg-id="PeerTVSouthTyrol.it@SD" tvg-name="Peer TV South Tyrol" tvg-logo="https://www.peer.biz/peertv-iptv/peer-tv-south-tyrol.png" tvg-country="IT" tvg-language="eng" group-title="🌍 Документальні | EN",Peer TV South Tyrol
 https://iptv.peer.biz/live/peertv-en.m3u8
+#EXTINF:-1 tvg-id="PlutoTVAlienInvasion.de@GB" tvg-name="Pluto TV Alien Invasion" tvg-logo="https://images.pluto.tv/channels/6462190b7cb4b1000862dd60/colorLogoPNG.png" tvg-country="DE" tvg-language="eng" group-title="🌍 Документальні | EN",Pluto TV Alien Invasion
+https://jmp2.uk/plu-6462190b7cb4b1000862dd60.m3u8
 #EXTINF:-1 tvg-id="PoconoTelevisionNetwork.us@HD" tvg-name="Pocono Television Network" tvg-logo="https://i.imgur.com/et6giFo.png" tvg-country="US" tvg-language="eng" group-title="🌍 Документальні | EN",Pocono Television Network
 https://dfoiz3dv1euv7.cloudfront.net/ptnlive-s3/live1.m3u8
 #EXTINF:-1 tvg-id="PursuitChannel.us@SD" tvg-name="Pursuit Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/en/d/d6/Pursuit_Channel_logo.png" tvg-country="US" tvg-language="eng" group-title="🌍 Документальні | EN",Pursuit Channel
@@ -2350,6 +2373,8 @@ https://linear-190.frequency.stream/mt/vizio/190/hls/master/playlist.m3u8
 https://livestream.telvue.com/santamariactv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="SensingMurder.us@UK" tvg-name="Sensing Murder" tvg-logo="https://i.imgur.com/HYEABSt.png" tvg-country="US" tvg-language="eng" group-title="🌍 Документальні | EN",Sensing Murder
 https://jmp2.uk/plu-5e9ed47c26ebb000074af566.m3u8
+#EXTINF:-1 tvg-id="SkyNature.uk@SD" tvg-name="Sky Nature" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1194.png" tvg-country="UK" tvg-language="eng" group-title="🌍 Документальні | EN",Sky Nature
+http://85.237.89.70:9590/uk-s/Sky-Nature-HD/index.m3u8
 #EXTINF:-1 tvg-id="SmithsonianChannelSelects.us@SD" tvg-name="Smithsonian Channel Selects" tvg-logo="https://i.imgur.com/Kt5j8Vr.png" tvg-country="US" tvg-language="eng" group-title="🌍 Документальні | EN",Smithsonian Channel Selects
 https://jmp2.uk/plu-5f21ea08007a49000762d349.m3u8
 #EXTINF:-1 tvg-id="StLuciePublicSchools.us@SD" tvg-name="St Lucie Public Schools" tvg-logo="https://i.imgur.com/wnB0fWG.png" tvg-country="US" tvg-language="eng" group-title="🌍 Документальні | EN",St Lucie Public Schools
@@ -2400,8 +2425,6 @@ https://tv.alterna.ar/live.m3u8
 https://streaming.onnethn.com/ANIMAL_PLANET_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="Animaux.fr@SD" tvg-name="Animaux" tvg-logo="https://i.imgur.com/FM9FVAG.png" tvg-country="FR" tvg-language="fra" group-title="🌍 Документальні | Інші мови",Animaux
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="ARDalpha.de@SD" tvg-name="ARD-alpha" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ARD_alpha.svg/960px-ARD_alpha.svg.png" tvg-country="DE" tvg-language="deu" group-title="🌍 Документальні | Інші мови",ARD-alpha
-https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
 #EXTINF:-1 tvg-id="AsharqDiscovery.sa@SD" tvg-name="Asharq Discovery" tvg-logo="https://i.imgur.com/Czxi7yk.png" tvg-country="SA" tvg-language="ara" group-title="🌍 Документальні | Інші мови",Asharq Discovery
 https://live-discovery.asharq.com/asharq.m3u8
 #EXTINF:-1 tvg-id="AsharqDocumentary.sa@SD" tvg-name="Asharq Documentary" tvg-logo="https://i.imgur.com/v6VsFEt.png" tvg-country="SA" tvg-language="ara" group-title="🌍 Документальні | Інші мови",Asharq Documentary
@@ -2467,10 +2490,10 @@ http://88.212.15.50/live/test_history/playlist.m3u8
 http://88.212.7.14/live/history_hun/index.m3u8
 #EXTINF:-1 tvg-id="History.mx@SD" tvg-name="History" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" tvg-country="MX" tvg-language="spa" group-title="🌍 Документальні | Інші мови",History
 https://streaming.onnethn.com/HISTORY_HD/playlist.m3u8
-#EXTINF:-1 tvg-id="History.br@SD" tvg-name="History" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" tvg-country="BR" tvg-language="por" group-title="🌍 Документальні | Інші мови",History
-http://170.83.16.50/HISTORY/index.m3u8
 #EXTINF:-1 tvg-id="History.ro@SD" tvg-name="History" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" tvg-country="RO" tvg-language="ron" group-title="🌍 Документальні | Інші мови",History
 http://91.235.165.117:8001/play/a08t/index.m3u8
+#EXTINF:-1 tvg-id="History.br@SD" tvg-name="History" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" tvg-country="BR" tvg-language="por" group-title="🌍 Документальні | Інші мови",History
+https://cdn-6.nxplay.com.br/HISTORY/index.m3u8
 #EXTINF:-1 tvg-id="History2LatinAmerica.us@Panregional" tvg-name="History 2 Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/500px-History2_logo_%282022%29.svg.png" tvg-country="US" tvg-language="spa" group-title="🌍 Документальні | Інші мови",History 2 Latin America
 http://138.121.15.230:9002/HISTORY-2/index.m3u8
 #EXTINF:-1 tvg-id="HistoryLatinAmerica.us@Panregional" tvg-name="History Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" tvg-country="US" tvg-language="spa" group-title="🌍 Документальні | Інші мови",History Latin America
@@ -2494,7 +2517,7 @@ https://d3k8wzt41aflvx.cloudfront.net/RAIScuola/Live.m3u8
 https://live.jintv.org/medialive/jintv.m3u8
 #EXTINF:-1 tvg-id="KajouTV.us@SD" tvg-name="Kajou TV" tvg-logo="https://i.imgur.com/2XzghdT.png" tvg-country="US" tvg-language="fra" group-title="🌍 Документальні | Інші мови",Kajou TV
 https://video1.getstreamhosting.com:1936/8055/8055/playlist.m3u8
-#EXTINF:-1 tvg-id="KarbalaDocumentary.iq@HD" tvg-name="Karbala Documentary" tvg-logo="https://www.karbala-tv.iq/documentary/static/img/logo.png" tvg-country="IQ" tvg-language="ara" group-title="🌍 Документальні | Інші мови",Karbala Documentary
+#EXTINF:-1 tvg-id="KarbalaDocumentary.iq@HD" tvg-name="Karbala Documentary" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbXelKhgdr5XCN4IGOVo6lle8A4ghx489SOESSjmcJeyPHFpB6tLioiC10&s=10" tvg-country="IQ" tvg-language="ara" group-title="🌍 Документальні | Інші мови",Karbala Documentary
 https://ktvlive.online/stream/hls/ch3.m3u8
 #EXTINF:-1 tvg-id="KomalaTV.se@SD" tvg-name="Komala TV" tvg-logo="https://i.imgur.com/D6KBLB8.png" tvg-country="SE" tvg-language="kur" group-title="🌍 Документальні | Інші мови",Komala TV
 https://komhls.wns.live/hls/stream.m3u8
@@ -2512,6 +2535,8 @@ http://88.212.15.50/live/test_ngc/playlist.m3u8
 http://88.212.7.14/live/ngc_hun/index.m3u8
 #EXTINF:-1 tvg-id="NationalGeographic.mx@SD" tvg-name="National Geographic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" tvg-country="MX" tvg-language="spa" group-title="🌍 Документальні | Інші мови",National Geographic
 http://138.121.15.230:9002/NAT-GEO/index.m3u8
+#EXTINF:-1 tvg-id="NationalGeographic.tr@SD" tvg-name="National Geographic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" tvg-country="TR" tvg-language="tur" group-title="🌍 Документальні | Інші мови",National Geographic
+https://one.st23.lol/hls/natgeo/index.m3u8
 #EXTINF:-1 tvg-id="NationalGeographicLatinAmerica.us@Panregional" tvg-name="National Geographic Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" tvg-country="US" tvg-language="spa" group-title="🌍 Документальні | Інші мови",National Geographic Latin America
 http://15.204.246.24:8080/NatGeoHD/index.m3u8
 #EXTINF:-1 tvg-id="NationalGeographicWild.bg@SD" tvg-name="National Geographic Wild" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" tvg-country="BG" tvg-language="bul" group-title="🌍 Документальні | Інші мови",National Geographic Wild
@@ -2523,6 +2548,8 @@ http://88.212.15.50/live/test_ngw/playlist.m3u8
 #EXTINF:-1 tvg-id="NationalGeographicWild.hu@SD" tvg-name="National Geographic Wild" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" tvg-country="HU" tvg-language="hun" group-title="🌍 Документальні | Інші мови",National Geographic Wild
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/ngw_hun/index.m3u8
+#EXTINF:-1 tvg-id="NationalGeographicWild.tr@SD" tvg-name="National Geographic Wild" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" tvg-country="TR" tvg-language="tur" group-title="🌍 Документальні | Інші мови",National Geographic Wild
+https://one.st23.lol/hls/natgeowild/index.m3u8
 #EXTINF:-1 tvg-id="NationalGeographicWild.ro@SD" tvg-name="National Geographic Wild" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" tvg-country="RO" tvg-language="ron" group-title="🌍 Документальні | Інші мови",National Geographic Wild
 #EXTVLCOPT:http-referrer=https://cool-tv.net/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
@@ -2601,6 +2628,8 @@ https://shift03.isp.bg/ViasatHistory_HD/index.m3u8
 #EXTINF:-1 tvg-id="ViasatHistory.cz@SD" tvg-name="Viasat History" tvg-logo="https://i.imgur.com/wRP9XA7.png" tvg-country="CZ" tvg-language="ces" group-title="🌍 Документальні | Інші мови",Viasat History
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.15.50/live/test_viasat_history_atk_tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ViasatHistory.ro@SD" tvg-name="Viasat History" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9e/Viasat_History_2026.svg" tvg-country="RO" tvg-language="ron" group-title="🌍 Документальні | Інші мови",Viasat History
+https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vhis/usergenrnd4v6g8eigt.m3u8
 #EXTINF:-1 tvg-id="ViasatNature.bg@SD" tvg-name="Viasat Nature" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Cropped-viasat-nature.png" tvg-country="BG" tvg-language="bul" group-title="🌍 Документальні | Інші мови",Viasat Nature
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://shift03.isp.bg/ViasatNature_HD/index.m3u8
@@ -2619,6 +2648,8 @@ https://rrr.sz.xlcdn.com/?account=nhnieuws&file=live&type=live&service=wowza&pro
 https://lcp.fr/le-live-lcp-tnt-5433
 #EXTINF:-1 tvg-chno="16" tvg-id="CNews.fr" tvg-name="CNews Ⓓ" tvg-logo="https://i.imgur.com/UMRGAHx.png" tvg-country="FR" tvg-language="fra" group-title="🌍 Новини",CNews Ⓓ
 https://www.dailymotion.com/video/x3b68jn
+#EXTINF:-1 tvg-chno="16" tvg-id="CNNPrimaNews.cz" tvg-name="CNN Prima News" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/cnn-prima-news-cz.png" tvg-country="CZ" tvg-language="ces" group-title="🌍 Новини",CNN Prima News
+https://sktv.mxnticek.eu/new/stream.php?ch=PrimaNews
 #EXTINF:-1 tvg-chno="75" tvg-id="NewsWorld.hk" tvg-name="NewsWorld (1080p)" tvg-logo="https://provider-static.plex.tv/epg/cms/production/2e3bf0d9-3ca6-4f65-b1d4-f180ef725d96/NewsWorld_logo_dark_-_Angela_Chan.png" tvg-country="PL" tvg-language="eng" group-title="🌍 Новини",NewsWorld (1080p)
 https://amg01076-lightning-amg01076c5-rakuten-us-1788.playouts.now.amagi.tv/playlist/amg01076-lightning-newsworld-rakutenus/playlist.m3u8
 #EXTINF:-1 tvg-chno="99" tvg-id="MTVUutiset.fi" tvg-name="MTV Uutiset Live" tvg-logo="https://i.imgur.com/IyB6mIb.png" tvg-country="FI" tvg-language="fin" group-title="🌍 Новини",MTV Uutiset Live
@@ -2790,8 +2821,6 @@ https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3
 https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
 #EXTINF:-1 tvg-id="CNNOriginals.us@SD" tvg-name="CNN Originals" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f351d697-1e1f-4e7d-86c7-5995698e593f/CNN_Originals_ChannelLogo_Dark_1500x1000_2025_-_Grace_Hartwig.png" tvg-country="US" tvg-language="eng" group-title="🌍 Новини",CNN Originals
 https://amg01918-cnnus-amg01918c2-vizio-us-9192.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnoriginals-vizious/playlist.m3u8
-#EXTINF:-1 tvg-id="CNNPrimaNews.cz@SD" tvg-name="CNN Prima News" tvg-logo="https://i.imgur.com/elZyUjX.png" tvg-country="CZ" tvg-language="ces" group-title="🌍 Новини",CNN Prima News
-http://88.212.15.50/live/test_cnn_pirma_news/playlist.m3u8
 #EXTINF:-1 tvg-id="CosmosTv.ar@HD" tvg-name="Cosmos Tv" tvg-logo="https://cdn4.fmcosmos.com/s4/2025/11/03/fmcosmos/images/15/92/159284_a18e887e336fef3bc6b188314a173ce10cbe5157966e839517e2b0428d7aed46/xs.webp" tvg-country="AR" tvg-language="spa" group-title="🌍 Новини",Cosmos Tv
 https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8
 #EXTINF:-1 tvg-id="COStv.us@SD" tvg-name="COStv" tvg-logo="https://i.imgur.com/IVqjCRE.png" tvg-country="US" tvg-language="eng" group-title="🌍 Новини",COStv
@@ -2936,8 +2965,6 @@ https://a928c0678d284da5b383f29ecc5dfeec.msvdn.net/live/S57315730/8kTBWibNteJA/p
 https://aka-live1050.delivery.roku.com/eaf7d889-16e0-4c14-a299-a2932df9f467/t2-origin/out/v1/live.m3u8
 #EXTINF:-1 tvg-id="LocalNow.us@SD" tvg-name="Local Now" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/33/Local_Now_2020.svg" tvg-country="US" tvg-language="eng" group-title="🌍 Новини",Local Now
 https://3d09ae6be3ae489c9c7886da2331f0a5.mediatailor.us-east-1.amazonaws.com/v1/manifest/385c85a93929f94966d0fb186fc33b431e6f1eb9/DIST_LocalNow_SelectTV/4a923a6e-b992-41f0-9dd0-aa780f95d0c3/0.m3u8
-#EXTINF:-1 tvg-id="LRTRadijas.lt@SD" tvg-name="LRT Radijas" tvg-logo="https://i.imgur.com/gYoaqju.png" tvg-country="LT" tvg-language="lit" group-title="🌍 Новини",LRT Radijas
-https://stream-live.lrt.lt/radijas/master.m3u8
 #EXTINF:-1 tvg-id="M95TelevisionMarbella.es@SD" tvg-name="M95 Televisión Marbella" tvg-logo="https://i.imgur.com/RzAkP1V.png" tvg-country="ES" tvg-language="spa" group-title="🌍 Новини",M95 Televisión Marbella
 https://limited2.todostreaming.es/live/m95-livestream.m3u8
 #EXTINF:-1 tvg-id="MartinCountyTV.us@SD" tvg-name="Martin County MCTV (Martin County FL)" tvg-logo="https://i.imgur.com/7VzlbLp.png" tvg-country="US" tvg-language="eng" group-title="🌍 Новини",Martin County MCTV (Martin County FL)
@@ -3310,6 +3337,8 @@ https://d265y4sk8257lt.cloudfront.net/nh.m3u8
 https://test02.mdn.ors.at/orf/orfs/qxa/manifest.m3u8
 #EXTINF:-1 tvg-id="Pac12Insider.us@SD" tvg-name="Pac 12 Insider" tvg-logo="https://i.imgur.com/736QREy.png" tvg-country="US" tvg-language="eng" group-title="🌍 Спорт",Pac 12 Insider
 https://pac12-firetv.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="PBRRidePass.us@SD" tvg-name="PBR RidePass" tvg-logo="https://i.imgur.com/gUxH97E.png" tvg-country="US" tvg-language="eng" group-title="🌍 Спорт",PBR RidePass
+https://jmp2.uk/plu-60d39387706fe50007fda8e8.m3u8
 #EXTINF:-1 tvg-id="PersianaFight.fr@HD" tvg-name="Persiana Fight" tvg-logo="" tvg-country="FR" tvg-language="fas" group-title="🌍 Спорт",Persiana Fight
 https://fighthls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="PFLMMA.us@SD" tvg-name="PFL MMA" tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/f4058a54-67b9-432c-b80e-3bfcf8d2d6d1-width200-quality90.jpeg" tvg-country="US" tvg-language="eng" group-title="🌍 Спорт",PFL MMA
@@ -3336,7 +3365,7 @@ https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8
 #EXTINF:-1 tvg-id="RedBullTV.at@AU" tvg-name="Red Bull TV AU" tvg-logo="https://i.postimg.cc/8c78JM28/image.png" tvg-country="AT" tvg-language="eng" group-title="🌍 Спорт",Red Bull TV AU
 https://db34cc6127ac459db55cab5f97cd66b9.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-680-WORBAUENFAST-WHALETVPLUS/680/whaletvplus/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="RightNowTV.us@SD" tvg-name="RightNow TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8rWZ8kofdRtH5CJ-BobD1pdpwVAq8COHt6Q&s" tvg-country="US" tvg-language="eng" group-title="🌍 Спорт",RightNow TV
-https://a-cdn.klowdtv.com/live2/rightnowtv_720p/playlist.m3u8
+https://2-fss-1.streamhoster.com/pl_154/amlst:205448-2145652/rightnowtv.m3u8
 #EXTINF:-1 tvg-id="SECNetwork.us@SD" tvg-name="SEC Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/SEC_Network_logo.svg/960px-SEC_Network_logo.svg.png" tvg-country="US" tvg-language="eng" group-title="🌍 Спорт",SEC Network
 http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8
 #EXTINF:-1 tvg-id="SetantaSports3.ge@SD" tvg-name="Setanta Sports 3" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/bc/Setanta_Sports_3_2023.svg/revision/latest?cb=20230804060013" tvg-country="GE" tvg-language="kat" group-title="🌍 Спорт",Setanta Sports 3
@@ -3354,7 +3383,7 @@ http://88.212.7.14/live/sport2_cz_avc_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="Sportitalia.it@SD" tvg-name="Sportitalia" tvg-logo="https://i.imgur.com/0CJGGgd.png" tvg-country="IT" tvg-language="ita" group-title="🌍 Спорт",Sportitalia
 https://distribution.sportitalialive.it/sportitalia/sihd_abr2/playlist.m3u8
 #EXTINF:-1 tvg-id="SportitaliaSolocalcio.it@SD" tvg-name="Sportitalia Solocalcio" tvg-logo="https://i.imgur.com/hu56Ya5.png" tvg-country="IT" tvg-language="ita" group-title="🌍 Спорт",Sportitalia Solocalcio
-https://italiansport-solocalcio-samsung.amagi.tv/playlist.m3u8
+https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="SportsFirstTV.us@SD" tvg-name="Sports First TV" tvg-logo="https://i.imgur.com/Vxnwrjm.png" tvg-country="US" tvg-language="eng" group-title="🌍 Спорт",Sports First TV
 https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8
 #EXTINF:-1 tvg-id="SportsGrid.us@SD" tvg-name="SportsGrid" tvg-logo="https://i.imgur.com/ulGKX30.png" tvg-country="US" tvg-language="eng" group-title="🌍 Спорт",SportsGrid
@@ -3377,6 +3406,8 @@ https://livetr.teleromagna.it/mia/live/playlist.m3u8
 https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TSNTheOcho.ca@SD" tvg-name="TSN The Ocho" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400003R3_20240709T002034SQUARE.png" tvg-country="CA" tvg-language="eng" group-title="🌍 Спорт",TSN The Ocho
 https://d3pnbvng3bx2nj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rds8g35qfqrnv/TSN_The_Ocho.m3u8
+#EXTINF:-1 tvg-id="TV2Sport.dk@SD" tvg-name="TV 2 Sport" tvg-logo="https://i.imgur.com/76Zzs5R.png" tvg-country="DK" tvg-language="dan" group-title="🌍 Спорт",TV 2 Sport
+http://57.128.184.116/stream/2586/index.m3u8
 #EXTINF:-1 tvg-id="TVNTurbo.pl@SD" tvg-name="TVN Turbo" tvg-logo="https://i.imgur.com/4qtR66S.png" tvg-country="PL" tvg-language="pol" group-title="🌍 Спорт",TVN Turbo
 http://91.226.96.110:5555/tvnturbo/index.m3u8
 #EXTINF:-1 tvg-id="TVPSport.pl@SD" tvg-name="TVP Sport" tvg-logo="https://i.imgur.com/JUZDOCO.png" tvg-country="PL" tvg-language="pol" group-title="🌍 Спорт",TVP Sport
@@ -3538,8 +3569,6 @@ https://h056.video-stream-hosting.de/easycast11-live/_definst_/mp4:livestreamhd2
 https://cloud2.streaminglivehd.com:1936/liratv/liratv/playlist.m3u8
 #EXTINF:-1 tvg-id="LIVExLIVE.us@SD" tvg-name="LiveXLive" tvg-logo="https://i.imgur.com/KFzEoed.png" tvg-country="US" tvg-language="eng" group-title="🌍 Музика",LiveXLive
 https://livestream.liveone.com/lc1/p1.m3u8
-#EXTINF:-1 tvg-id="LRTOpus.lt@SD" tvg-name="LRT Opus" tvg-logo="https://i.imgur.com/oLuZTMH.png" tvg-country="LT" tvg-language="lit" group-title="🌍 Музика",LRT Opus
-https://stream-live.lrt.lt/opus/master.m3u8
 #EXTINF:-1 tvg-id="M1.lt@SD" tvg-name="M-1" tvg-logo="https://i.ibb.co/gb4NmNHT/M1-2025.png" tvg-country="LT" tvg-language="lit" group-title="🌍 Музика",M-1
 https://m-1.data.lt/m-1/smil:m-1.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="m2oTV.it@SD" tvg-name="m2o TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Radio_m2o_-_Logo_2019.svg/500px-Radio_m2o_-_Logo_2019.svg.png" tvg-country="IT" tvg-language="ita" group-title="🌍 Музика",m2o TV
@@ -3934,6 +3963,8 @@ https://linear-900.frequency.stream/dist/cineverse/900/hls/master/playlist.m3u8
 https://uptv-aspiretvlife-klowdtv.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ATMRozrywka.pl@HD" tvg-name="ATM Rozrywka" tvg-logo="https://i.ibb.co/gFHkLXfh/IMG-606df70d-9cf1-4a79-8e7c-a769b81af9ed.jpg" tvg-country="PL" tvg-language="pol" group-title="🌍 Розваги",ATM Rozrywka
 https://183.giatvcdn.com/giatvplayout7/giatv-211353/playlist.m3u8
+#EXTINF:-1 tvg-id="AuctionHunters.de@GB" tvg-name="Auction Hunters" tvg-logo="https://i.imgur.com/4SPOVN7.png" tvg-country="DE" tvg-language="eng" group-title="🌍 Розваги",Auction Hunters
+https://jmp2.uk/plu-62ac50e92c48f900071444c9.m3u8
 #EXTINF:-1 tvg-id="AutenticTravel.de@SD" tvg-name="Autentic Travel" tvg-logo="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/autentictravel_white.png" tvg-country="DE" tvg-language="eng" group-title="🌍 Розваги",Autentic Travel
 https://cb0c87cc605942ff9766a4e6744bbadc.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticTravel/playlist.m3u8
 #EXTINF:-1 tvg-id="AXNWhite.us@Poland" tvg-name="AXN White Poland" tvg-logo="https://i.imgur.com/47IKxmt.png" tvg-country="US" tvg-language="pol" group-title="🌍 Розваги",AXN White Poland
@@ -4047,8 +4078,6 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00567-estrellamedia-estrellagames-d
 https://estrellatv-oando.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ETB2On.es@HD" tvg-name="ETB2 On" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f5/Logo_ETB2_On_2026.svg" tvg-country="ES" tvg-language="eus" group-title="🌍 Розваги",ETB2 On
 https://cdn1.etbon.eus/etb2on/index.m3u8
-#EXTINF:-1 tvg-id="EventyrligOppussing.se@NO" tvg-name="Eventyrlig Oppussing" tvg-logo="https://images.pluto.tv/channels/61c1de93244e500007581d69/colorLogoPNG.png" tvg-country="SE" tvg-language="eng;nor" group-title="🌍 Розваги",Eventyrlig Oppussing
-https://jmp2.uk/plu-61c1de93244e500007581d69.m3u8
 #EXTINF:-1 tvg-id="FashionBox.nl@SD" tvg-name="FashionBox" tvg-logo="https://i.imgur.com/Taqj4yi.png" tvg-country="NL" tvg-language="eng" group-title="🌍 Розваги",FashionBox
 https://dash2.antik.sk/live/test_fashionbox_medium_atk/playlist.m3u8
 #EXTINF:-1 tvg-id="FashionTVParisLOriginal.fr@SD" tvg-name="FashionTV Paris L'Original" tvg-logo="https://i.imgur.com/GFTAN5Q.png" tvg-country="FR" tvg-language="fra" group-title="🌍 Розваги",FashionTV Paris L'Original
@@ -4101,10 +4130,10 @@ https://563f72af.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdX
 https://srv.webtvmanager.fr:3697/stream/play.m3u8
 #EXTINF:-1 tvg-id="Heartland.us@Eastern" tvg-name="Heartland" tvg-logo="https://i.imgur.com/djCq2Z5.png" tvg-country="US" tvg-language="eng" group-title="🌍 Розваги",Heartland
 https://2-fss-2.streamhoster.com/pl_120/201950-2724904-1/playlist.m3u8
-#EXTINF:-1 tvg-id="HGTV.de@SD" tvg-name="HGTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/HGTV_logo.svg/960px-HGTV_logo.svg.png" tvg-country="DE" tvg-language="deu" group-title="🌍 Розваги",HGTV
-http://46.244.99.71:8181/stream/18/index.m3u8
 #EXTINF:-1 tvg-id="HGTV.it@SD" tvg-name="HGTV" tvg-logo="https://i.imgur.com/ejPii8T.png" tvg-country="IT" tvg-language="ita;eng" group-title="🌍 Розваги",HGTV
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/HGTV/CMAF/index.m3u8
+#EXTINF:-1 tvg-id="HGTV.de@SD" tvg-name="HGTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/HGTV_logo.svg/960px-HGTV_logo.svg.png" tvg-country="DE" tvg-language="deu" group-title="🌍 Розваги",HGTV
+http://46.244.99.71:8181/stream/18/index.m3u8
 #EXTINF:-1 tvg-id="HGTVLatinAmerica.us@Panregional" tvg-name="HGTV Latin America" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png" tvg-country="US" tvg-language="spa" group-title="🌍 Розваги",HGTV Latin America
 http://38.250.174.39:8199/play/a02w/index.m3u8
 #EXTINF:-1 tvg-id="HiYAH.us@SD" tvg-name="Hi-YAH!" tvg-logo="https://i.imgur.com/sOYAnTB.png" tvg-country="US" tvg-language="eng" group-title="🌍 Розваги",Hi-YAH!
@@ -4135,8 +4164,6 @@ https://wurlewscripps.global.transmit.live/hls/68b9b0338cacd6fc468c222c/v1/scrip
 https://bdd9b4ef.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fSU9OTXlzdGVyeV9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="IONPlus.us@East" tvg-name="ION Plus" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/65/Ion_Plus_2024.svg" tvg-country="US" tvg-language="eng" group-title="🌍 Розваги",ION Plus
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionplus-tablo/playlist.m3u8
-#EXTINF:-1 tvg-id="JudgeJudy.de@GB" tvg-name="Judge Judy" tvg-logo="https://images.pluto.tv/channels/622f498d119b4c000719c0b7/colorLogoPNG.png" tvg-country="DE" tvg-language="eng" group-title="🌍 Розваги",Judge Judy
-https://jmp2.uk/plu-622f498d119b4c000719c0b7.m3u8
 #EXTINF:-1 tvg-id="JusticeCentralTV.us@SD" tvg-name="Justice Central.TV" tvg-logo="https://i.imgur.com/peuHszg.png" tvg-country="US" tvg-language="eng" group-title="🌍 Розваги",Justice Central.TV
 https://a-cdn.klowdtv.com/live2/justicecentral_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="KContentbyCJENM.us@SD" tvg-name="K Content by CJ ENM" tvg-logo="https://i.imgur.com/lRy231d.png" tvg-country="US" tvg-language="eng" group-title="🌍 Розваги",K Content by CJ ENM
@@ -4163,8 +4190,6 @@ https://streaming.onnethn.com/LIFETIME/index.m3u8
 https://brightstar-sls-pull-secure.akamaized.net/brightstarsls/stream.m3u8
 #EXTINF:-1 tvg-id="Localish.us@SD" tvg-name="Localish" tvg-logo="https://i.imgur.com/ACEbGD5.png" tvg-country="US" tvg-language="eng" group-title="🌍 Розваги",Localish
 https://dnmfq3sh1jipj.cloudfront.net/DisneyLocalish.m3u8
-#EXTINF:-1 tvg-id="LogoPlutoTV.us@SD" tvg-name="Logo Pluto TV" tvg-logo="https://i.imgur.com/GtNgJ28.png" tvg-country="US" tvg-language="eng" group-title="🌍 Розваги",Logo Pluto TV
-https://jmp2.uk/plu-5ce5a8954311f992edbe1da2.m3u8
 #EXTINF:-1 tvg-id="LoneStar.us@SD" tvg-name="Lone Star" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/666988e3bac4421ebc533621/images/logo_20231219_215208_70.png" tvg-country="US" tvg-language="eng" group-title="🌍 Розваги",Lone Star
 https://lonestar-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="LTV7.lv@SD" tvg-name="LTV7" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/LTV7_Logo_2021.svg/960px-LTV7_Logo_2021.svg.png" tvg-country="LV" tvg-language="lav" group-title="🌍 Розваги",LTV7
@@ -4238,6 +4263,8 @@ https://turkhls.persiana.live/hls/stream.m3u8
 https://a-cdn.klowdtv.com/live2/petstv_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="PleasantProgrammingTheRobotMeditationChannel.us@HD" tvg-name="Pleasant Programming" tvg-logo="https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp" tvg-country="US" tvg-language="eng" group-title="🌍 Розваги",Pleasant Programming
 https://hls.botflix.tv/pleasant-programming/index.m3u8
+#EXTINF:-1 tvg-id="PlutoTVBuskis.se@SE" tvg-name="Pluto TV Buskis" tvg-logo="https://images.pluto.tv/channels/660d5f2a635c75000828855f/colorLogoPNG.png" tvg-country="SE" tvg-language="eng;swe" group-title="🌍 Розваги",Pluto TV Buskis
+https://jmp2.uk/plu-660d5f2a635c75000828855f.m3u8
 #EXTINF:-1 tvg-id="QTV6.cn@SD" tvg-name="QTV-6" tvg-logo="https://www.tvchinese.net/uploads/tv/qdtv6.jpg" tvg-country="CN" tvg-language="zho" group-title="🌍 Розваги",QTV-6
 http://video10.qtv.com.cn/drm/qtv6at/manifest.m3u8
 #EXTINF:-1 tvg-id="RadiowaCzworka.pl@SD" tvg-name="Radio Czwórka" tvg-logo="https://i.imgur.com/VAtxF7k.png" tvg-country="PL" tvg-language="pol" group-title="🌍 Розваги",Radio Czwórka
@@ -4259,7 +4286,7 @@ https://linear-142.frequency.stream/dist/24i/142/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="RevryQueer.us@SD" tvg-name="Revry Queer" tvg-logo="" tvg-country="US" tvg-language="eng" group-title="🌍 Розваги",Revry Queer
 https://linear-43.frequency.stream/dist/galxy/43/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="RightNowTV.us@SD" tvg-name="RightNow TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8rWZ8kofdRtH5CJ-BobD1pdpwVAq8COHt6Q&s" tvg-country="US" tvg-language="eng" group-title="🌍 Розваги",RightNow TV
-https://a-cdn.klowdtv.com/live2/rightnowtv_720p/playlist.m3u8
+https://2-fss-1.streamhoster.com/pl_154/amlst:205448-2145652/rightnowtv.m3u8
 #EXTINF:-1 tvg-id="RMCLife.fr@SD" tvg-name="RMC Life" tvg-logo="https://img1.dc2.oqee.net/channel_pictures/3606/w512" tvg-country="FR" tvg-language="fra" group-title="🌍 Розваги",RMC Life
 https://d3dcdjv6dx07iz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-eaaww2dyp3iih/RMC_Life_FR.m3u8
 #EXTINF:-1 tvg-id="ROTVValencia.es@SD" tvg-name="ROTV Valencia" tvg-logo="https://i.imgur.com/0TDnVQ4.png" tvg-country="ES" tvg-language="ron" group-title="🌍 Розваги",ROTV Valencia
@@ -4378,14 +4405,20 @@ https://cdn.jwplayer.com/live/broadcast/bcZFHqNK.m3u8
 https://live-bauerie.sharp-stream.com/98
 #EXTINF:-1 tvg-chno="2" tvg-id="BBCHome.us" tvg-name="BBC Home" tvg-logo="https://i.imgur.com/Ii8DX1x.png" tvg-country="US" tvg-language="" group-title="🌍 Загальні",BBC Home
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5fb5836fe745b600070fc743/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-chno="2" tvg-id="BBCRadio2.uk" tvg-name="BBC Radio 2" tvg-logo="https://experiencersinternational.github.io/tvsetup/tvg-ico/bbcrd2-epg.png" tvg-country="GB" tvg-language="" group-title="🌍 Загальні",BBC Radio 2
+https://lsn.lv/bbcradio.m3u8?station=bbc_radio_two&bitrate=320000
 #EXTINF:-1 tvg-chno="2" tvg-id="RetroTVEast.us" tvg-name="Retro TV" tvg-logo="https://i.imgur.com/PNTYOgg.png" tvg-country="US" tvg-language="" group-title="🌍 Загальні",Retro TV
 https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/retro/index.m3u8
 #EXTINF:-1 tvg-chno="2" tvg-id="RTVNoord.nl" tvg-name="RTV Noord" tvg-logo="https://i.imgur.com/pO5Mexa.png" tvg-country="NL" tvg-language="nld" group-title="🌍 Загальні",RTV Noord
 https://media.rtvnoord.nl/live/rtvnoord/tv/playlist.m3u8
+#EXTINF:-1 tvg-chno="3" tvg-id="BBCRadio3.uk" tvg-name="BBC Radio 3" tvg-logo="https://experiencersinternational.github.io/tvsetup/tvg-ico/bbcrd3-epg.png" tvg-country="GB" tvg-language="" group-title="🌍 Загальні",BBC Radio 3
+https://lsn.lv/bbcradio.m3u8?station=bbc_radio_three&bitrate=320000
 #EXTINF:-1 tvg-chno="3" tvg-id="fm104.ie" tvg-name="FM104" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cb/FM104_logo_tile.png" tvg-country="IE" tvg-language="" group-title="🌍 Загальні",FM104
 https://onic.dublin.live.stream.broadcasting.news/stream-fm104
 #EXTINF:-1 tvg-chno="3" tvg-id="France3.fr" tvg-name="France 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/France_3_2018.svg/960px-France_3_2018.svg.png" tvg-country="FR" tvg-language="fra" group-title="🌍 Загальні",France 3
 http://89.187.185.76:8080/France3/index.m3u8
+#EXTINF:-1 tvg-chno="3" tvg-id="LRTLituanica.lt" tvg-name="LRT Lituanica" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/LRT_Lituanica_Logo_2022.svg/500px-LRT_Lituanica_Logo_2022.svg.png" tvg-country="LT" tvg-language="lit" group-title="🌍 Загальні",LRT Lituanica
+https://stream-live.lrt.lt/lituanica/master.m3u8
 #EXTINF:-1 tvg-chno="3" tvg-id="MTV3.fi" tvg-name="MTV3" tvg-logo="https://i.imgur.com/kNbmc8n.png" tvg-country="FI" tvg-language="fin;swe" group-title="🌍 Загальні",MTV3
 https://live-fi.tvkaista.net/mtv3/live.m3u8?src=freetv
 #EXTINF:-1 tvg-chno="3" tvg-id="Boni-Records.com.us" tvg-name="Music Channel" tvg-logo="http://media.boni-records.com/logo.png" tvg-country="US" tvg-language="" group-title="🌍 Загальні",Music Channel
@@ -4482,6 +4515,8 @@ https://live-fi.tvkaista.net/frii/live.m3u8?src=freetv
 https://sktv.mxnticek.eu/new/stream.php?ch=STVR%20%3A24
 #EXTINF:-1 tvg-chno="15" tvg-id="" tvg-name="Tele Granducato" tvg-logo="https://hostux.pics/images/2026/09/11/24_tele_granducatod50b05fad56debe8.png" tvg-country="IT" tvg-language="" group-title="🌍 Загальні",Tele Granducato
 https://www.granducatotv.eu/tv/granducato/hls/index.flashls.m3u8.php?cid=0&m3u8=.m3u8
+#EXTINF:-1 tvg-chno="16" tvg-id="tagesschau24.de" tvg-name="Tagesschau24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Tagesschau24-2012.svg/500px-Tagesschau24-2012.svg.png" tvg-country="DE" tvg-language="deu" group-title="🌍 Загальні",Tagesschau24
+https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
 #EXTINF:-1 tvg-chno="16" tvg-id="RTVSSport.sk" tvg-name="Šport" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/slovakia/rtvs-sport-sk.png" tvg-country="SK" tvg-language="" group-title="🌍 Загальні",Šport
 https://sktv.mxnticek.eu/new/stream.php?ch=%C5%A0port
 #EXTINF:-1 tvg-chno="17" tvg-id="" tvg-name="STVR :O" tvg-logo=" :" tvg-country="SK" tvg-language="" group-title="🌍 Загальні",STVR :O
@@ -4597,6 +4632,8 @@ https://livestream.telvue.com/nashuanh1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/pla
 https://reflect-tuolumne.cablecast.tv/live-3/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-id="AccessVisionChannel16.us@SD" tvg-name="AccessVision Channel 16" tvg-logo="https://i.imgur.com/vi4TCdb.png" tvg-country="US" tvg-language="eng" group-title="🌍 Загальні",AccessVision Channel 16
 https://livestream.telvue.com/accvision1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="ACTV.be@SD" tvg-name="ACTV" tvg-logo="https://files.catbox.moe/8v2y8m.png" tvg-country="BE" tvg-language="fra" group-title="🌍 Загальні",ACTV
+https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/4db788c7/index.m3u8
 #EXTINF:-1 tvg-id="AfortunadasTV.es@SD" tvg-name="Afortunadas TV" tvg-logo="https://i.imgur.com/geVZYUA.png" tvg-country="ES" tvg-language="spa" group-title="🌍 Загальні",Afortunadas TV
 https://cloudvideo.servers10.com:8081/8108/index.m3u8
 #EXTINF:-1 tvg-id="AFTV.us@SD" tvg-name="AFTV" tvg-logo="https://i.imgur.com/UoiUwFj.png" tvg-country="US" tvg-language="eng" group-title="🌍 Загальні",AFTV
@@ -4730,6 +4767,8 @@ https://dlttx48mxf9m3.cloudfront.net/vod_clients/bolton/live/ch1/video.m3u8
 https://5f22d76e220e1.streamlock.net/canale6/canale6/playlist.m3u8
 #EXTINF:-1 tvg-id="BonDiaTV.es@SD" tvg-name="Bon Dia TV" tvg-logo="https://i.imgur.com/VgRCu2U.png" tvg-country="ES" tvg-language="cat" group-title="🌍 Загальні",Bon Dia TV
 https://directes-tv-int.3catdirectes.cat/live-content/bondia-hls/master.m3u8
+#EXTINF:-1 tvg-id="Bouke.be@SD" tvg-name="Bouke" tvg-logo="https://i.imgur.com/STLavel.png" tvg-country="BE" tvg-language="fra" group-title="🌍 Загальні",Bouke
+https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/e1ccc6aa/index.m3u8
 #EXTINF:-1 tvg-id="BRFernsehen.de@Sud" tvg-name="BR Fernsehen Sud" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Logo_Bayerischer_Rundfunk_2024.svg/960px-Logo_Bayerischer_Rundfunk_2024.svg.png" tvg-country="DE" tvg-language="deu" group-title="🌍 Загальні",BR Fernsehen Sud
 https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8
 #EXTINF:-1 tvg-id="BR6TV.nl@SD" tvg-name="BR6 TV" tvg-logo="https://i.imgur.com/NKtAiXu.png" tvg-country="NL" tvg-language="nld" group-title="🌍 Загальні",BR6 TV
@@ -4762,14 +4801,6 @@ https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/calabasas/G0009_003/playlist.m3u8
 https://64b16f23efbee.streamlock.net/calabriatv/calabriatv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Calabria Uno Tv" tvg-logo="https://i.imgur.com/2TK1GQ5.png" tvg-country="IT" tvg-language="" group-title="🌍 Загальні",Calabria Uno Tv
 https://635320cd397eb.streamlock.net/live/calabriaunolive/playlist.m3u8
-#EXTINF:-1 tvg-id="CANTV19.us@SD" tvg-name="CAN TV19" tvg-logo="https://i.imgur.com/PUQtIa3.png" tvg-country="US" tvg-language="eng" group-title="🌍 Загальні",CAN TV19
-https://cantv.streamguys1.com/cantv/cantv19hls/playlist.m3u8
-#EXTINF:-1 tvg-id="CANTV21.us@SD" tvg-name="CAN TV21" tvg-logo="https://i.imgur.com/KP5bCYr.png" tvg-country="US" tvg-language="eng" group-title="🌍 Загальні",CAN TV21
-https://cantv.streamguys1.com/cantv/cantv21hls/playlist.m3u8
-#EXTINF:-1 tvg-id="CANTV27.us@SD" tvg-name="CAN TV27" tvg-logo="https://i.imgur.com/43EpWsD.png" tvg-country="US" tvg-language="eng" group-title="🌍 Загальні",CAN TV27
-https://cantv.streamguys1.com/cantv/cantv27hls/playlist.m3u8
-#EXTINF:-1 tvg-id="CANTV36.us@SD" tvg-name="CAN TV36" tvg-logo="https://i.imgur.com/43EpWsD.png" tvg-country="US" tvg-language="eng" group-title="🌍 Загальні",CAN TV36
-https://cantv.streamguys1.com/cantv/cantv36hls/playlist.m3u8
 #EXTINF:-1 tvg-id="CanadaOne.ca@SD" tvg-name="Canada One" tvg-logo="" tvg-country="CA" tvg-language="eng" group-title="🌍 Загальні",Canada One
 http://cdn8.live247stream.com/canadaone/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="24Horas.es@SD" tvg-name="Canal 24 Horas" tvg-logo="https://i.ibb.co/21sXZ3GT/24h.png" tvg-country="ES" tvg-language="spa" group-title="🌍 Загальні",Canal 24 Horas
@@ -5827,6 +5858,8 @@ https://edge20.vedge.infomaniak.com/livecast/ik:33dm08/manifest.m3u8
 https://59d39900ebfb8.streamlock.net/SuperJtv/SuperJtv/playlist.m3u8
 #EXTINF:-1 tvg-id="SuperTV.it@SD" tvg-name="Super TV" tvg-logo="https://i.imgur.com/hxF3yhw.png" tvg-country="IT" tvg-language="ita" group-title="🌍 Загальні",Super TV
 http://wms.shared.streamshow.it/supertv/mp4:supertv/playlist.m3u8
+#EXTINF:-1 tvg-id="WACX551.us@SD" tvg-name="SuperChannel Orlando (WACX-DT1)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/WACX_logo_2021.png/960px-WACX_logo_2021.png" tvg-country="US" tvg-language="eng" group-title="🌍 Загальні",SuperChannel Orlando (WACX-DT1)
+https://6305c8676ce84.streamlock.net/live/live/playlist.m3u8
 #EXTINF:-1 tvg-id="SuperSix.it@SD" tvg-name="SuperSix Lombardia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0a/SuperSix_TV_Logo.png" tvg-country="IT" tvg-language="ita" group-title="🌍 Загальні",SuperSix Lombardia
 https://5db313b643fd8.streamlock.net/SUPERSIXLombardia/SUPERSIXLombardia/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Supertv" tvg-logo="https://i.imgur.com/7gUZcEh.png" tvg-country="IT" tvg-language="" group-title="🌍 Загальні",Supertv
@@ -5841,8 +5874,6 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/t18/t18-dm.m3u
 https://ingest3-video.streaming-pro.com/tac12_ABR/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="TAGTV.ca@SD" tvg-name="TAG TV" tvg-logo="https://i.imgur.com/4PA2adF.png" tvg-country="CA" tvg-language="hin" group-title="🌍 Загальні",TAG TV
 http://cdn11.live247stream.com/tag/tv/playlist.m3u8
-#EXTINF:-1 tvg-id="tagesschau24.de@SD" tvg-name="Tagesschau 24" tvg-logo="https://i.imgur.com/LH0Gctv.png" tvg-country="DE" tvg-language="deu" group-title="🌍 Загальні",Tagesschau 24
-https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
 #EXTINF:-1 tvg-id="TamilVisionTV.ca@SD" tvg-name="TamilVision-TV" tvg-logo="https://i.imgur.com/DodsLuW.png" tvg-country="CA" tvg-language="tam" group-title="🌍 Загальні",TamilVision-TV
 https://live.cmr24.fm/TVI/HD/chunks.m3u8
 #EXTINF:-1 tvg-id="Tapesh2.us@SD" tvg-name="Tapesh 2" tvg-logo="https://i.imgur.com/q0rCXDs.png" tvg-country="US" tvg-language="fas" group-title="🌍 Загальні",Tapesh 2
@@ -5920,8 +5951,6 @@ https://j78dpr7nyq5r-hls-live.mariatvcdn.it/teleradiopace4/13d74f2cfe921bfbc2626
 https://ed04.top-ix.org/avtvlive/teleritmo/streaming/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleSafor.es@SD" tvg-name="Tele Safor" tvg-logo="https://i.imgur.com/EowJfr0.png" tvg-country="ES" tvg-language="spa" group-title="🌍 Загальні",Tele Safor
 https://video.telesafor.com/hls/video.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Tele8 Tv" tvg-logo="https://i.imgur.com/dM0HE6O.png" tvg-country="IT" tvg-language="" group-title="🌍 Загальні",Tele8 Tv
-https://57068da1deb21.streamlock.net/teletv8/teletv8/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleArena.it@SD" tvg-name="TeleArena" tvg-logo="https://i.imgur.com/cTmsGJD.png" tvg-country="IT" tvg-language="ita" group-title="🌍 Загальні",TeleArena
 https://5ce9406b73c33.streamlock.net/TeleArena/TeleArena.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleChiara.it@SD" tvg-name="Telechiara" tvg-logo="https://i.imgur.com/LpXeY4v.png" tvg-country="IT" tvg-language="ita" group-title="🌍 Загальні",Telechiara
@@ -5944,6 +5973,8 @@ https://5757bf2aa08e42248fb9b9d620f5d900.msvdn.net/live/S11646715/pE3ax0lT0rBd/p
 https://nlb2-live.emitstream.com/hls/5z6oj7ziwxzfnj78vg2m/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Telegenova" tvg-logo="https://i.imgur.com/D6HC0So.png" tvg-country="IT" tvg-language="" group-title="🌍 Загальні",Telegenova
 https://64b16f23efbee.streamlock.net/telegenova/telegenova/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Teleitalia 41" tvg-logo="https://i.imgur.com/lTuPSOn.png" tvg-country="IT" tvg-language="" group-title="🌍 Загальні",Teleitalia 41
+https://streaming.softwarecreation.it/teleitalia/teleitalia/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Teleleonessa" tvg-logo="https://i.imgur.com/jq3etlV.png" tvg-country="IT" tvg-language="" group-title="🌍 Загальні",Teleleonessa
 http://wms.shared.streamshow.it:1935/teleleonessa/teleleonessa/live.m3u8
 #EXTINF:-1 tvg-id="Telemadrid.es@HD" tvg-name="Telemadrid HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/TeleMadrid.svg/960px-TeleMadrid.svg.png" tvg-country="ES" tvg-language="spa" group-title="🌍 Загальні",Telemadrid HD
@@ -5988,8 +6019,6 @@ https://59d7d6f47d7fc.streamlock.net/rs2/rs2/playlist.m3u8
 http://ts2000tv.streaming.nextware.it:8081/ts2000tv/ts2000tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Teleuniverso" tvg-logo="https://i.imgur.com/u8E9wBb.png" tvg-country="IT" tvg-language="" group-title="🌍 Загальні",Teleuniverso
 https://stream.ets-sistemi.it:19360/teleuniverso/teleuniverso.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Televallo Trapani" tvg-logo="https://i.imgur.com/P6zuiRH.png" tvg-country="IT" tvg-language="" group-title="🌍 Загальні",Televallo Trapani
-https://64b16f23efbee.streamlock.net/televallo/televallo/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleVigo.es@SD" tvg-name="TeleVigo" tvg-logo="https://i.imgur.com/4iVmlFa.png" tvg-country="ES" tvg-language="spa" group-title="🌍 Загальні",TeleVigo
 #EXTVLCOPT:http-referrer=http://www.televigo.com
 https://cloud.fastchannel.es/mic/manifiest/hls/televigo/televigo.m3u8
@@ -6033,6 +6062,8 @@ https://live-telenorba.cdn.netrw.it/telenorba/hls/ccr/tgnorba/master.m3u8
 https://fastly.live.brightcove.com/6384196213112/eu-west-1/1555966122001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoieDl2YzlnLmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiMTU1NTk2NjEyMjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyIxNTU1OTY2MTIyMDAxIl0sImp0aSI6IjYzODQxOTYyMTMxMTIifQ.Co2xR3kmJBoxTaFTpwU0b37lJ05vNt-y32-SwfM26EA/chunklist.m3u8
 #EXTINF:-1 tvg-id="TheHillTV.us@SD" tvg-name="The Hill TV" tvg-logo="https://i.imgur.com/Ioh5xbx.png" tvg-country="US" tvg-language="eng" group-title="🌍 Загальні",The Hill TV
 https://linear-1178.frequency.stream/mt/vizio/1178/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="TheMillers.se@DK" tvg-name="The Millers" tvg-logo="https://images.pluto.tv/channels/69afeefa0a7f2095e768401c/colorLogoPNG_1776168453662.png" tvg-country="SE" tvg-language="eng;dan" group-title="🌍 Загальні",The Millers
+https://jmp2.uk/plu-69afeefa0a7f2095e768401c.m3u8
 #EXTINF:-1 tvg-id="TheQIndia.us@SD" tvg-name="The Q India" tvg-logo="https://dtil.tmsimg.com/assets/s144002_ld_h15_aa.png?lock=720x540" tvg-country="US" tvg-language="hin" group-title="🌍 Загальні",The Q India
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 http://103.175.73.12:8080/live/25/25_0.m3u8
@@ -6255,6 +6286,8 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ushuaia/live.livx/playlist.m3u8
 http://media.rtvutrecht.nl/live/rtvutrecht/ustad/index.m3u8
 #EXTINF:-1 tvg-id="Value24TV.it@SD" tvg-name="Value 24 TV" tvg-logo="https://i.imgur.com/FdEyI96.png" tvg-country="IT" tvg-language="ita" group-title="🌍 Загальні",Value 24 TV
 https://5f22d76e220e1.streamlock.net/canale1/canale1/playlist.m3u8
+#EXTINF:-1 tvg-id="VBSTV.us@SD" tvg-name="VBS TV" tvg-logo="https://i.imgur.com/kKGIAgv.png" tvg-country="US" tvg-language="vie" group-title="🌍 Загальні",VBS TV
+https://tgn.bozztv.com/vbstvcdn/vbstv/ngrp:vbstv_all/playlist.m3u8
 #EXTINF:-1 tvg-id="VechtdalTV.nl@SD" tvg-name="Vechtdal TV" tvg-logo="https://i.imgur.com/MhcKEwr.png" tvg-country="NL" tvg-language="nld" group-title="🌍 Загальні",Vechtdal TV
 https://ms2.mx-cd.net/tv/81-334271/VechtdalTV.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="VegasLifeTV.us@HD" tvg-name="Vegas Life TV" tvg-logo="https://i.imgur.com/G7lONcu.png" tvg-country="US" tvg-language="eng;tgl" group-title="🌍 Загальні",Vegas Life TV
@@ -6821,8 +6854,6 @@ https://jmp2.uk/stvp-DKBD270000102
 https://jmp2.uk/stvp-DKBD1800005L4
 #EXTINF:-1 tvg-chno="4488" tvg-id="DKBD1800004ZQ" tvg-name="Viasat Nature" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/DKBD1800004ZQ_20260505T035622SQUARE.png" tvg-country="DK" tvg-language="" group-title="🌎 FAST Документальні",Viasat Nature
 https://jmp2.uk/stvp-DKBD1800004ZQ
-#EXTINF:-1 tvg-id="aftershock-msa-mco" tvg-name="Aftershock My Strange Addiction/My Crazy Obsession" tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork-negative/671ceb9d-2909-48c5-a7ff-0dacd0c62845.png" tvg-country="GB" tvg-language="" group-title="🌎 FAST Документальні",Aftershock My Strange Addiction/My Crazy Obsession
-https://aftershock-msa-mco-uk.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rivegauche-2-playout/master.m3u8?ads.amznbrmid&ads.amznregion&ads.amznslots&ads.app_bundle=&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.app_version&ads.brand_name&ads.content_livestream=0&ads.content_url=rakuten.tv&ads.device_lmt=1&ads.device_make&ads.device_model&ads.device_year&ads.did&ads.env=prod&ads.extra_eids&ads.gam_correlator&ads.gdpr_consent&ads.google_ad_manager_nonce&ads.ifa_type&ads.inv_partner_domain=rakuten.tv&ads.ip=172.69.43.206&ads.market=uk&ads.network_name=RakutenTV&ads.os_language&ads.placement=1&ads.platform=web&ads.player_height&ads.player_width&ads.pod_type=playerpage_midroll&ads.ppid&ads.prodq=1&ads.rating=12&ads.rivegauche_channel_id=2&ads.rtv_channel_name=aftershock-msa-mco_uk&ads.rtv_content_id=2&ads.rtv_content_language=en&ads.rtv_language=en&ads.rtvid=271858&ads.streaming_id=8568d8cc-4d89-4154-838a-70af037b321b&ads.tivo_devcountry&ads.tivo_devmakedate&ads.tivo_mvpd&ads.tivo_platform&ads.tivo_usid&ads.tivo_uxloc&ads.user_type=visitor&channel_id=2&publishing_platform_id=5&tenant_identifier=rivegauche
 #EXTINF:-1 tvg-id="99951409" tvg-name="Bark TV" tvg-logo="https://image.xumo.com/v1/channels/channel/99951409/168x168.png?type=color_onBlack" tvg-country="US" tvg-language="" group-title="🌎 FAST Документальні",Bark TV
 https://dbrb49pjoymg4.cloudfront.net/10001/99951409/hls/barkt.m3u8?includeAssetTags=true&ads.xumo_channelId=99951409&ads.xumo_streamId=99951409&ads.channelId=99951409&ads.channelName=TripleBMediaBarkTV&ads.caid=TripleBMediaBarkTV&ads.csid=xumo_web_TripleBMediaBarkTV_ssai&ads.genre=Entertainment&ads._fw_content_genre=Entertainment&ads._fw_coppa=0&ads.xumo_contentId=4222&ads.xumo_contentName=TripleBMediaBarkTV&ads.xumo_providerId=4222&ads.xumo_providerName=TripleBMediaBarkTV&ads.asnw=&ads.xumo_channelName=TripleBMediaBarkTV&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=646ac5a3-236e-4151-8eb6-d63c6e4b47a3&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
 #EXTINF:-1 tvg-id="bbcearth_bbce5_US" tvg-name="BBC Earth" tvg-logo="https://d2i0hcnfudruct.cloudfront.net/BBCEarth/LG_BBC_EARTH_LOGO_WHITE_800x200.png" tvg-country="US" tvg-language="" group-title="🌎 FAST Документальні",BBC Earth
